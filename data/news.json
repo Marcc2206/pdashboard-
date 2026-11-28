@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:56:04+00:00",
+  "generatedAt": "2026-11-28T23:24:39+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden - drei Haftebfehle vollstreckt",
+          "title": "1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden – vier Haftbefehle vollstreckt",
           "link": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/polizei-straftaten-kriminelle-vereinigung,razzia-ultras-dynamo-dresden-100.html",
-          "published": "2026-11-28T17:54:30+00:00",
+          "published": "2026-11-28T23:23:48+00:00",
           "summary": "Angehörige der Fangruppierung \"Ultras Dynamo\" sind ins Visier der Justiz geraten. Ihnen wird die Bildung einer kriminellen Vereinigung vorgeworfen. Die Polizei führte am Dresdner Stadion eine groß …"
         },
         {
-          "title": "Kimmich verliert die Nerven, Bayern wichtige Punkte - 0:0 beim Hamburger SV",
-          "link": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-          "published": "2026-11-28T17:52:35+00:00",
-          "summary": "Joshua Kimmich verliert die Nerven und sieht die Rote Karte, der FC Bayern verliert im Spiel beim Hamburger SV wichtige Punkte im Meisterkampf der Fußball-Bundesliga. Die Münchener kommen nicht über …"
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13004.html",
+          "published": "2026-11-28T23:19:05+00:00",
+          "summary": ""
         },
         {
-          "title": "Warum die Preise wieder stärker steigen könnten",
-          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
-          "published": "2026-11-28T17:46:10+00:00",
-          "summary": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher …"
+          "title": "Parteitag stimmt gegen stärkere Abgrenzung des BSW von der AfD - prominente Parteiaustritte",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1691828.html",
+          "published": "2026-11-28T23:07:43+00:00",
+          "summary": ""
         },
         {
-          "title": "Bundeskongress der Jusos: Heil wirbt auf der Bühne um Unterstützung",
-          "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
-          "published": "2026-11-28T17:15:17+00:00",
-          "summary": "Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann für das Amt: Hubertus Heil. Auf dem Bundeskongress warb er bei den Jusos um Unterstützung. Aber auch eine hoch …"
+          "title": "Jusos sprechen sich auf Bundeskongress für Frau an der Spitze der SPD aus",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1691830.html",
+          "published": "2026-11-28T23:07:01+00:00",
+          "summary": ""
         },
         {
-          "title": "Bundesliga: Köln feiert Tor-Party gegen Elversberg",
-          "link": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-          "published": "2026-11-28T17:06:28+00:00",
-          "summary": "Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner am Samstagnachmittag klar gegen Aufsteiger SV Elversberg gewonnen und sich den Frust aus den letzten Wochen von der …"
+          "title": "Union trennt sich von Trainer Lustrinelli",
+          "link": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
+          "published": "2026-11-28T22:16:23+00:00",
+          "summary": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligist trennt sich mit sofortiger Wirkung von seinem Schweizer Cheftrainer."
         }
       ],
       "error": null
@@ -47,10 +47,22 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "+++ Iran-Krieg +++: Verstoß gegen Blockade – US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-beschiesst-frachter-im-golf-von-oman/100136895.html",
-          "published": "2026-11-28T17:49:20+00:00",
-          "summary": "Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Huthi melden Angriffe im Jemen +++ Der Newsblog."
+          "title": "Nahost-Konflikte: Acht Staaten fordern Palästinenserwahl bis Ende März",
+          "link": "https://www.handelsblatt.com/politik/international/nahost-konflikte-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz/100273467.html",
+          "published": "2026-11-28T20:28:11+00:00",
+          "summary": "Seit mehr als 20 Jahren hat es in den Palästinensergebieten keine landesweite Wahl mehr gegeben. Frankreich und sieben weitere Staaten drängen nun auf eine rasche demokratische Erneuerung."
+        },
+        {
+          "title": "Regierungsbildung in Israel: Netanjahu: Eisenkot könnte zunächst Regierungschef werden",
+          "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-netanjahu-eisenkot-koennte-zunaechst-regierungschef-werden/100273460.html",
+          "published": "2026-11-28T19:06:05+00:00",
+          "summary": "Im Ringen um eine neue Regierung in Israel wirft Eisenkot Netanjahus Likud-Partei vor, Zeit zu schinden und eine Neuwahl anzustreben. Nun macht Netanjahu ein überraschendes Angebot."
+        },
+        {
+          "title": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
+          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html",
+          "published": "2026-11-28T18:08:00+00:00",
+          "summary": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog."
         },
         {
           "title": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
@@ -63,18 +75,6 @@
           "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-bsw-delegierte-lehnen-schaerfere-abgrenzung-gegen-afd-ab/100273431.html",
           "published": "2026-11-28T17:19:41+00:00",
           "summary": "Dem BSW droht im Streit um einen strikteren Kurs gegen die AfD eine Spaltung. Ein entsprechender Antrag scheiterte. Knapp 30 Mitglieder erklärten daraufhin ihren Austritt."
-        },
-        {
-          "title": "Luftwaffenstützpunkt: USA wehrten offenbar Drohnen an britischer Militärbasis ab",
-          "link": "https://www.handelsblatt.com/politik/international/luftwaffenstuetzpunkt-usa-wehrten-offenbar-drohnen-an-britischer-militaerbasis-ab/100273458.html",
-          "published": "2026-11-28T17:11:54+00:00",
-          "summary": "Drohnen sollen nahe einem Luftwaffenstützpunkt in Großbritannien gesichtet worden sein. Medien berichten, dass sie abgewehrt, aber nicht sichergestellt wurden. Eine wichtige Frage bleibt damit offen."
-        },
-        {
-          "title": "Christian Wolf: Der Schatten-Chef – Wird More Nutrition seinen Gründer nicht los?",
-          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/fitnessbranche-wird-more-nutrition-seinen-gruender-christian-wolf-nicht-los/100265323.html",
-          "published": "2026-11-28T16:41:17+00:00",
-          "summary": "Mit Proteinpulver schuf Christian Wolf einen Milliardenkonzern. 2023 stieg er operativ aus, wirkt aber dennoch wie das Gesicht der Marke. Kann More Nutrition nicht ohne Wolf – oder umgekehrt?"
         }
       ],
       "error": null
@@ -85,6 +85,18 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Aufschub bis 2030: EU-Kommission verschiebt strengere Vorgaben für Plug-in-Hybrid-E-Autos",
+          "link": "https://www.n-tv.de/wirtschaft/EU-Kommission-verschiebt-strengere-Vorgaben-fuer-Plug-in-Hybrid-E-Autos-id31589679.html",
+          "published": "2026-11-28T21:45:41+00:00",
+          "summary": "Die EU-Kommission zieht bei den Plug-in-Hybriden die Handbremse an. Die geplante Verschärfung der CO2-Bewertung soll deutlich später greifen als bisher angedacht. Der Verband der Automobilindustrie …"
+        },
+        {
+          "title": "Behörde sieht \"schwere Straftat\": Google muss Bau von Rechenzentrum in Belgien stoppen",
+          "link": "https://www.n-tv.de/wirtschaft/Google-muss-Bau-von-Rechenzentrum-in-Belgien-stoppen-id31589347.html",
+          "published": "2026-11-28T17:57:55+00:00",
+          "summary": "Googles Rechenzentrumspläne sorgen in Europa für Streit mit Behörden. Nun stoppt der Konzern auch ein Bauprojekt in Belgien. Hinter dem Konflikt steckt unter anderem eine folgenreiche Änderung der …"
+        },
         {
           "title": "Milliarden für den Autokauf: Wer von der neuen E-Auto-Prämie profitiert",
           "link": "https://www.n-tv.de/wirtschaft/Wer-von-der-neuen-E-Auto-Praemie-profitiert-id31587925.html",
@@ -102,18 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Ansturm-auf-Jobs-bei-Ruestungskonzern-KNDS-id31588887.html",
           "published": "2026-11-28T14:07:02+00:00",
           "summary": "Die Rüstungsausgaben wachsen seit einigen Jahren kräftig. Allein im neuen Bundeshaushalt sind 140 Milliarden Euro für Verteidigung vorgesehen. Für Unternehmen der deutschen Rüstungsindustrie bedeutet …"
-        },
-        {
-          "title": "Nicht an Feiertag und Wochenende: Spritpreisdeckel soll ab 4. Januar gelten",
-          "link": "https://www.n-tv.de/wirtschaft/Spritpreisdeckel-soll-ab-4-Januar-gelten-id31588911.html",
-          "published": "2026-11-28T13:42:08+00:00",
-          "summary": "Mit dem Jahreswechsel sollen in Deutschland Höchstpreise für Benzin und Diesel an den Tankstellen eingeführt werden. Zu den vielen Einschränkungen des Spritpreisdeckels gehört, dass er nicht sofort …"
-        },
-        {
-          "title": "Nur noch eine Frau dabei: Lagardes Abgang macht EZB-Spitze wieder zur Männer-Bastion",
-          "link": "https://www.n-tv.de/wirtschaft/Lagardes-Abgang-macht-EZB-Spitze-wieder-zur-Maenner-Bastion-id31588422.html",
-          "published": "2026-11-28T10:49:27+00:00",
-          "summary": "27 Personen sitzen im EZB-Rat. Es sind 25 Männer - und derzeit zwei Frauen. Wenn Präsidentin Lagarde und die deutsche Direktoriumsvertreterin Schnabel abtreten, rückt nur eine Frau nach. Dabei sorgen …"
         }
       ],
       "error": null
@@ -172,6 +172,12 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "UhrenWoche: Swissmade-Uhren für unter 1000 Euro, ohne eigene Manufaktur – wie geht das?",
+          "link": "https://www.wiwo.de/unternehmen/handel/nivada-grenchen-wie-swissmade-uhren-unter-1000-euro-entstehen/100270326.html",
+          "published": "2026-11-28T19:37:59+00:00",
+          "summary": "Zum 100. Geburtstag holt Nivada Grenchen eine verspielte Schmuckuhr aus den Sechzigern zurück. Dahinter steckt eines der ungewöhnlichsten Uhren-Geschäftsmodelle der Schweiz."
+        },
+        {
           "title": "Ziehl-Abegg: Beginnt hier gerade der Ausverkauf des deutschen Mittelstands?",
           "link": "https://www.wiwo.de/unternehmen/industrie/ziehl-abegg-an-abb-verkauft-droht-der-ausverkauf-im-mittelstand/100272705.html",
           "published": "2026-11-28T15:53:00+00:00",
@@ -194,12 +200,6 @@
           "link": "https://www.wiwo.de/unternehmen/energie/grueueuen-200.000-kunden-als-kollateralschaden-die-waghalsigen-plaene-des-mario-muench/100265653.html",
           "published": "2026-11-28T14:27:17+00:00",
           "summary": "Zehn Jahre lang günstigen Ökostrom versprach der Energieunternehmer Mario Münch seinen Kunden. Nach weniger als zwei Jahren gibt seine Firma Grüüün plötzlich auf."
-        },
-        {
-          "title": "Treffen in Dresden: BSW-Parteitag lehnt schärfere Abgrenzung gegen AfD ab",
-          "link": "https://www.wiwo.de/politik/deutschland/treffen-in-dresden-bsw-parteitag-lehnt-schaerfere-abgrenzung-gegen-afd-ab/100273415.html",
-          "published": "2026-11-28T13:04:12+00:00",
-          "summary": "Wie eng sollte man mit der AfD in Magdeburg zusammenarbeiten? Das Thema lässt in der Wagenknecht-Partei die Emotionen hochkochen. Die Entscheidung auf dem Parteitag fällt jedoch sehr eindeutig aus."
         }
       ],
       "error": null
