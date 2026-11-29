@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:32:42+00:00",
+  "generatedAt": "2026-11-29T15:00:43+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
-          "published": "2026-11-29T04:30:53+00:00",
-          "summary": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU …"
-        },
-        {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1691868.html",
-          "published": "2026-11-29T04:26:33+00:00",
+          "title": "Kristina Böker, ARD Madrid, zur vorgezogene Parlamentswahl in Spanien",
+          "link": "https://www.tagesschau.de/video/video-1692006.html",
+          "published": "2026-11-29T14:24:16+00:00",
           "summary": ""
         },
         {
-          "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-          "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-          "published": "2026-11-29T03:35:06+00:00",
-          "summary": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien …"
+          "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+          "published": "2026-11-29T14:22:26+00:00",
+          "summary": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um …"
         },
         {
-          "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-          "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-          "published": "2026-11-29T01:43:27+00:00",
-          "summary": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen …"
+          "title": "Erneut russische Angriffe auf Ukraine",
+          "link": "https://www.tagesschau.de/video/video-1692008.html",
+          "published": "2026-11-29T14:18:30+00:00",
+          "summary": ""
         },
         {
-          "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
-          "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-          "published": "2026-11-29T01:42:59+00:00",
-          "summary": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben."
+          "title": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+          "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+          "published": "2026-11-29T14:08:51+00:00",
+          "summary": "Die bislang strikten Exportregeln für Schweizer Rüstungsgüter werden wohl gelockert. Dafür sprachen sich laut ersten Hochrechnungen die Mehrheit der Schweizer bei einer Volksabstimmung aus."
+        },
+        {
+          "title": "Weihnachtskerze in Hessen, Überschwemmung in Peru, Holodomor-Gedenktag in der Ukraine",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10596.html",
+          "published": "2026-11-29T14:04:14+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Parlamentswahl: Rechtsruck in Spanien? Sánchez droht die Abwahl",
-          "link": "https://www.handelsblatt.com/politik/international/parlamentswahl-rechtsruck-in-spanien-sanchez-droht-die-abwahl/100273494.html",
-          "published": "2026-11-29T04:00:31+00:00",
-          "summary": "Der Linken-Star Sánchez gilt als politischer Hochseilartist. Mit seiner Minderheitsregierung ist er erstaunlich weit gekommen. Doch Umfragen zufolge droht ihm nun bei der Wahl ein Absturz."
+          "title": "Waffenexporte: Schweiz lockert voraussichtlich Regeln für Waffenexporte",
+          "link": "https://www.handelsblatt.com/politik/international/waffenexporte-schweiz-lockert-voraussichtlich-regeln-fuer-waffenexporte/100273542.html",
+          "published": "2026-11-29T14:37:38+00:00",
+          "summary": "Als Deutschland Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies. Jetzt stimmen die Schweizer zwar über lockerere Waffenexportregeln ab, nur: die Ukraine bleibt Tabu."
         },
         {
-          "title": "Welt-Aids-Tag: HIV-Diagnose mit 26 – „Im Alltag gar nicht so wichtig“",
-          "link": "https://www.handelsblatt.com/technik/forschung-innovation/welt-aids-tag-hiv-diagnose-mit-26-im-alltag-gar-nicht-so-wichtig/100273495.html",
-          "published": "2026-11-29T04:00:07+00:00",
-          "summary": "Fabian Kroese ist 26, als er seine HIV-Diagnose bekommt. Mittlerweile lebt er seit sechs Jahren mit dem Virus. In seinem Leben eingeschränkt fühlt er sich nicht. Wo es aber Probleme gibt."
+          "title": "Märkte Insight: Was der größte Zinsschock für die Märkte wäre",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html",
+          "published": "2026-11-29T14:28:00+00:00",
+          "summary": "Viele Investoren fürchten, dass Zinserhöhungen der US-Notenbank die KI-Investitionen zu teuer machen. Doch es gibt noch ein erschreckenderes Szenario, meint Andrea Cünnen."
         },
         {
-          "title": "Neuer RKI-Bericht: HIV-Neuinfektionen in Deutschland sind leicht gestiegen",
-          "link": "https://www.handelsblatt.com/technik/forschung-innovation/neuer-rki-bericht-hiv-neuinfektionen-in-deutschland-sind-leicht-gestiegen/100273490.html",
-          "published": "2026-11-29T03:45:04+00:00",
-          "summary": "2.400 HIV-Neuinfektionen schätzt das RKI für 2025 – etwa 100 mehr als im Vorjahr. Besonders bei heterosexuellen Kontakten steigt die Zahl. Was könnte dahinterstecken?"
+          "title": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
+          "link": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html",
+          "published": "2026-11-29T14:22:25+00:00",
+          "summary": "Nach dem überraschenden Vorstoß von Arbeitsminister Schweitzer gehen die Jungen und der Wirtschaftsflügel der Union auf die Barrikaden. Die SPD wirbt dafür, die Rente mit 63 zu erhalten."
         },
         {
-          "title": "Dinosaurier-Zeit: Einst liefen wohl Grashüpfer auf dem Wasser",
-          "link": "https://www.handelsblatt.com/technik/forschung-innovation/dinosaurier-zeit-einst-liefen-wohl-grashuepfer-auf-dem-wasser/100273486.html",
-          "published": "2026-11-29T03:03:40+00:00",
-          "summary": "Durch die Luft flogen winzige gefiederte Dinosaurier, am Ufer standen Farne - und auf dem Wasser liefen Grashüpfer: So könnte es vor 99 Millionen Jahren im heutigen Myanmar ausgesehen haben."
+          "title": "Altersversorgung: SPD sieht Kompromiss für Rente - Union: „Nicht akzeptabel“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/altersversorgung-spd-sieht-kompromiss-fuer-rente-union-nicht-akzeptabel/100273545.html",
+          "published": "2026-11-29T13:54:13+00:00",
+          "summary": "Beim Reizthema Rente steckt die Koalition seit Monaten fest. Nun preschte der SPD-Minister mit einem Entwurf vor, der aber bei der Union auf Vorbehalte stößt. Kommt trotzdem etwas in Bewegung?"
         },
         {
-          "title": "Merchandising: Harry Potter – Das ewige Geschäft mit magischer Nostalgie",
-          "link": "https://www.handelsblatt.com/politik/deutschland/merchandising-harry-potter-das-ewige-geschaeft-mit-magischer-nostalgie/100273485.html",
-          "published": "2026-11-29T03:00:32+00:00",
-          "summary": "Plötzlich ist wieder überall Harry Potter. Was macht die magische Welt für Fans so wertvoll – und wann kippt Nostalgie in Geschäftemacherei?"
+          "title": "Vorgezogene Parlamentswahl: Spanien wählt: Rechtsruck könnte Sánchez stürzen",
+          "link": "https://www.handelsblatt.com/politik/international/vorgezogene-parlamentswahl-spanien-waehlt-rechtsruck-koennte-sanchez-stuerzen/100273494.html",
+          "published": "2026-11-29T13:51:16+00:00",
+          "summary": "Spaniens Ministerpräsident Sánchez droht nach gut acht Jahren die Abwahl. Umfragen sagen einen Rechtsruck voraus. Erstmals seit Diktatur-Ende könnte die extreme Rechte wieder Regierungsmacht erlangen."
         }
       ],
       "error": null
@@ -86,14 +86,20 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Finanzexpertin im Interview: Warum Anleger beim Altersvorsorgedepot \"nichts überstürzen\" sollten",
+          "link": "https://www.n-tv.de/wirtschaft/Warum-Anleger-beim-Altersvorsorgedepot-nichts-ueberstuerzen-sollten-id31584252.html",
+          "published": "2026-11-29T09:47:38+00:00",
+          "summary": "Um die Börse machen viele Deutsche einen Bogen. Doch der Staat lockt bald mit Zulagen für ein Altersvorsorgedepot. Finanzexpertin Honisch erklärt im Interview, welche Fallstricke bei Steuern und …"
+        },
+        {
           "title": "Finanzspritze aus Sondervermögen: Bilger drängt auf schnellen Rhein-Ausbau für mehr Gütertransporte",
           "link": "https://www.n-tv.de/wirtschaft/Bilger-draengt-auf-schnellen-Rhein-Ausbau-fuer-mehr-Guetertransporte-id31589740.html",
           "published": "2026-11-29T00:01:03+00:00",
           "summary": "Monatelanges Niedrigwasser hat den Gütertransport auf dem Rhein massiv ausgebremst. Verkehrsminister Bilger will deshalb schnell handeln und den Fluss ausbauen. Umweltminister Schneider hält eine …"
         },
         {
-          "title": "Aufschub bis 2030: EU-Kommission verschiebt strengere Vorgaben für Plug-in-Hybrid-E-Autos",
-          "link": "https://www.n-tv.de/wirtschaft/EU-Kommission-verschiebt-strengere-Vorgaben-fuer-Plug-in-Hybrid-E-Autos-id31589679.html",
+          "title": "Aufschub bis 2030: EU-Kommission verschiebt strengere Vorgaben für Plug-in-Hybrid-Autos",
+          "link": "https://www.n-tv.de/wirtschaft/EU-Kommission-verschiebt-strengere-Vorgaben-fuer-Plug-in-Hybrid-Autos-id31589679.html",
           "published": "2026-11-28T21:45:41+00:00",
           "summary": "Die EU-Kommission zieht bei den Plug-in-Hybriden die Handbremse an. Die geplante Verschärfung der CO2-Bewertung soll deutlich später greifen als bisher angedacht. Der Verband der Automobilindustrie …"
         },
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Wer-von-der-neuen-E-Auto-Praemie-profitiert-id31587925.html",
           "published": "2026-11-28T16:17:40+00:00",
           "summary": "Insgesamt drei Milliarden Euro aus dem Klima- und Transformationsfonds will die Bundesregierung in die Förderung von E-Autos stecken. Aktuelle Marktdaten deuten darauf hin, dass die Kaufprämie …"
-        },
-        {
-          "title": "Hype und Korrektur der Börsen: \"Vorsicht ist besser als zuviel Euphorie\"",
-          "link": "https://www.n-tv.de/wirtschaft/Vorsicht-ist-besser-als-zuviel-Euphorie-id31586007.html",
-          "published": "2026-11-28T14:30:00+00:00",
-          "summary": "Auf den crashartigen Absturz der Techwerte in der vergangenen Woche folgte zunächst eine beinahe ebenso starke Gegenbewegung nach oben. Stärkere Schwankungen werden auch in Zukunft keine Ausnahme …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Management-Moment: Stress ohne Ende? Wie Chefs den Fokus wiederfinden",
+          "link": "https://www.wiwo.de/erfolg/management/fokus-im-krisenmodus-wie-manager-unter-druck-klar-entscheiden/100273265.html",
+          "published": "2026-11-29T13:37:37+00:00",
+          "summary": "Jensen Huang soll bei all dem Wirbel um seine Person eines der wichtigsten Unternehmen der Welt führen. Wie kann das funktionieren?"
+        },
+        {
+          "title": "Immobilien: Drei kleinere Uni-Städte bieten gute Kaufgelegenheiten",
+          "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-in-uni-staedten-wo-sich-der-kauf-fuer-anleger-lohnt/100271998.html",
+          "published": "2026-11-29T13:16:29+00:00",
+          "summary": "In Großstädten sinken die Mietrenditen. Drei kleinere Universitätsstädte bieten Immobilienkäufern solide Renditen und stabile Wertchancen. Die Analyse."
+        },
+        {
+          "title": "Paketdienst: Wer die Lagerkosten für unbestellte Ware zahlen muss",
+          "link": "https://www.wiwo.de/finanzen/steuern-recht/verkaeufer-oder-kunde-wer-muss-die-lagerkosten-fuer-unbestellte-ware-zahlen/100270512.html",
+          "published": "2026-11-29T13:15:00+00:00",
+          "summary": "Ein Leser hat eine unbestellte Klimaanlage erhalten. Der Händler nimmt sie nicht zurück. Nun fordert der Paketdienst vom Leser Lagerkosten. Muss er wirklich zahlen?"
+        },
+        {
           "title": "Einkommensungleichheit: Die Mitte verliert, trotz steigender Löhne",
           "link": "https://www.wiwo.de/politik/konjunktur/einkommensungleichheit-warum-die-mitte-trotz-lohnplus-verliert/100271230.html",
-          "published": "2026-11-29T05:30:00+00:00",
+          "published": "2026-11-29T13:10:00+00:00",
           "summary": "Die Reallöhne in Deutschland steigen und die Lohnschere schließt sich. Doch bei vielen Haushalten in der Mitte kommt davon wenig an. Eine Analyse."
         },
         {
-          "title": "UhrenWoche: Swissmade-Uhren für unter 1000 Euro, ohne eigene Manufaktur – wie geht das?",
-          "link": "https://www.wiwo.de/unternehmen/handel/nivada-grenchen-wie-swissmade-uhren-unter-1000-euro-entstehen/100270326.html",
-          "published": "2026-11-28T19:37:59+00:00",
-          "summary": "Zum 100. Geburtstag holt Nivada Grenchen eine verspielte Schmuckuhr aus den Sechzigern zurück. Dahinter steckt eines der ungewöhnlichsten Uhren-Geschäftsmodelle der Schweiz."
-        },
-        {
-          "title": "Ziehl-Abegg: Beginnt hier gerade der Ausverkauf des deutschen Mittelstands?",
-          "link": "https://www.wiwo.de/unternehmen/industrie/ziehl-abegg-an-abb-verkauft-droht-der-ausverkauf-im-mittelstand/100272705.html",
-          "published": "2026-11-28T15:53:00+00:00",
-          "summary": "Erst EBM-Papst, jetzt Ziehl-Abegg: In kurzer Zeit werden die beiden großen deutschen Hersteller von ­Ventilatoren verkauft. Was bedeutet dieser Einschnitt?"
-        },
-        {
-          "title": "Breguet: „Manchmal ist Druck gut“",
-          "link": "https://www.wiwo.de/unternehmen/handel/breguet-comeback-was-ceo-gregory-kissling-zum-jubilaeum-plant/100273215.html",
-          "published": "2026-11-28T15:51:00+00:00",
-          "summary": "Kurz vor dem 250. Firmenjubiläum übernahm Gregory Kissling Breguet. Seine Aufgabe? Das Comeback einer der ältesten Manufakturen, die zu wenig aus sich rausholte."
-        },
-        {
-          "title": "Geldanlage: Privatanleger im Kaufrausch – welche Aktien jetzt gefragt sind",
-          "link": "https://www.wiwo.de/finanzen/boerse/privatanleger-im-kaufrausch-welche-aktien-jetzt-gefragt-sind/100273009.html",
-          "published": "2026-11-28T15:34:00+00:00",
-          "summary": "Die Börsen haben bewegte Wochen hinter sich. Exklusive Daten zeigen, dass viele Anleger jetzt Kaufgelegenheiten wittern. Bei welchen Aktien sie zuschlagen."
+          "title": "Volkswagen: Lies attackiert VW im Tarifstreit – „keine Art des Umgangs“",
+          "link": "https://www.wiwo.de/politik/deutschland/volkswagen-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273526.html",
+          "published": "2026-11-29T10:50:43+00:00",
+          "summary": "Die VW-Sparpläne treffen auf heftigen Widerstand. Der Konzern will zügig eine Einigung bei den Gesprächen, doch die Zeichen stehen auf Konflikt."
         }
       ],
       "error": null
