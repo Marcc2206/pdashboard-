@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:00:43+00:00",
+  "generatedAt": "2026-11-29T22:27:35+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Kristina Böker, ARD Madrid, zur vorgezogene Parlamentswahl in Spanien",
-          "link": "https://www.tagesschau.de/video/video-1692006.html",
-          "published": "2026-11-29T14:24:16+00:00",
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13010.html",
+          "published": "2026-11-29T22:20:57+00:00",
           "summary": ""
         },
         {
-          "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-          "published": "2026-11-29T14:22:26+00:00",
-          "summary": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um …"
-        },
-        {
-          "title": "Erneut russische Angriffe auf Ukraine",
-          "link": "https://www.tagesschau.de/video/video-1692008.html",
-          "published": "2026-11-29T14:18:30+00:00",
+          "title": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1692252.html",
+          "published": "2026-11-29T22:00:18+00:00",
           "summary": ""
         },
         {
-          "title": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-          "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-          "published": "2026-11-29T14:08:51+00:00",
-          "summary": "Die bislang strikten Exportregeln für Schweizer Rüstungsgüter werden wohl gelockert. Dafür sprachen sich laut ersten Hochrechnungen die Mehrheit der Schweizer bei einer Volksabstimmung aus."
+          "title": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1692250.html",
+          "published": "2026-11-29T21:57:22+00:00",
+          "summary": ""
         },
         {
-          "title": "Weihnachtskerze in Hessen, Überschwemmung in Peru, Holodomor-Gedenktag in der Ukraine",
-          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10596.html",
-          "published": "2026-11-29T14:04:14+00:00",
+          "title": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1692248.html",
+          "published": "2026-11-29T21:56:11+00:00",
           "summary": ""
+        },
+        {
+          "title": "BVB verliert gegen Leverkusen",
+          "link": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+          "published": "2026-11-29T21:16:00+00:00",
+          "summary": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Niederlage in der Fußball-Bundesliga zugefügt. Dortmund verlor 1:2."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Waffenexporte: Schweiz lockert voraussichtlich Regeln für Waffenexporte",
-          "link": "https://www.handelsblatt.com/politik/international/waffenexporte-schweiz-lockert-voraussichtlich-regeln-fuer-waffenexporte/100273542.html",
-          "published": "2026-11-29T14:37:38+00:00",
-          "summary": "Als Deutschland Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies. Jetzt stimmen die Schweizer zwar über lockerere Waffenexportregeln ab, nur: die Ukraine bleibt Tabu."
+          "title": "Parlament: Rechtsbündnis gewinnt Wahl in Spanien - Sánchez abgewählt",
+          "link": "https://www.handelsblatt.com/politik/international/parlament-rechtsbuendnis-gewinnt-wahl-in-spanien-sanchez-abgewaehlt/100273494.html",
+          "published": "2026-11-29T22:13:48+00:00",
+          "summary": "Der Streit um Mieterschutz und Wohnungsnot hat zur vorgezogenen Wahl in Spanien beigetragen. Nun steht ein Machtwechsel bevor – wie geht eine rechtsgerichtete Regierung diese und andere Krisen an?"
         },
         {
-          "title": "Märkte Insight: Was der größte Zinsschock für die Märkte wäre",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html",
-          "published": "2026-11-29T14:28:00+00:00",
-          "summary": "Viele Investoren fürchten, dass Zinserhöhungen der US-Notenbank die KI-Investitionen zu teuer machen. Doch es gibt noch ein erschreckenderes Szenario, meint Andrea Cünnen."
+          "title": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
+          "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
+          "published": "2026-11-29T22:02:22+00:00",
+          "summary": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen."
+        },
+        {
+          "title": "+++ Iran-Krieg +++: Gespräch zwischen Eisenkot und Netanjahu abgebrochen",
+          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
+          "published": "2026-11-29T21:22:11+00:00",
+          "summary": "Israel billigt Test-Einsatz internationaler Truppe in Gaza +++ UN-Mission verlässt Libanon +++ US-Militär beschießt Frachter im Golf von Oman +++ Der Newsblog."
         },
         {
           "title": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
           "link": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html",
-          "published": "2026-11-29T14:22:25+00:00",
+          "published": "2026-11-29T21:16:17+00:00",
           "summary": "Nach dem überraschenden Vorstoß von Arbeitsminister Schweitzer gehen die Jungen und der Wirtschaftsflügel der Union auf die Barrikaden. Die SPD wirbt dafür, die Rente mit 63 zu erhalten."
         },
         {
-          "title": "Altersversorgung: SPD sieht Kompromiss für Rente - Union: „Nicht akzeptabel“",
-          "link": "https://www.handelsblatt.com/politik/deutschland/altersversorgung-spd-sieht-kompromiss-fuer-rente-union-nicht-akzeptabel/100273545.html",
-          "published": "2026-11-29T13:54:13+00:00",
-          "summary": "Beim Reizthema Rente steckt die Koalition seit Monaten fest. Nun preschte der SPD-Minister mit einem Entwurf vor, der aber bei der Union auf Vorbehalte stößt. Kommt trotzdem etwas in Bewegung?"
-        },
-        {
-          "title": "Vorgezogene Parlamentswahl: Spanien wählt: Rechtsruck könnte Sánchez stürzen",
-          "link": "https://www.handelsblatt.com/politik/international/vorgezogene-parlamentswahl-spanien-waehlt-rechtsruck-koennte-sanchez-stuerzen/100273494.html",
-          "published": "2026-11-29T13:51:16+00:00",
-          "summary": "Spaniens Ministerpräsident Sánchez droht nach gut acht Jahren die Abwahl. Umfragen sagen einen Rechtsruck voraus. Erstmals seit Diktatur-Ende könnte die extreme Rechte wieder Regierungsmacht erlangen."
+          "title": "Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
+          "link": "https://www.handelsblatt.com/politik/international/satelliten-dienst-spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck/100273569.html",
+          "published": "2026-11-29T21:08:39+00:00",
+          "summary": "SpaceX bestreitet, dass iranische Streitkräfte Starlink für Angriffe auf US-Truppen genutzt haben. Das Unternehmen sagte, ein Bericht der „Washington Post“ über zwei Fälle sei „offenkundig falsch“."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Nächstes Gespräch erst im Juni?: Opec+ erzielt keine Einigung über Fördermengen für 2027",
+          "link": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html",
+          "published": "2026-11-29T20:05:53+00:00",
+          "summary": "Die Opec+ will die Fördermengen erstmals anhand von möglichen Kapazitäten der teilnehmenden Länder festlegen. Doch die Verhandlungen dazu sind kompliziert, das Vorhaben scheitert. Wie viel im Jahr …"
+        },
         {
           "title": "Finanzexpertin im Interview: Warum Anleger beim Altersvorsorgedepot \"nichts überstürzen\" sollten",
           "link": "https://www.n-tv.de/wirtschaft/Warum-Anleger-beim-Altersvorsorgedepot-nichts-ueberstuerzen-sollten-id31584252.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Google-muss-Bau-von-Rechenzentrum-in-Belgien-stoppen-id31589347.html",
           "published": "2026-11-28T17:57:55+00:00",
           "summary": "Googles Rechenzentrumspläne sorgen in Europa für Streit mit Behörden. Nun stoppt der Konzern auch ein Bauprojekt in Belgien. Hinter dem Konflikt steckt unter anderem eine folgenreiche Änderung der …"
-        },
-        {
-          "title": "Milliarden für den Autokauf: Wer von der neuen E-Auto-Prämie profitiert",
-          "link": "https://www.n-tv.de/wirtschaft/Wer-von-der-neuen-E-Auto-Praemie-profitiert-id31587925.html",
-          "published": "2026-11-28T16:17:40+00:00",
-          "summary": "Insgesamt drei Milliarden Euro aus dem Klima- und Transformationsfonds will die Bundesregierung in die Förderung von E-Autos stecken. Aktuelle Marktdaten deuten darauf hin, dass die Kaufprämie …"
         }
       ],
       "error": null
@@ -172,6 +172,24 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Klimawandel: Umweltminister plädiert für Umbau des Rheins",
+          "link": "https://www.wiwo.de/politik/deutschland/klimawandel-umweltminister-plaediert-fuer-umbau-des-rheins/100273554.html",
+          "published": "2026-11-29T15:31:23+00:00",
+          "summary": "Dürren haben den Güterverkehr auf dem Rhein bis in den Herbst hinein deutlich erschwert. Umweltminister Carsten Schneider setzt auf einen Umbau."
+        },
+        {
+          "title": "Weltraum-Dienstleister: Reparieren, abschleppen, verschrotten – die Pannendienste fürs Weltall kommen",
+          "link": "https://www.wiwo.de/technologie/orbitallogistik-wie-start-ups-satelliten-im-all-reparieren/100273315.html",
+          "published": "2026-11-29T15:16:33+00:00",
+          "summary": "Kaputte Satelliten, Solarmodule – und bald auch noch eine Million Rechenzentren von Elon Musk? Der Orbit vermüllt. Nun beginnen Start-ups mit dem Aufräumen."
+        },
+        {
+          "title": "Jüngere Vorgesetzte: Graues Haar allein macht noch keinen guten Chef",
+          "link": "https://www.wiwo.de/erfolg/management/juengere-vorgesetzte-warum-akzeptanz-im-job-so-schwerfaellt/100273095.html",
+          "published": "2026-11-29T15:15:55+00:00",
+          "summary": "Viele tun sich schwer mit jüngeren Chefs. Verständlich. Denn dahinter steht die Frage: Was verleiht einem Autorität?"
+        },
+        {
           "title": "Management-Moment: Stress ohne Ende? Wie Chefs den Fokus wiederfinden",
           "link": "https://www.wiwo.de/erfolg/management/fokus-im-krisenmodus-wie-manager-unter-druck-klar-entscheiden/100273265.html",
           "published": "2026-11-29T13:37:37+00:00",
@@ -182,24 +200,6 @@
           "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-in-uni-staedten-wo-sich-der-kauf-fuer-anleger-lohnt/100271998.html",
           "published": "2026-11-29T13:16:29+00:00",
           "summary": "In Großstädten sinken die Mietrenditen. Drei kleinere Universitätsstädte bieten Immobilienkäufern solide Renditen und stabile Wertchancen. Die Analyse."
-        },
-        {
-          "title": "Paketdienst: Wer die Lagerkosten für unbestellte Ware zahlen muss",
-          "link": "https://www.wiwo.de/finanzen/steuern-recht/verkaeufer-oder-kunde-wer-muss-die-lagerkosten-fuer-unbestellte-ware-zahlen/100270512.html",
-          "published": "2026-11-29T13:15:00+00:00",
-          "summary": "Ein Leser hat eine unbestellte Klimaanlage erhalten. Der Händler nimmt sie nicht zurück. Nun fordert der Paketdienst vom Leser Lagerkosten. Muss er wirklich zahlen?"
-        },
-        {
-          "title": "Einkommensungleichheit: Die Mitte verliert, trotz steigender Löhne",
-          "link": "https://www.wiwo.de/politik/konjunktur/einkommensungleichheit-warum-die-mitte-trotz-lohnplus-verliert/100271230.html",
-          "published": "2026-11-29T13:10:00+00:00",
-          "summary": "Die Reallöhne in Deutschland steigen und die Lohnschere schließt sich. Doch bei vielen Haushalten in der Mitte kommt davon wenig an. Eine Analyse."
-        },
-        {
-          "title": "Volkswagen: Lies attackiert VW im Tarifstreit – „keine Art des Umgangs“",
-          "link": "https://www.wiwo.de/politik/deutschland/volkswagen-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273526.html",
-          "published": "2026-11-29T10:50:43+00:00",
-          "summary": "Die VW-Sparpläne treffen auf heftigen Widerstand. Der Konzern will zügig eine Einigung bei den Gesprächen, doch die Zeichen stehen auf Konflikt."
         }
       ],
       "error": null
