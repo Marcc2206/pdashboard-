@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:27:35+00:00",
+  "generatedAt": "2026-11-30T06:04:38+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesthemen",
-          "link": "https://www.tagesschau.de/tagesthemen/tt-13010.html",
-          "published": "2026-11-29T22:20:57+00:00",
+          "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+          "link": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+          "published": "2026-11-30T05:56:56+00:00",
+          "summary": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe …"
+        },
+        {
+          "title": "\"VOX ist eigentlicher Gewinner\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Parlamentswahl in Spanien",
+          "link": "https://www.tagesschau.de/video/video-1692308.html",
+          "published": "2026-11-30T05:47:23+00:00",
           "summary": ""
         },
         {
-          "title": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1692252.html",
-          "published": "2026-11-29T22:00:18+00:00",
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1692300.html",
+          "published": "2026-11-30T05:06:18+00:00",
           "summary": ""
         },
         {
-          "title": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1692250.html",
-          "published": "2026-11-29T21:57:22+00:00",
-          "summary": ""
+          "title": "Spaniens Konservative scheuen rechten Rand nicht",
+          "link": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+          "published": "2026-11-30T04:43:40+00:00",
+          "summary": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen …"
         },
         {
-          "title": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1692248.html",
-          "published": "2026-11-29T21:56:11+00:00",
+          "title": "Konservative Volkspartei PP wird stärkste Kraft bei vorgezogener Parlamentswahl in Spanien",
+          "link": "https://www.tagesschau.de/video/video-1692296.html",
+          "published": "2026-11-30T04:43:22+00:00",
           "summary": ""
-        },
-        {
-          "title": "BVB verliert gegen Leverkusen",
-          "link": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
-          "published": "2026-11-29T21:16:00+00:00",
-          "summary": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Niederlage in der Fußball-Bundesliga zugefügt. Dortmund verlor 1:2."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Parlament: Rechtsbündnis gewinnt Wahl in Spanien - Sánchez abgewählt",
-          "link": "https://www.handelsblatt.com/politik/international/parlament-rechtsbuendnis-gewinnt-wahl-in-spanien-sanchez-abgewaehlt/100273494.html",
-          "published": "2026-11-29T22:13:48+00:00",
-          "summary": "Der Streit um Mieterschutz und Wohnungsnot hat zur vorgezogenen Wahl in Spanien beigetragen. Nun steht ein Machtwechsel bevor – wie geht eine rechtsgerichtete Regierung diese und andere Krisen an?"
+          "title": "Börse am 30. November: Fünf Punkte, die für Anleger heute wichtig sind",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+          "published": "2026-11-30T05:50:43+00:00",
+          "summary": "Nach dem Feiertag an der Wall Street entscheidet sich heute, wie die Märkte mit dem Auf und Ab der KI-Aktien fortfahren. Rheinmetall erklärt Investoren derweil seine Strategie."
         },
         {
-          "title": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
-          "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
-          "published": "2026-11-29T22:02:22+00:00",
-          "summary": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen."
+          "title": "Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
+          "published": "2026-11-30T05:29:47+00:00",
+          "summary": "Die Mitglieder des Öl-Kartells beraten an diesem Sonntag über die künftigen Fördermengen. Ein großer Test steht der Allianz im kommenden Jahr bevor, falls die Preise weiter fallen."
         },
         {
-          "title": "+++ Iran-Krieg +++: Gespräch zwischen Eisenkot und Netanjahu abgebrochen",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
-          "published": "2026-11-29T21:22:11+00:00",
-          "summary": "Israel billigt Test-Einsatz internationaler Truppe in Gaza +++ UN-Mission verlässt Libanon +++ US-Militär beschießt Frachter im Golf von Oman +++ Der Newsblog."
+          "title": "Morning Briefing Podcast: Regierung: Der Streit um die Rente eskaliert / Spanien: Rechtsbündnis gewinnt bei Wahlen",
+          "link": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-regierung-der-streit-um-die-rente-eskaliert---spanien-rechtsbuendnis-gewinnt-bei-wahlen/100273625.html",
+          "published": "2026-11-30T05:14:39+00:00",
+          "summary": "Plastiksteuer, Zuckersteuer, kalte Progression? Das war alles nichts gegen den Streit, den die SPD nun bei der Rente beschwört. Das liegt auch an einer spektakulären Wendehals-Geschichte."
         },
         {
-          "title": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
-          "link": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html",
-          "published": "2026-11-29T21:16:17+00:00",
-          "summary": "Nach dem überraschenden Vorstoß von Arbeitsminister Schweitzer gehen die Jungen und der Wirtschaftsflügel der Union auf die Barrikaden. Die SPD wirbt dafür, die Rente mit 63 zu erhalten."
+          "title": "+++ Politik +++: FDP kippt Brandmauer bei Abstimmungen",
+          "link": "https://www.handelsblatt.com/politik/deutschland/politik-fdp-kippt-brandmauer-bei-abstimmungen/100137034.html",
+          "published": "2026-11-30T05:08:05+00:00",
+          "summary": "BSW-Fraktion bei Ministerpräsidentenwahl in Sachsen-Anhalt vollständig +++ Frei: Verhalten Schweitzers in Renten-Debatte „nicht in Ordnung“ +++ Der Newsblog."
         },
         {
-          "title": "Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
-          "link": "https://www.handelsblatt.com/politik/international/satelliten-dienst-spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck/100273569.html",
-          "published": "2026-11-29T21:08:39+00:00",
-          "summary": "SpaceX bestreitet, dass iranische Streitkräfte Starlink für Angriffe auf US-Truppen genutzt haben. Das Unternehmen sagte, ein Bericht der „Washington Post“ über zwei Fälle sei „offenkundig falsch“."
+          "title": "Auslandspresse: Pressestimmen zur Parlamentswahl in Spanien",
+          "link": "https://www.handelsblatt.com/politik/international/auslandspresse-pressestimmen-zur-parlamentswahl-in-spanien/100273622.html",
+          "published": "2026-11-30T05:00:07+00:00",
+          "summary": "Der sozialistische Ministerpräsident Pedro Sánchez wird in Spanien abgewählt. Das schreiben internationale Medien zum bevorstehenden Matchwechsel."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Spanien-Wahl: Spaniens Rechte feiert – Ende der Ära von Sozialist Sánchez",
+          "link": "https://www.wiwo.de/politik/europa/spanien-wahl-spaniens-rechte-feiert-ende-der-aera-von-sozialist-sanchez/100273518.html",
+          "published": "2026-11-30T06:04:00+00:00",
+          "summary": "Der Streit um Mieterschutz und Wohnungsnot hat zur vorgezogenen Wahl in Spanien beigetragen. Nun steht ein Machtwechsel bevor – wo will die neue Regierung ansetzen?"
+        },
+        {
+          "title": "China: Kollateralschäden der Immobilienkrise kommen in Chinas Städten an",
+          "link": "https://www.wiwo.de/politik/ausland/chinas-immobilienkrise-die-versteckten-schulden-der-kommunen/100261907.html",
+          "published": "2026-11-30T05:45:00+00:00",
+          "summary": "Chinas Städte haben sich lange über den Verkauf von Bauland finanziert. Nun ­brechen die Erlöse weg, die Lasten bleiben. Der Exportboom verschafft nur kurz Luft."
+        },
+        {
+          "title": "Shortseller-Report: Risiko für Deutz in der Ukraine",
+          "link": "https://www.wiwo.de/unternehmen/industrie/deutz-aktie-unter-druck-die-streitbaren-ukraine-deals-der-ffg/100273314.html",
+          "published": "2026-11-30T05:08:33+00:00",
+          "summary": "Die Übernahme des Rüstungsanbieters FFG durch den Motorenhersteller Deutz wurde zuletzt heftig kritisiert. Jetzt äußert sich das Management ausführlich zu dem Deal."
+        },
+        {
+          "title": "Commerzbank-Tochter: Das Null-Kunden-Problem der einstigen Vorzeigebank Comdirekt",
+          "link": "https://www.wiwo.de/unternehmen/banken/comdirekt-das-null-kunden-problem-der-einstigen-vorzeigebank/100273109.html",
+          "published": "2026-11-30T04:30:00+00:00",
+          "summary": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt."
+        },
+        {
           "title": "Klimawandel: Umweltminister plädiert für Umbau des Rheins",
           "link": "https://www.wiwo.de/politik/deutschland/klimawandel-umweltminister-plaediert-fuer-umbau-des-rheins/100273554.html",
           "published": "2026-11-29T15:31:23+00:00",
           "summary": "Dürren haben den Güterverkehr auf dem Rhein bis in den Herbst hinein deutlich erschwert. Umweltminister Carsten Schneider setzt auf einen Umbau."
-        },
-        {
-          "title": "Weltraum-Dienstleister: Reparieren, abschleppen, verschrotten – die Pannendienste fürs Weltall kommen",
-          "link": "https://www.wiwo.de/technologie/orbitallogistik-wie-start-ups-satelliten-im-all-reparieren/100273315.html",
-          "published": "2026-11-29T15:16:33+00:00",
-          "summary": "Kaputte Satelliten, Solarmodule – und bald auch noch eine Million Rechenzentren von Elon Musk? Der Orbit vermüllt. Nun beginnen Start-ups mit dem Aufräumen."
-        },
-        {
-          "title": "Jüngere Vorgesetzte: Graues Haar allein macht noch keinen guten Chef",
-          "link": "https://www.wiwo.de/erfolg/management/juengere-vorgesetzte-warum-akzeptanz-im-job-so-schwerfaellt/100273095.html",
-          "published": "2026-11-29T15:15:55+00:00",
-          "summary": "Viele tun sich schwer mit jüngeren Chefs. Verständlich. Denn dahinter steht die Frage: Was verleiht einem Autorität?"
-        },
-        {
-          "title": "Management-Moment: Stress ohne Ende? Wie Chefs den Fokus wiederfinden",
-          "link": "https://www.wiwo.de/erfolg/management/fokus-im-krisenmodus-wie-manager-unter-druck-klar-entscheiden/100273265.html",
-          "published": "2026-11-29T13:37:37+00:00",
-          "summary": "Jensen Huang soll bei all dem Wirbel um seine Person eines der wichtigsten Unternehmen der Welt führen. Wie kann das funktionieren?"
-        },
-        {
-          "title": "Immobilien: Drei kleinere Uni-Städte bieten gute Kaufgelegenheiten",
-          "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-in-uni-staedten-wo-sich-der-kauf-fuer-anleger-lohnt/100271998.html",
-          "published": "2026-11-29T13:16:29+00:00",
-          "summary": "In Großstädten sinken die Mietrenditen. Drei kleinere Universitätsstädte bieten Immobilienkäufern solide Renditen und stabile Wertchancen. Die Analyse."
         }
       ],
       "error": null
