@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:22:44+00:00",
+  "generatedAt": "2026-12-02T10:04:07+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-          "published": "2026-12-01T10:08:40+00:00",
-          "summary": "Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen."
-        },
-        {
-          "title": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
-          "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
-          "published": "2026-12-01T10:05:14+00:00",
-          "summary": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte …"
-        },
-        {
-          "title": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
-          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
-          "published": "2026-12-01T10:02:31+00:00",
-          "summary": "Der US-Autobauer Ford will seine Fahrzeugproduktion in Köln bis 2028 einstellen. Das berichteten mehrere Medien. Rund 2.500 Arbeitsplätze seien betroffen. 5.000 Stellen - unter anderem in der …"
-        },
-        {
-          "title": "Achtelfinale: Auf Pokalspezialist Kniat ruhen Kiels Hoffnungen gegen Köln",
-          "link": "https://www.ndr.de/sport/fussball/holstein-kiel-und-kniat-koennen-pokal-auch-gegen-koeln,kiel-1030.html",
-          "published": "2026-12-01T09:54:44+00:00",
-          "summary": "Nach dem Brustlöser gegen Kaiserslautern in der 2. Liga empfängt Kiel Bundesligist 1. FC Köln zum Pokal-Achtelfinale."
-        },
-        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1693138.html",
-          "published": "2026-12-01T09:48:06+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1693738.html",
+          "published": "2026-12-02T09:58:15+00:00",
           "summary": ""
+        },
+        {
+          "title": "Marktbericht: DAX setzt Erholung fort",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+          "published": "2026-12-02T09:48:26+00:00",
+          "summary": "Der DAX ist mit leichten Gewinnen in den Tag gestartet. Die Technologiemärkte haben sich etwas beruhigt, auch wenn KI-Vorreiter Nvidia weiter Schlagzeilen liefert. Störfeuer kommt vom Ölmarkt."
+        },
+        {
+          "title": "\"Vermögen wird größtenteils gespendet\", Antje Erhard, HR, zum Tod von US-Investor Warren Buffett",
+          "link": "https://www.tagesschau.de/video/video-1693732.html",
+          "published": "2026-12-02T09:41:31+00:00",
+          "summary": ""
+        },
+        {
+          "title": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft",
+          "link": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html",
+          "published": "2026-12-02T09:32:55+00:00",
+          "summary": "Ab heute gilt das EU-Verbot für sogenannte Nudifier-Apps - also KI-Anwendungen, die Deepfake-Nacktbilder oder sexualisierte Inhalte von Personen ohne deren Zustimmung erzeugen. Von Kathrin Schmid."
+        },
+        {
+          "title": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+          "link": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
+          "published": "2026-12-02T09:10:28+00:00",
+          "summary": "Der kältere Winter hat die Heizkosten und den Energieverbrauch im vergangenen Jahr steigen lassen. Für viele Menschen in Deutschland ist das Heizen ein finanzielles Problem."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Inflation: Preise im Euro-Raum steigen im November um 3,7 Prozent",
-          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
-          "published": "2026-12-01T10:13:52+00:00",
-          "summary": "Die Verbraucherpreise im Euro-Raum steigen weniger stark als zuletzt. Eine Trendumkehr ist das aber nicht: Der Höhepunkt der Inflation dürfte noch kommen."
+          "title": "Asia Techonomics: China verschärft Exportregeln für Roboter – Aktien der Firmen fallen",
+          "link": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-china-ruestet-mit-robotern-im-handelsstreit-auf/100274129.html",
+          "published": "2026-12-02T10:00:36+00:00",
+          "summary": "Peking rüstet mit Robotern im Handelsstreit auf. Betroffen sind Vierbeiner, Komponenten und Software. Das soll die USA treffen, wirkt sich aber auch auf heimische Hersteller aus."
         },
         {
-          "title": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot",
-          "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/geldanlage-zwoelf-fakten-die-sie-zum-neuen-altersvorsorgedepot-wissen-sollten/100265976.html",
-          "published": "2026-12-01T10:13:00+00:00",
-          "summary": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen …"
+          "title": "Würdigungen: Vom Silicon Valley bis Omaha: Wirtschaft und Politik trauern um den Star-Investor",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-wirtschaft-und-politik-trauern-um-den-star-investor/100274282.html",
+          "published": "2026-12-02T09:52:42+00:00",
+          "summary": "Erst mied er Tech-Aktien, dann verdiente er Milliarden mit Apple. Nun würdigen Tim Cook, Bill Gates und Politiker den verstorbenen Investor Warren Buffett."
         },
         {
-          "title": "Steuern: Wie Sie Ihre Erbschaft anzeigen müssen und wann Strafen drohen",
-          "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/finanzamt-diese-zehn-fehler-sollten-sie-als-erbe-unbedingt-vermeiden/100233322.html",
-          "published": "2026-12-01T10:13:00+00:00",
-          "summary": "Schon um die Frage, wann man eine Erbschaftsteuererklärung erstellen muss, gibt es viel Unsicherheit. Komplex kann es mit Immobilien werden. Diese zehn Fehler sollten Sie vermeiden."
+          "title": "Gesundheit: Deutschland im Dauerfrost: Warum clevere Chefs jetzt eine Klimaanlage kaufen",
+          "link": "https://www.handelsblatt.com/unternehmen/management/unternehmen-warum-es-sinnvoll-ist-bereits-jetzt-eine-klimaanlage-zu-kaufen/100272789.html",
+          "published": "2026-12-02T09:51:00+00:00",
+          "summary": "Ob Büro, Fabrik oder Baustelle: Hitzeschutz wird immer wichtiger. Entscheidend sind eine systematische Analyse und ein Maßnahmenplan „bereits im Herbst“, empfiehlt eine Expertin."
         },
         {
-          "title": "+++ Geschäftszahlen +++: Teures Kerosin – Easyjet-Gewinn bricht um fast 90 Prozent ein",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-teures-kerosin-easyjet-gewinn-bricht-um-fast-90-prozent-ein/24098412.html",
-          "published": "2026-12-01T10:13:00+00:00",
-          "summary": "Aroundtown erhöht Prognosen +++ Gewinn von Prosus bleibt hinter den Erwartungen zurück +++ Hannover Rück erwartet 2027 Gewinnsteigerung auf 2,9 Milliarden Euro+++ Der Newsblog."
+          "title": "Bau: Fördertopf für energieeffiziente Neubauten ist leer",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bau-foerdertopf-fuer-energieeffiziente-neubauten-ist-leer/100274403.html",
+          "published": "2026-12-02T09:50:28+00:00",
+          "summary": "Es ist eines der beliebtesten Förderprogramme für Bauherren. Nun sind die Mittel für EH55-Bauten schneller ausgeschöpft als gedacht."
         },
         {
-          "title": "Vermögen: Risiko Pflegeheim – wann Sie für Ihre Eltern zahlen müssen",
-          "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-koennen-schenkungen-zurueckgefordert-werden/100246311.html",
-          "published": "2026-12-01T10:12:00+00:00",
-          "summary": "Zahlt das Sozialamt das Pflegeheim, werden Kinder in Regress genommen. Doch die Rechte des Amts sind begrenzt und ein neues Urteil gibt für die Rückforderung von Geldschenkungen weniger Zeit."
+          "title": "CO₂‑Regeln: Alternative Kraftstoffe sollen den Verbrenner am Leben halten",
+          "link": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/coregeln-alternative-kraftstoffe-sollen-den-verbrenner-am-leben-halten/100274398.html",
+          "published": "2026-12-02T09:48:18+00:00",
+          "summary": "Mit der Kehrtwende beim Verbrenner-Aus gelten in der EU neue Regeln für die CO₂‑Flottengrenzwerte. Erlaubt sind auch alternative Kraftstoffe. Doch deren Anteil dürfte gering sein."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Studie zu Wirtschaftlichkeit: Teures Öl und Gas machen Klimaschutz attraktiver",
-          "link": "https://www.n-tv.de/wirtschaft/Teures-Oel-und-Gas-machen-Klimaschutz-attraktiver-id31597146.html",
-          "published": "2026-12-01T09:22:52+00:00",
-          "summary": "Die jüngsten Krisen zeigen: Öl- und Gasgeschäfte sind enormen Risiken ausgesetzt. Das hat Folgen für andere Industriezweige, wie aus einer Studie des Weltwirtschaftsforums und der …"
+          "title": "Was bringt das alles?: So soll der Spritpreisdeckel funktionieren",
+          "link": "https://www.n-tv.de/wirtschaft/So-soll-der-Spritpreisdeckel-funktionieren-id31601267.html",
+          "published": "2026-12-02T09:16:12+00:00",
+          "summary": "Noch können Autofahrer aufatmen - sorgt doch der Tankrabatt für halbwegs erträgliche Preise an den Tankstellen. Im Januar ist allerdings Schluss damit, dafür kommt der Spritpreisdeckel. Doch worum …"
         },
         {
-          "title": "Tausende Arbeitsplätze betroffen: Ford stellt seine Produktion in Köln bis 2028 ein",
-          "link": "https://www.n-tv.de/wirtschaft/Ford-stellt-seine-Produktion-in-Koeln-bis-2028-ein-id31597391.html",
-          "published": "2026-12-01T09:15:38+00:00",
-          "summary": "Das Europa-Geschäft des US-Autobauers Ford steht massiv unter Druck. In Deutschland müssen nun erneut Tausende Mitarbeiter um ihre Jobs bangen. In Köln sollen bald keine Autos mehr vom Band laufen. …"
+          "title": "Firmenkauf aus Ärger: Berkshire Hathaway ist Warren Buffetts größte Fehlinvestition",
+          "link": "https://www.n-tv.de/wirtschaft/Berkshire-Hathaway-ist-Warren-Buffetts-groesste-Fehlinvestition-article25747088.html",
+          "published": "2026-12-02T08:45:00+00:00",
+          "summary": "Seit 60 Jahren steht Investorenlegende Warren Buffett an der Spitze von Berkshire Hathaway. Natürlich unterlaufen ihm in einer solch langen Zeit auch größere und kleinere Fehlentscheidungen. Seine …"
         },
         {
-          "title": "Milliardenverluste bei Talfahrt: Trump-Kryptowährung stürzt völlig ab",
-          "link": "https://www.n-tv.de/wirtschaft/Trump-Kryptowaehrung-stuerzt-voellig-ab-id31596371.html",
-          "published": "2026-12-01T02:19:41+00:00",
-          "summary": "Ein von der Trump-Familie initiierter Krypto-Token verliert über das Wochenende massiv an Wert. Der Kurs des WLFI bricht um mehr als 60 Prozent ein. Für die Anleger bedeutet das Verluste von fast …"
+          "title": "Gefahr für Aufschwung: Massiver Materialmangel wird für Elektroindustrie zum Problem",
+          "link": "https://www.n-tv.de/wirtschaft/Massiver-Materialmangel-wird-fuer-Elektroindustrie-zum-Problem-id31601194.html",
+          "published": "2026-12-02T08:41:08+00:00",
+          "summary": "Die deutsche Elektroindustrie könnte maßgeblich zu einer konjunkturellen Erholung in Deutschland beitragen. Gäbe es da nicht die Materialengpässe, die jedes zweite Unternehmen betreffen."
         },
         {
-          "title": "\"Von mehreren Leuten gehört\": Musk-Kommentar schürt Angst vor Sicherheitslücke bei Verschlüsselungssystem",
-          "link": "https://www.n-tv.de/wirtschaft/Musk-Kommentar-schuert-Angst-vor-Sicherheitsluecke-bei-Verschluesselungssystem-id31596153.html",
-          "published": "2026-11-30T22:03:07+00:00",
-          "summary": "Der verstärkte Einsatz von Künstlicher Intelligenz legt IT-Sicherheitslücken vermehrt offen. Nun lenkt ein Kommentar von Elon Musk den Blick auf eine weitverbreitete Verschlüsselungstechnologie, die …"
+          "title": "Kongressmitglieder grillen Huang: Nvidia-Chef ließ Handy und Computer bei seiner Geliebten",
+          "link": "https://www.n-tv.de/wirtschaft/Nvidia-Chef-liess-Handy-und-Computer-bei-seiner-Geliebten-id31600873.html",
+          "published": "2026-12-02T06:23:39+00:00",
+          "summary": "Wie sehr war der Nvidia-Chef Huang ein Risiko für die nationale Sicherheit der USA? In einer fast zwölfstündigen Anhörung vor Kongressmitgliedern zeigt er sich zwar auffallend ahnungslos. Doch muss …"
         },
         {
-          "title": "KI-Aktien legen zu: Nach \"hässlichem Ausverkauf\" folgt die Erholung an der Wall Street",
-          "link": "https://www.n-tv.de/wirtschaft/Nach-haesslichem-Ausverkauf-folgt-die-Erholung-an-der-Wall-Street-id31596194.html",
-          "published": "2026-11-30T21:57:49+00:00",
-          "summary": "In den vergangenen Wochen leiden besonders die Aktien von Unternehmen im Bereich Künstliche Intelligenz massiv. Doch nun scheint es für die Papiere ein Licht am Ende des Tunnels zu geben. An den …"
+          "title": "Zum Tode von Warren Buffett: Der Mann, der Geldgeschäfte wie einen \"Stepptanz\" genoss",
+          "link": "https://www.n-tv.de/wirtschaft/Der-Mann-der-Geldgeschaefte-wie-einen-Stepptanz-genoss-article23840905.html",
+          "published": "2026-12-02T03:32:54+00:00",
+          "summary": "Mit eiserner Disziplin, viel Scharfsinn, aber auch großer Bodenständigkeit hat Warren Buffett sich und andere extrem reich gemacht. Er war nicht nur ein Ausnahmeinvestor, sondern auch einer der …"
         }
       ],
       "error": null
@@ -133,10 +133,22 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-          "published": "2026-12-01T10:08:40+00:00",
-          "summary": "Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen."
+          "title": "Marktbericht: DAX setzt Erholung fort",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+          "published": "2026-12-02T09:48:26+00:00",
+          "summary": "Der DAX ist mit leichten Gewinnen in den Tag gestartet. Die Technologiemärkte haben sich etwas beruhigt, auch wenn KI-Vorreiter Nvidia weiter Schlagzeilen liefert. Störfeuer kommt vom Ölmarkt."
+        },
+        {
+          "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
+          "published": "2026-12-02T06:46:37+00:00",
+          "summary": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch …"
+        },
+        {
+          "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
+          "published": "2026-12-01T12:52:04+00:00",
+          "summary": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen."
         },
         {
           "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
@@ -149,18 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html",
           "published": "2026-11-30T13:38:25+00:00",
           "summary": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser."
-        },
-        {
-          "title": "Anthropics wilde erste Börsenwoche",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
-          "published": "2026-11-27T13:44:03+00:00",
-          "summary": "Der KI-Konzern Anthropic ging mit großen Erwartungen an die Börse. Der Start der Aktie in New York verlief spektakulär. Doch nach einer Woche fällt die Bilanz alles andere als rosig aus."
-        },
-        {
-          "title": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
-          "published": "2026-11-27T13:20:03+00:00",
-          "summary": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron. Der künftige EZB-Präsident Pablo Hernández de Cos steht eher für eine lockere Geldpolitik. In Zeiten hoher Inflation sind Konflikte …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Orbitallogistik: Diese Abschleppwagen aus Seattle soll Satelliten ziehen",
-          "link": "https://www.wiwo.de/technologie/weltraum-logistik-wie-start-ups-satelliten-im-weltall-reparieren/100273315.html",
-          "published": "2026-12-01T10:15:00+00:00",
-          "summary": "Kaputte Satelliten, Solarmodule – und bald auch noch eine Million Rechenzentren von Elon Musk? Der Orbit vermüllt. Nun beginnen Start-ups mit dem Aufräumen."
+          "title": "Commerzbank-Tochter: Das Null-Kunden-Problem der einstigen Vorzeigebank Comdirect",
+          "link": "https://www.wiwo.de/unternehmen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273109.html",
+          "published": "2026-12-02T09:33:00+00:00",
+          "summary": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt."
         },
         {
-          "title": "Werk schließt: Ford beendet Fahrzeugproduktion in Köln bis Mitte 2028",
-          "link": "https://www.wiwo.de/unternehmen/auto/ford-beendet-autoproduktion-in-koeln-2300-jobs-fallen-weg/100274050.html",
-          "published": "2026-12-01T10:14:00+00:00",
-          "summary": "Der Autokonzern Ford beendet Mitte 2028 die Fahrzeugfertigung in Köln. Rund 2300 Stellen fallen weg, die Verwaltung bleibt."
+          "title": "Renten-Einigung: „Steigende Beitragssätze und die Kapitalrente – das wird schon wehtun“",
+          "link": "https://www.wiwo.de/politik/deutschland/die-koalition-einigt-sich-bei-der-rente-doch-was-bringt-diese-reform-wirklich/100274049.html",
+          "published": "2026-12-02T09:29:00+00:00",
+          "summary": "Der Deal bei der Rente mit 63 lenkt davon ab, dass die Regierung in einem zentralen Punkt keine Klarheit schafft. Ökonom Martin Werding erklärt, was auf Beschäftigte zukommt."
         },
         {
-          "title": "Softwareanbieter: Teamviewer sucht nach neuem Finanzchef",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/teamviewer-sdax-konzern-verkleinert-vorstand-finanzchef-gesucht/100274008.html",
-          "published": "2026-12-01T10:05:00+00:00",
-          "summary": "Beim SDax-Konzern Teamviewer gehen zwei Vorstände. Das Enterprise-Geschäft läuft nach der 1E-Übernahme holprig. Was sich ändern soll."
+          "title": "Börsengänge: Welche Börsenneulinge Anleger 2027 in Deutschland erwarten können",
+          "link": "https://www.wiwo.de/finanzen/boerse/boersengaenge-2027-in-deutschland-die-wichtigsten-kandidaten/100272695.html",
+          "published": "2026-12-02T09:01:00+00:00",
+          "summary": "Das Umfeld für Börsengänge bleibt schwierig. Nächstes Jahr können Anleger trotzdem mit einigen interessanten Kandidaten rechnen."
         },
         {
-          "title": "Krankenversicherungen: Krankenkassen verklagen Bund – „Gesetzlich Versicherte benachteiligt“",
-          "link": "https://www.wiwo.de/unternehmen/versicherer/krankenkassen-verklagen-deutschland-gesetzlich-versicherte-benachteiligt/100274036.html",
-          "published": "2026-12-01T09:58:00+00:00",
-          "summary": "Beiträge vom Bund für Grundsicherungsbezieher decken nur ein Drittel der Kosten. Die Krankenkassen klagen nun gegen die geplanten Zuweisungen für 2027."
+          "title": "Medikamente: Warum Pharmaunternehmen ihre Investitionen in Deutschland streichen",
+          "link": "https://www.wiwo.de/unternehmen/industrie/pharmaindustrie-deutschland-die-wut-der-unternehmen-auf-die-politik/100272936.html",
+          "published": "2026-12-02T09:00:00+00:00",
+          "summary": "Bayer nimmt ein Medikament vom deutschen Markt. Die Medikamentenhersteller klagen über niedrigere Preise und höhere Abgaben. Einige Politiker wollen gegensteuern."
         },
         {
-          "title": "Möbelhändler: Ikea wächst in Deutschland – doch weniger Kunden in Filialen",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/ikea-waechst-in-deutschland-doch-weniger-kunden-in-filialen/100274039.html",
-          "published": "2026-12-01T09:51:18+00:00",
-          "summary": "Ikea steigert den Umsatz in Deutschland nach zwei Jahren mit Rückgängen wieder – doch in die Einrichtungshäuser kamen weniger Menschen. Was hinter der Entwicklung steckt."
+          "title": "China: Warum Chinas Städten das Geld ausgeht",
+          "link": "https://www.wiwo.de/politik/ausland/chinas-immobilienkrise-die-versteckten-schulden-der-kommunen/100261907.html",
+          "published": "2026-12-02T08:54:00+00:00",
+          "summary": "Chinas Kommunen verlieren eine wichtige Einnahmequelle: Baulandverkäufe brechen weg, und Altschulden lasten auf der Wirtschaft. Das hat auch Folgen für deutsche Firmen."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Von der Natur inspiriert: Der neue Bodenablauf ACO Passavant Pure aus Biopolymer",
-          "link": "https://www.ingenieur.de/von-der-natur-inspiriert-der-neue-bodenablauf-aco-passavant-pure-aus-biopolymer-83a0acf6-9d82-4ba1-8422-b7b63d89013b/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "Mit dem ACO Passavant Pure erweitert ACO Haustechnik sein Portfolio um einen Bodenablauf auf Basis eines zertifizierten Biopolymers. Der Werkstoff aus nachwachsenden Rohstoffen bildet die Grundlage …"
+          "title": "Wie laut darf es im Büro sein? Für konzentrierte Arbeit gilt eine klare Grenze",
+          "link": "https://www.ingenieur.de/wie-laut-darf-es-im-buro-sein-fur-konzentrierte-arbeit-gilt-eine-klare-grenze-ae5eeba9-e751-4c5e-8013-ee49c662580a/",
+          "published": "2026-12-02T09:00:00+00:00",
+          "summary": "Offene Bürolandschaften sollen den Austausch fördern. Doch Gespräche, Telefonate und lange Nachhallzeiten erschweren konzentriertes Arbeiten."
         },
         {
-          "title": "Schadstoffmanagement-Kongress DCONex Münster 2027",
-          "link": "https://www.ingenieur.de/schadstoffmanagement-kongress-dconex-muenster-2027-89954f04-12c0-4d1e-b754-9f8eb5a23811/",
-          "published": "2026-12-01T07:16:00+00:00",
-          "summary": "Am 26. und 27. Januar 2027 steht im Messe und Congress Centrum MCC Halle Münsterland das Thema Schadstoffmanagement im Mittelpunkt."
+          "title": "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
+          "link": "https://www.ingenieur.de/der-erste-computer-der-welt-entstand-1941-in-kreuzberg-1943-lag-er-in-trummern-3c281bcf-a0d8-4c83-91cd-76b9267217d2/",
+          "published": "2026-12-01T15:30:00+00:00",
+          "summary": "Am 12. Mai 1941 wurde in der Methfesselstraße 7 in Berlin-Kreuzberg Computergeschichte geschrieben: Mit Konrad Zuses Z3 ging der erste funktionsfähige, frei programmierbare, auf binären Prinzipien …"
         },
         {
-          "title": "ACO TouchControl: die neue Generation der Fettabscheidersteuerung",
-          "link": "https://www.ingenieur.de/aco-touchcontrol-die-neue-generation-der-fettabscheidersteuerung-50b91795-1164-45b9-9139-2e425205f957/",
-          "published": "2026-12-01T07:00:00+00:00",
-          "summary": "Der Betrieb von Fettabscheidern erfordert eine effiziente Entsorgung und Reinigung sowie eine lückenlose, nachvollziehbare Dokumentation. In der Praxis werden viele dieser Aufgaben jedoch noch …"
+          "title": "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
+          "link": "https://www.ingenieur.de/alte-liebe-warum-cuxhavens-wahrzeichen-110-m-in-die-hohe-wachst-dee553c6-f05a-4b7c-9e1c-4e7a2a53f958/",
+          "published": "2026-12-01T14:30:00+00:00",
+          "summary": "Die Alte Liebe in Cuxhaven wird für rund 5,5 Mio. € teilweise neu errichtet. Während die untere Aussichtsplattform angehoben wird, setzen die vorhandene Gründung und heutige Lastanforderungen der …"
         },
         {
-          "title": "30 kg Wasserstoff gegen 450 l Diesel: Bonner Forscher schicken zwei Traktoren aufs Feld",
-          "link": "https://www.ingenieur.de/30-kg-wasserstoff-gegen-450-l-diesel-bonner-forscher-schicken-zwei-traktoren-aufs-feld-ceb35a3d-7bf6-44bc-9a45-8d1b636df5be/",
-          "published": "2026-11-30T14:30:00+00:00",
-          "summary": "An der Universität Bonn arbeitet ein 175-PS-Traktor mit Wasserstoff statt Diesel. Im Feldtest tritt er gegen einen Fendt an. Vorher mussten die Forscher klären, woher der Wasserstoff kommt."
+          "title": "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
+          "link": "https://www.ingenieur.de/1-mio-komponenten-pro-jahr-europas-quantenindustrie-will-in-serie-gehen-fce0b0a5-6655-4ba0-a386-eb5c4439fc97/",
+          "published": "2026-12-01T14:00:00+00:00",
+          "summary": "Drei europäische Quantencomputing-Unternehmen haben in diesem Jahr 339 Mio. € eingeworben. Das französische Unternehmen Quandela will nun seine Halbleiterproduktion von einigen Tausend auf mehrere …"
         },
         {
-          "title": "Gefährliche Chemikalien: 100 Staaten nehmen PFAS und Co. ins Visier, ein Problem bleibt",
-          "link": "https://www.ingenieur.de/1000-teilnehmer-100-staaten-5-tage-was-vom-genfer-chemikalien-gipfel-ubrig-bleibt-5f46a6ad-81bd-4b9e-9369-1929f861ba12/",
-          "published": "2026-11-30T13:30:17+00:00",
-          "summary": "Die erste Weltchemikalienkonferenz in Genf zeigte: Es gibt noch viel Arbeit zu tun für Staaten und Industrie. Doch ein Anfang wurde gemacht."
+          "title": "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
+          "link": "https://www.ingenieur.de/schlechte-fuhrung-so-treiben-chefs-firmen-in-skandale-wie-dieselgate-49a494d1-7786-40a1-94c1-5383765864f7/",
+          "published": "2026-12-01T13:30:00+00:00",
+          "summary": "Schlechte Führung kostet Unternehmen nicht nur Motivation, sondern bremst auch die Innovationskraft. Und wenn Ziele unrealistisch werden und über Probleme nicht geredet werden darf, wächst der Anreiz …"
         }
       ],
       "error": null
