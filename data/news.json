@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:04:07+00:00",
+  "generatedAt": "2026-12-03T14:26:39+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1693738.html",
-          "published": "2026-12-02T09:58:15+00:00",
+          "title": "Vögel über dem Salzsee von Larnaka, Wanderkunstwerk \"Helios\", Rifffisch Wakanda",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10604.html",
+          "published": "2026-12-03T14:22:22+00:00",
           "summary": ""
         },
         {
-          "title": "Marktbericht: DAX setzt Erholung fort",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-          "published": "2026-12-02T09:48:26+00:00",
-          "summary": "Der DAX ist mit leichten Gewinnen in den Tag gestartet. Die Technologiemärkte haben sich etwas beruhigt, auch wenn KI-Vorreiter Nvidia weiter Schlagzeilen liefert. Störfeuer kommt vom Ölmarkt."
-        },
-        {
-          "title": "\"Vermögen wird größtenteils gespendet\", Antje Erhard, HR, zum Tod von US-Investor Warren Buffett",
-          "link": "https://www.tagesschau.de/video/video-1693732.html",
-          "published": "2026-12-02T09:41:31+00:00",
+          "title": "Russland setzt Angriffe auf Kiew unvermittelt fort",
+          "link": "https://www.tagesschau.de/video/video-1694494.html",
+          "published": "2026-12-03T14:18:20+00:00",
           "summary": ""
         },
         {
-          "title": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft",
-          "link": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html",
-          "published": "2026-12-02T09:32:55+00:00",
-          "summary": "Ab heute gilt das EU-Verbot für sogenannte Nudifier-Apps - also KI-Anwendungen, die Deepfake-Nacktbilder oder sexualisierte Inhalte von Personen ohne deren Zustimmung erzeugen. Von Kathrin Schmid."
+          "title": "EU-Kommission wirft Meta vor, zu wenig gegen Betrugsanzeigen vorzugehen",
+          "link": "https://www.tagesschau.de/video/video-1694500.html",
+          "published": "2026-12-03T14:17:43+00:00",
+          "summary": ""
         },
         {
-          "title": "Haushalte haben 2025 mehr Heizenergie verbraucht",
-          "link": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
-          "published": "2026-12-02T09:10:28+00:00",
-          "summary": "Der kältere Winter hat die Heizkosten und den Energieverbrauch im vergangenen Jahr steigen lassen. Für viele Menschen in Deutschland ist das Heizen ein finanzielles Problem."
+          "title": "Philipp Jahn, ARD Berlin, zur Reaktion von Außenminister Wadephul nach dem russischen Angriff nahe der deutschen Botschaft in Kiew",
+          "link": "https://www.tagesschau.de/video/video-1694502.html",
+          "published": "2026-12-03T14:17:13+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Lagebericht des Bundeskriminalamtes: Immer mehr türkeistämmige Mafiabanden",
+          "link": "https://www.tagesschau.de/video/video-1694508.html",
+          "published": "2026-12-03T14:14:37+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Asia Techonomics: China verschärft Exportregeln für Roboter – Aktien der Firmen fallen",
-          "link": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-china-ruestet-mit-robotern-im-handelsstreit-auf/100274129.html",
-          "published": "2026-12-02T10:00:36+00:00",
-          "summary": "Peking rüstet mit Robotern im Handelsstreit auf. Betroffen sind Vierbeiner, Komponenten und Software. Das soll die USA treffen, wirkt sich aber auch auf heimische Hersteller aus."
+          "title": "Sachsen-Anhalt: Früherer CDU-Finanzsenator könnte AfD-Minister werden",
+          "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-frueherer-cdu-finanzsenator-koennte-afd-minister-werden/100274696.html",
+          "published": "2026-12-03T14:11:22+00:00",
+          "summary": "Peter Kurth könnte in einer AfD-Regierung in Sachsen-Anhalt für Finanzen und Wirtschaft zuständig werden. Für die Staatskanzlei soll zudem eine noch heiklere Personalie im Gespräch sein."
         },
         {
-          "title": "Würdigungen: Vom Silicon Valley bis Omaha: Wirtschaft und Politik trauern um den Star-Investor",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-wirtschaft-und-politik-trauern-um-den-star-investor/100274282.html",
-          "published": "2026-12-02T09:52:42+00:00",
-          "summary": "Erst mied er Tech-Aktien, dann verdiente er Milliarden mit Apple. Nun würdigen Tim Cook, Bill Gates und Politiker den verstorbenen Investor Warren Buffett."
+          "title": "Versorgung: Zum Facharzt binnen sieben Tagen - wie soll das laufen?",
+          "link": "https://www.handelsblatt.com/politik/deutschland/versorgung-zum-facharzt-binnen-sieben-tagen-wie-soll-das-laufen/100274727.html",
+          "published": "2026-12-03T14:06:05+00:00",
+          "summary": "Viele Kassenpatienten sind frustriert, wenn eine Behandlung bei einem Spezialisten erst in Monaten zu haben ist. Ein neuer Anspruch soll künftig mehr Tempo garantieren - aber nicht in allen Fällen."
         },
         {
-          "title": "Gesundheit: Deutschland im Dauerfrost: Warum clevere Chefs jetzt eine Klimaanlage kaufen",
-          "link": "https://www.handelsblatt.com/unternehmen/management/unternehmen-warum-es-sinnvoll-ist-bereits-jetzt-eine-klimaanlage-zu-kaufen/100272789.html",
-          "published": "2026-12-02T09:51:00+00:00",
-          "summary": "Ob Büro, Fabrik oder Baustelle: Hitzeschutz wird immer wichtiger. Entscheidend sind eine systematische Analyse und ein Maßnahmenplan „bereits im Herbst“, empfiehlt eine Expertin."
+          "title": "Commerzbank: Unicredit will Misstrauensvoten gegen alle Vorstände",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-unicredit-will-misstrauensvoten-gegen-alle-vorstaende/100274849.html",
+          "published": "2026-12-03T14:03:20+00:00",
+          "summary": "Die italienische Bank hat angekündigt, über den Vertrauensentzug gegen alle sieben Vorstandsmitglieder abstimmen zu lassen. Ob sie allen das Vertrauen entziehen will, ist noch unklar."
         },
         {
-          "title": "Bau: Fördertopf für energieeffiziente Neubauten ist leer",
-          "link": "https://www.handelsblatt.com/politik/deutschland/bau-foerdertopf-fuer-energieeffiziente-neubauten-ist-leer/100274403.html",
-          "published": "2026-12-02T09:50:28+00:00",
-          "summary": "Es ist eines der beliebtesten Förderprogramme für Bauherren. Nun sind die Mittel für EH55-Bauten schneller ausgeschöpft als gedacht."
+          "title": "Kommentar: Huang spielt den Ahnungslosen – und Trump hilft ihm",
+          "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-huang-spielt-den-ahnungslosen-und-trump-hilft-ihm/100273907.html",
+          "published": "2026-12-03T14:00:53+00:00",
+          "summary": "Nach elf Stunden Verhör gibt sich der Nvidia-Chef unschuldig, der US-Präsident will ihn „seine Geschäfte machen lassen“. Doch der Kongress sollte sein Ziel nicht bei Huang allein suchen."
         },
         {
-          "title": "CO₂‑Regeln: Alternative Kraftstoffe sollen den Verbrenner am Leben halten",
-          "link": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/coregeln-alternative-kraftstoffe-sollen-den-verbrenner-am-leben-halten/100274398.html",
-          "published": "2026-12-02T09:48:18+00:00",
-          "summary": "Mit der Kehrtwende beim Verbrenner-Aus gelten in der EU neue Regeln für die CO₂‑Flottengrenzwerte. Erlaubt sind auch alternative Kraftstoffe. Doch deren Anteil dürfte gering sein."
+          "title": "Cyberdevisen: KI-Sorgen erreichen den Kryptomarkt – Bitcoin bricht an einem Tag um 15 Prozent ein",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-faellt-auf-zwei-jahres-tief/100274676.html",
+          "published": "2026-12-03T14:00:31+00:00",
+          "summary": "Am Kryptomarkt wachsen die Sicherheitsbedenken. Der Bitcoin fällt dadurch auf unter 51.000 Dollar. Ein Experte warnt in einem Extremszenario nun vor einem Absturz auf 10.000 Dollar."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Was bringt das alles?: So soll der Spritpreisdeckel funktionieren",
-          "link": "https://www.n-tv.de/wirtschaft/So-soll-der-Spritpreisdeckel-funktionieren-id31601267.html",
-          "published": "2026-12-02T09:16:12+00:00",
-          "summary": "Noch können Autofahrer aufatmen - sorgt doch der Tankrabatt für halbwegs erträgliche Preise an den Tankstellen. Im Januar ist allerdings Schluss damit, dafür kommt der Spritpreisdeckel. Doch worum …"
+          "title": "Kontrast bei Geschlechtern: Vor allem junge Menschen machen Schulden beim Online-Shopping",
+          "link": "https://www.n-tv.de/wirtschaft/Vor-allem-junge-Menschen-machen-Schulden-beim-Online-Shopping-id31605860.html",
+          "published": "2026-12-03T10:37:58+00:00",
+          "summary": "\"Jetzt shoppen, später zahlen\": Mit diesem Angebot locken viele Online-Händler. Doch nicht jeder kann seine Rechnungen begleichen. Eine Auswertung der Schuldnerberatung zeigt, wer besonders häufig …"
         },
         {
-          "title": "Firmenkauf aus Ärger: Berkshire Hathaway ist Warren Buffetts größte Fehlinvestition",
-          "link": "https://www.n-tv.de/wirtschaft/Berkshire-Hathaway-ist-Warren-Buffetts-groesste-Fehlinvestition-article25747088.html",
-          "published": "2026-12-02T08:45:00+00:00",
-          "summary": "Seit 60 Jahren steht Investorenlegende Warren Buffett an der Spitze von Berkshire Hathaway. Natürlich unterlaufen ihm in einer solch langen Zeit auch größere und kleinere Fehlentscheidungen. Seine …"
+          "title": "Energie ohne Wind und Sonne: Dunkelflaute treibt Börsenstrompreis auf historisches Hoch",
+          "link": "https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html",
+          "published": "2026-12-03T09:50:15+00:00",
+          "summary": "Wenig Wind und kaum Sonne lassen die Strompreise in Deutschland in die Höhe schnellen. Am Nachmittag erreicht der Börsenstrompreis einen historischen Höchststand. Besonders für Haushalte mit …"
         },
         {
-          "title": "Gefahr für Aufschwung: Massiver Materialmangel wird für Elektroindustrie zum Problem",
-          "link": "https://www.n-tv.de/wirtschaft/Massiver-Materialmangel-wird-fuer-Elektroindustrie-zum-Problem-id31601194.html",
-          "published": "2026-12-02T08:41:08+00:00",
-          "summary": "Die deutsche Elektroindustrie könnte maßgeblich zu einer konjunkturellen Erholung in Deutschland beitragen. Gäbe es da nicht die Materialengpässe, die jedes zweite Unternehmen betreffen."
+          "title": "Befragung im US-Kongress: Aussagen von Nvidias Chefjurist schüren Zweifel an Huang",
+          "link": "https://www.n-tv.de/wirtschaft/Aussagen-von-Nvidias-Chefjurist-schueren-Zweifel-an-Huang-id31604930.html",
+          "published": "2026-12-03T04:22:23+00:00",
+          "summary": "Jensen Huangs Kreuzverhör im US-Kongress verläuft für die Abgeordneten wenig zufriedenstellend. Oft verweist der Nvidia-Chef auf Gedächtnislücken oder erklärt sich für nicht zuständig. Sein …"
         },
         {
-          "title": "Kongressmitglieder grillen Huang: Nvidia-Chef ließ Handy und Computer bei seiner Geliebten",
-          "link": "https://www.n-tv.de/wirtschaft/Nvidia-Chef-liess-Handy-und-Computer-bei-seiner-Geliebten-id31600873.html",
-          "published": "2026-12-02T06:23:39+00:00",
-          "summary": "Wie sehr war der Nvidia-Chef Huang ein Risiko für die nationale Sicherheit der USA? In einer fast zwölfstündigen Anhörung vor Kongressmitgliedern zeigt er sich zwar auffallend ahnungslos. Doch muss …"
+          "title": "Dow legt zu: Nvidia-Skandal zieht Nasdaq runter",
+          "link": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-zieht-Nasdaq-runter-id31604601.html",
+          "published": "2026-12-02T22:04:46+00:00",
+          "summary": "Nvidia-Chef Huang wird dieser Tage vom US-Kongress befragt. Antworten, die die Wall Street zunächst zufriedenstellten, kommen bei den Abgeordneten weniger gut an. Ihre Vortagsgewinne büßt die Aktie …"
         },
         {
-          "title": "Zum Tode von Warren Buffett: Der Mann, der Geldgeschäfte wie einen \"Stepptanz\" genoss",
-          "link": "https://www.n-tv.de/wirtschaft/Der-Mann-der-Geldgeschaefte-wie-einen-Stepptanz-genoss-article23840905.html",
-          "published": "2026-12-02T03:32:54+00:00",
-          "summary": "Mit eiserner Disziplin, viel Scharfsinn, aber auch großer Bodenständigkeit hat Warren Buffett sich und andere extrem reich gemacht. Er war nicht nur ein Ausnahmeinvestor, sondern auch einer der …"
+          "title": "Streit um Nazi-Konten: US-Senator stellt Banklizenz der UBS infrage",
+          "link": "https://www.n-tv.de/wirtschaft/US-Senator-stellt-Banklizenz-der-UBS-infrage-id31604447.html",
+          "published": "2026-12-02T21:17:22+00:00",
+          "summary": "Die Aufarbeitung der Vergangenheit der übernommenen Credit Suisse bringt die UBS in den USA unter Druck. Ein einflussreicher Republikaner fordert nun von der Regierung Antworten."
         }
       ],
       "error": null
@@ -133,13 +133,25 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: DAX setzt Erholung fort",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-          "published": "2026-12-02T09:48:26+00:00",
-          "summary": "Der DAX ist mit leichten Gewinnen in den Tag gestartet. Die Technologiemärkte haben sich etwas beruhigt, auch wenn KI-Vorreiter Nvidia weiter Schlagzeilen liefert. Störfeuer kommt vom Ölmarkt."
+          "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
+          "published": "2026-12-03T13:37:36+00:00",
+          "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken …"
         },
         {
-          "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
+          "title": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+          "published": "2026-12-03T09:48:37+00:00",
+          "summary": "Der DAX rückt weiter vor - trotz schwacher US-Technologietitel. Vor dem US-Arbeitsmarktbericht am Freitag könnten die Anleger aber eher zurückhaltend bleiben."
+        },
+        {
+          "title": "Marktbericht: Ölpreise legen wieder zu",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html",
+          "published": "2026-12-02T13:07:03+00:00",
+          "summary": "Das Thema Ölpreise ist zurück an den Märkten. Angriffe auf Öltanker im Persischen Golf haben die Notierungen steigen lassen - und sorgen für wachsende Nervosität unter Anlegern."
+        },
+        {
+          "title": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
           "published": "2026-12-02T06:46:37+00:00",
           "summary": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch …"
@@ -149,18 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
           "published": "2026-12-01T12:52:04+00:00",
           "summary": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung in Peking hat nun mit einer ungewöhnlichen Anordnung in den Markt eingegriffen. Weitere Eingriffe könnten folgen."
-        },
-        {
-          "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
-          "published": "2026-11-30T16:18:03+00:00",
-          "summary": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von …"
-        },
-        {
-          "title": "Kurskapriolen im November: Von Höhenflügen und Abstürzen",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html",
-          "published": "2026-11-30T13:38:25+00:00",
-          "summary": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Commerzbank-Tochter: Das Null-Kunden-Problem der einstigen Vorzeigebank Comdirect",
-          "link": "https://www.wiwo.de/unternehmen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273109.html",
-          "published": "2026-12-02T09:33:00+00:00",
-          "summary": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt."
+          "title": "Außenpolitik: Russischer Botschafter nach Drohnen-Absturz einbestellt",
+          "link": "https://www.wiwo.de/politik/ausland/deutsche-botschaft-in-kiew-russischer-botschafter-nach-drohnen-absturz-einbestellt/100274686.html",
+          "published": "2026-12-03T14:14:00+00:00",
+          "summary": "Bei einem Drohnen-Absturz wurde die deutsche Botschaft in Kiew beschädigt. Ob es ein gezielter Angriff war, ist noch unklar."
         },
         {
-          "title": "Renten-Einigung: „Steigende Beitragssätze und die Kapitalrente – das wird schon wehtun“",
-          "link": "https://www.wiwo.de/politik/deutschland/die-koalition-einigt-sich-bei-der-rente-doch-was-bringt-diese-reform-wirklich/100274049.html",
-          "published": "2026-12-02T09:29:00+00:00",
-          "summary": "Der Deal bei der Rente mit 63 lenkt davon ab, dass die Regierung in einem zentralen Punkt keine Klarheit schafft. Ökonom Martin Werding erklärt, was auf Beschäftigte zukommt."
+          "title": "Zinsroulette: Das steckt hinter dem irren Tagesgeld-Kampf",
+          "link": "https://www.wiwo.de/finanzen/geldanlage/tagesgeld-das-steckt-hinter-dem-zinskampf-der-banken/100274373.html",
+          "published": "2026-12-03T14:09:58+00:00",
+          "summary": "Mit seinem Fünf-Prozent-Zins heizt Trade Republic den Wettbewerb um Kundeneinlagen weiter an. Was solche Lockangebote überhaupt bringen."
         },
         {
-          "title": "Börsengänge: Welche Börsenneulinge Anleger 2027 in Deutschland erwarten können",
-          "link": "https://www.wiwo.de/finanzen/boerse/boersengaenge-2027-in-deutschland-die-wichtigsten-kandidaten/100272695.html",
-          "published": "2026-12-02T09:01:00+00:00",
-          "summary": "Das Umfeld für Börsengänge bleibt schwierig. Nächstes Jahr können Anleger trotzdem mit einigen interessanten Kandidaten rechnen."
+          "title": "Automarkt: E-Auto-Boom in Deutschland hält an",
+          "link": "https://www.wiwo.de/unternehmen/auto/automarkt-e-auto-boom-in-deutschland-haelt-an/100274844.html",
+          "published": "2026-12-03T14:09:14+00:00",
+          "summary": "Elektroautos sind in Deutschland weiterhin gefragt. Im November wurden fast 100.000 E-Autos neu zugelassen. Ein Experte warnt davor, das als nachhaltige Erholung zu deuten."
         },
         {
-          "title": "Medikamente: Warum Pharmaunternehmen ihre Investitionen in Deutschland streichen",
-          "link": "https://www.wiwo.de/unternehmen/industrie/pharmaindustrie-deutschland-die-wut-der-unternehmen-auf-die-politik/100272936.html",
-          "published": "2026-12-02T09:00:00+00:00",
-          "summary": "Bayer nimmt ein Medikament vom deutschen Markt. Die Medikamentenhersteller klagen über niedrigere Preise und höhere Abgaben. Einige Politiker wollen gegensteuern."
+          "title": "BörsenTag: Die Angst der Wall Street vor der Fed",
+          "link": "https://www.wiwo.de/finanzen/boerse/fed-zinserhoehung-droht-warum-tech-und-ki-aktien-zittern/100274772.html",
+          "published": "2026-12-03T14:03:41+00:00",
+          "summary": "Die US-Anleiherenditen steigen, die Aussichten auf ein baldiges Ende der Zinserhöhungen schwinden zusehends. Keine guten Nachrichten für Techaktien."
         },
         {
-          "title": "China: Warum Chinas Städten das Geld ausgeht",
-          "link": "https://www.wiwo.de/politik/ausland/chinas-immobilienkrise-die-versteckten-schulden-der-kommunen/100261907.html",
-          "published": "2026-12-02T08:54:00+00:00",
-          "summary": "Chinas Kommunen verlieren eine wichtige Einnahmequelle: Baulandverkäufe brechen weg, und Altschulden lasten auf der Wirtschaft. Das hat auch Folgen für deutsche Firmen."
+          "title": "Bitcoin-Hashrate: Bitcoin-Kurs crasht – Hashrate bleibt stabil",
+          "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-crasht-hashrate-bleibt-stabil-was-die-rate-ueber-das-netzwerk-aussagt/29214032.html",
+          "published": "2026-12-03T13:58:00+00:00",
+          "summary": "Während der Bitcoin-Kurs auf den niedrigste Stand seit zwei Jahren fällt, bewegt sich die Hashrate weiterhin um die Marke von einem Zetahash. Doch was bedeutet dieser Wert eigentlich?"
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Wie laut darf es im Büro sein? Für konzentrierte Arbeit gilt eine klare Grenze",
-          "link": "https://www.ingenieur.de/wie-laut-darf-es-im-buro-sein-fur-konzentrierte-arbeit-gilt-eine-klare-grenze-ae5eeba9-e751-4c5e-8013-ee49c662580a/",
-          "published": "2026-12-02T09:00:00+00:00",
-          "summary": "Offene Bürolandschaften sollen den Austausch fördern. Doch Gespräche, Telefonate und lange Nachhallzeiten erschweren konzentriertes Arbeiten."
+          "title": "Hohlwellenbremsen für Torquemotoren: Sicher halten trotz freier Mitte",
+          "link": "https://www.ingenieur.de/hohlwellenbremsen-fur-torquemotoren-sicher-halten-trotz-freier-mitte-3a0ca0a4-b559-48b7-8ac7-2ce92c45561a/",
+          "published": "2026-12-03T13:00:00+00:00",
+          "summary": "Elektromagnetische Hohlwellenbremsen von Mayr Antriebstechnik ergänzen rahmenlose Torquemotoren von Alva Industries. Die kundenspezifischen Lösungen verbinden eine kompakte Bauform mit einer freien …"
         },
         {
-          "title": "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
-          "link": "https://www.ingenieur.de/der-erste-computer-der-welt-entstand-1941-in-kreuzberg-1943-lag-er-in-trummern-3c281bcf-a0d8-4c83-91cd-76b9267217d2/",
-          "published": "2026-12-01T15:30:00+00:00",
-          "summary": "Am 12. Mai 1941 wurde in der Methfesselstraße 7 in Berlin-Kreuzberg Computergeschichte geschrieben: Mit Konrad Zuses Z3 ging der erste funktionsfähige, frei programmierbare, auf binären Prinzipien …"
+          "title": "Amazon floppte mehrfach: Was Mittelständler daraus lernen können",
+          "link": "https://www.ingenieur.de/amazon-floppte-mehrfach-was-mittelstandler-daraus-lernen-konnen-9ee80bcb-424c-4a1e-bbb0-2a3fe3599ae2/",
+          "published": "2026-12-03T12:30:00+00:00",
+          "summary": "Amazon gilt als eines der innovativsten Unternehmen der Welt. Im Buch \"The Secret Playbook\" erklären ehemalige Manager, welche Methoden dahinterstecken und wie sie sich auf KMU übertragen lassen."
         },
         {
-          "title": "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
-          "link": "https://www.ingenieur.de/alte-liebe-warum-cuxhavens-wahrzeichen-110-m-in-die-hohe-wachst-dee553c6-f05a-4b7c-9e1c-4e7a2a53f958/",
-          "published": "2026-12-01T14:30:00+00:00",
-          "summary": "Die Alte Liebe in Cuxhaven wird für rund 5,5 Mio. € teilweise neu errichtet. Während die untere Aussichtsplattform angehoben wird, setzen die vorhandene Gründung und heutige Lastanforderungen der …"
+          "title": "Bahnausbau: Wie viele Jahrzehnte sollen unsere Nachbarn noch warten?",
+          "link": "https://www.ingenieur.de/bahnausbau-wie-viele-jahrzehnte-sollen-unsere-nachbarn-noch-warten-22faf73b-23bb-4486-9dc8-1d2440b7107f/",
+          "published": "2026-12-03T12:00:13+00:00",
+          "summary": "Unsere Nachbarn treiben Tunnel durch die Alpen, bauen Güterverkehrsstrecken und elektrifizieren Bahnverbindungen. Deutschland diskutiert noch über die Anschlüsse. Seit Jahrzehnten."
         },
         {
-          "title": "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
-          "link": "https://www.ingenieur.de/1-mio-komponenten-pro-jahr-europas-quantenindustrie-will-in-serie-gehen-fce0b0a5-6655-4ba0-a386-eb5c4439fc97/",
-          "published": "2026-12-01T14:00:00+00:00",
-          "summary": "Drei europäische Quantencomputing-Unternehmen haben in diesem Jahr 339 Mio. € eingeworben. Das französische Unternehmen Quandela will nun seine Halbleiterproduktion von einigen Tausend auf mehrere …"
+          "title": "Die Baustelle als Fabrik ohne Dach",
+          "link": "https://www.ingenieur.de/die-baustelle-als-fabrik-ohne-dach-a28b5459-612c-4524-9afb-736ebf0ce283/",
+          "published": "2026-12-03T11:30:00+00:00",
+          "summary": "Baustellenlogistik ist oft von Verzögerungen, Engpässen und unkoordinierten Abläufen geprägt. Dabei lässt sich die Baustelle wie ein temporäres Produktionssystem organisieren."
         },
         {
-          "title": "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
-          "link": "https://www.ingenieur.de/schlechte-fuhrung-so-treiben-chefs-firmen-in-skandale-wie-dieselgate-49a494d1-7786-40a1-94c1-5383765864f7/",
-          "published": "2026-12-01T13:30:00+00:00",
-          "summary": "Schlechte Führung kostet Unternehmen nicht nur Motivation, sondern bremst auch die Innovationskraft. Und wenn Ziele unrealistisch werden und über Probleme nicht geredet werden darf, wächst der Anreiz …"
+          "title": "Netto nur 400.000: KI schafft mehr Jobs, als sie vernichtet – aber in anderen Berufen",
+          "link": "https://www.ingenieur.de/netto-nur-400-000-ki-schafft-mehr-jobs-als-sie-vernichtet-nur-in-anderen-berufen-d9780bae-dd27-44d4-8a0c-9aa21bf8b12d/",
+          "published": "2026-12-03T11:01:35+00:00",
+          "summary": "Bis 2032 entstehen laut Weltwirtschaftsforum weltweit 217 Mio. neue Jobs, 128 Mio. fallen weg. KI ist in beide Richtungen der größte Treiber. Welche Berufe gewinnen, welche verlieren und warum jeder …"
         }
       ],
       "error": null
