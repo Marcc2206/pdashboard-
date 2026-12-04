@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:26:39+00:00",
+  "generatedAt": "2026-12-04T08:51:16+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Vögel über dem Salzsee von Larnaka, Wanderkunstwerk \"Helios\", Rifffisch Wakanda",
-          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10604.html",
-          "published": "2026-12-03T14:22:22+00:00",
+          "title": "\"Schwerer Zwischenfall bei Routinearbeiten\", Alexander Franz, ARD-aktuell, zu Vorfall an russischem Atomzentrum",
+          "link": "https://www.tagesschau.de/video/video-1694952.html",
+          "published": "2026-12-04T08:39:25+00:00",
           "summary": ""
         },
         {
-          "title": "Russland setzt Angriffe auf Kiew unvermittelt fort",
-          "link": "https://www.tagesschau.de/video/video-1694494.html",
-          "published": "2026-12-03T14:18:20+00:00",
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1694954.html",
+          "published": "2026-12-04T08:39:02+00:00",
           "summary": ""
         },
         {
-          "title": "EU-Kommission wirft Meta vor, zu wenig gegen Betrugsanzeigen vorzugehen",
-          "link": "https://www.tagesschau.de/video/video-1694500.html",
-          "published": "2026-12-03T14:17:43+00:00",
+          "title": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
+          "link": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
+          "published": "2026-12-04T08:22:30+00:00",
+          "summary": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht."
+        },
+        {
+          "title": "Retrospektive Takashi Murakami, KAI Water Culture House in Kopenhagen, Maya-Gräber in Guatemala",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10606.html",
+          "published": "2026-12-04T08:16:41+00:00",
           "summary": ""
         },
         {
-          "title": "Philipp Jahn, ARD Berlin, zur Reaktion von Außenminister Wadephul nach dem russischen Angriff nahe der deutschen Botschaft in Kiew",
-          "link": "https://www.tagesschau.de/video/video-1694502.html",
-          "published": "2026-12-03T14:17:13+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Lagebericht des Bundeskriminalamtes: Immer mehr türkeistämmige Mafiabanden",
-          "link": "https://www.tagesschau.de/video/video-1694508.html",
-          "published": "2026-12-03T14:14:37+00:00",
-          "summary": ""
+          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+          "published": "2026-12-04T08:01:45+00:00",
+          "summary": "Am Freitag ist es oft trüb durch Nebel oder hochnebelartige Bewölkung, aber meist bleibt es trocken. Bevorzugt vom Südwesten bis zum Niederrhein sowie in den Hochlagen scheint regional die Sonne. Die …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Sachsen-Anhalt: Früherer CDU-Finanzsenator könnte AfD-Minister werden",
-          "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-frueherer-cdu-finanzsenator-koennte-afd-minister-werden/100274696.html",
-          "published": "2026-12-03T14:11:22+00:00",
-          "summary": "Peter Kurth könnte in einer AfD-Regierung in Sachsen-Anhalt für Finanzen und Wirtschaft zuständig werden. Für die Staatskanzlei soll zudem eine noch heiklere Personalie im Gespräch sein."
+          "title": "Nuklearforschung: Zwischenfall in russischem Atomforschungsinstitut",
+          "link": "https://www.handelsblatt.com/politik/international/nuklearforschung-zwischenfall-in-russischem-atomforschungsinstitut/100275039.html",
+          "published": "2026-12-04T08:42:37+00:00",
+          "summary": "In Sarow wird seit Jahrzehnten an Nukleartechnik und Atombomben geforscht. Nun meldet das Institut eine „außerplanmäßige Lage“. Viele Details sind zunächst noch unklar."
         },
         {
-          "title": "Versorgung: Zum Facharzt binnen sieben Tagen - wie soll das laufen?",
-          "link": "https://www.handelsblatt.com/politik/deutschland/versorgung-zum-facharzt-binnen-sieben-tagen-wie-soll-das-laufen/100274727.html",
-          "published": "2026-12-03T14:06:05+00:00",
-          "summary": "Viele Kassenpatienten sind frustriert, wenn eine Behandlung bei einem Spezialisten erst in Monaten zu haben ist. Ein neuer Anspruch soll künftig mehr Tempo garantieren - aber nicht in allen Fällen."
+          "title": "Vermögen: Wann sich ein Ehevertrag lohnt – und was er kostet",
+          "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-paare-einen-ehevertrag-abschliessen-sollten/100224359.html",
+          "published": "2026-12-04T08:42:00+00:00",
+          "summary": "Ein Ehevertrag gilt als unromantisch. Doch ohne Vertrag gelten starre Regeln. Für Unternehmer, Immobilienbesitzer und Paare mit Kindern kann das teuer werden."
         },
         {
-          "title": "Commerzbank: Unicredit will Misstrauensvoten gegen alle Vorstände",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-unicredit-will-misstrauensvoten-gegen-alle-vorstaende/100274849.html",
-          "published": "2026-12-03T14:03:20+00:00",
-          "summary": "Die italienische Bank hat angekündigt, über den Vertrauensentzug gegen alle sieben Vorstandsmitglieder abstimmen zu lassen. Ob sie allen das Vertrauen entziehen will, ist noch unklar."
+          "title": "Dax aktuell: Dax verliert zu Handelsbeginn – US-Jobdaten im Fokus",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-verliert-zu-handelsbeginn-us-jobdaten-im-fokus/100275023.html",
+          "published": "2026-12-04T08:41:16+00:00",
+          "summary": "Den Freitag beginnt der deutsche Leitindex im Minus. Für Verunsicherung sorgte weiter unter anderem eine gemeinsame Warnung von US-Tech-Konzernen vor Risiken bei der Datenverschlüsselung."
         },
         {
-          "title": "Kommentar: Huang spielt den Ahnungslosen – und Trump hilft ihm",
-          "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-huang-spielt-den-ahnungslosen-und-trump-hilft-ihm/100273907.html",
-          "published": "2026-12-03T14:00:53+00:00",
-          "summary": "Nach elf Stunden Verhör gibt sich der Nvidia-Chef unschuldig, der US-Präsident will ihn „seine Geschäfte machen lassen“. Doch der Kongress sollte sein Ziel nicht bei Huang allein suchen."
+          "title": "Familienunternehmen: „Das Internet hat das Feierabendbier verdrängt“",
+          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/fabian-veltins-veltins-war-immer-nah-am-verbraucher/100270540.html",
+          "published": "2026-12-04T08:37:00+00:00",
+          "summary": "In seinem ersten Interview erzählt der Neffe von Alleininhaberin Susanne Veltins, wie die Brauerei der Bierkrise trotzt. Der Marketing-Geschäftsführer und Brauereichef in spe denkt sogar an Zukäufe."
         },
         {
-          "title": "Cyberdevisen: KI-Sorgen erreichen den Kryptomarkt – Bitcoin bricht an einem Tag um 15 Prozent ein",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-faellt-auf-zwei-jahres-tief/100274676.html",
-          "published": "2026-12-03T14:00:31+00:00",
-          "summary": "Am Kryptomarkt wachsen die Sicherheitsbedenken. Der Bitcoin fällt dadurch auf unter 51.000 Dollar. Ein Experte warnt in einem Extremszenario nun vor einem Absturz auf 10.000 Dollar."
+          "title": "Kfz-Steuer: Werden Elektroautos bald höher besteuert als Verbrenner?",
+          "link": "https://www.handelsblatt.com/politik/deutschland/kfz-steuer-werden-elektroautos-bald-hoeher-besteuert-als-verbrenner/100274996.html",
+          "published": "2026-12-04T08:36:58+00:00",
+          "summary": "Mit dem Elektro-Boom verliert der Staat mehrere Milliarden Euro Kfz-Steuer. Darum sollen künftig auch E-Autos zahlen. Das Finanzministerium macht dafür erste Vorschläge."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Kontrast bei Geschlechtern: Vor allem junge Menschen machen Schulden beim Online-Shopping",
-          "link": "https://www.n-tv.de/wirtschaft/Vor-allem-junge-Menschen-machen-Schulden-beim-Online-Shopping-id31605860.html",
-          "published": "2026-12-03T10:37:58+00:00",
-          "summary": "\"Jetzt shoppen, später zahlen\": Mit diesem Angebot locken viele Online-Händler. Doch nicht jeder kann seine Rechnungen begleichen. Eine Auswertung der Schuldnerberatung zeigt, wer besonders häufig …"
+          "title": "Mit umstrittener Kameratechnik: Musk stellt weltweit autonome Teslas für 2027 in Aussicht",
+          "link": "https://www.n-tv.de/wirtschaft/Musk-stellt-weltweit-autonome-Teslas-fuer-2027-in-Aussicht-id31609229.html",
+          "published": "2026-12-04T06:00:42+00:00",
+          "summary": "Elon Musk ist bekannt für große Versprechen, die er nicht immer einhält. Nun steckt er sich ein neues, ambitioniertes Ziel: Tesla soll beim autonomen Fahren die Führung übernehmen. Während die …"
         },
         {
-          "title": "Energie ohne Wind und Sonne: Dunkelflaute treibt Börsenstrompreis auf historisches Hoch",
-          "link": "https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html",
-          "published": "2026-12-03T09:50:15+00:00",
-          "summary": "Wenig Wind und kaum Sonne lassen die Strompreise in Deutschland in die Höhe schnellen. Am Nachmittag erreicht der Börsenstrompreis einen historischen Höchststand. Besonders für Haushalte mit …"
+          "title": "Gegen sinkende Einnahmen: Bericht: Finanzministerium plant Kfz-Steuer für E-Autos ab 2031",
+          "link": "https://www.n-tv.de/wirtschaft/Bericht-Finanzministerium-plant-Kfz-Steuer-fuer-E-Autos-ab-2031-id31609051.html",
+          "published": "2026-12-04T04:15:20+00:00",
+          "summary": "Die Einnahmen aus der Kfz-Abgabe sinken seit Jahren spürbar. Laut einem Bericht soll daher die Befreiung für E-Autos nach 2030 auslaufen. Auch die Bemessungsgrundlage steht vor einem Umbau."
         },
         {
-          "title": "Befragung im US-Kongress: Aussagen von Nvidias Chefjurist schüren Zweifel an Huang",
-          "link": "https://www.n-tv.de/wirtschaft/Aussagen-von-Nvidias-Chefjurist-schueren-Zweifel-an-Huang-id31604930.html",
-          "published": "2026-12-03T04:22:23+00:00",
-          "summary": "Jensen Huangs Kreuzverhör im US-Kongress verläuft für die Abgeordneten wenig zufriedenstellend. Oft verweist der Nvidia-Chef auf Gedächtnislücken oder erklärt sich für nicht zuständig. Sein …"
+          "title": "Zehn Prozent ab 2027: EU-Kommission stemmt sich gegen Zölle auf E-Autos in Großbritannien",
+          "link": "https://www.n-tv.de/wirtschaft/EU-Kommission-stemmt-sich-gegen-Zoelle-auf-E-Autos-in-Grossbritannien-id31608976.html",
+          "published": "2026-12-04T03:02:03+00:00",
+          "summary": "Der lange Arm des Brexit: Der Austritt Großbritanniens aus der EU zieht Zölle auf E-Autos nach sich. Die sollten 2024 kommen, wurden aber um drei Jahre verschoben. Nun stemmt sich die Kommission …"
         },
         {
-          "title": "Dow legt zu: Nvidia-Skandal zieht Nasdaq runter",
-          "link": "https://www.n-tv.de/wirtschaft/Nvidia-Skandal-zieht-Nasdaq-runter-id31604601.html",
-          "published": "2026-12-02T22:04:46+00:00",
-          "summary": "Nvidia-Chef Huang wird dieser Tage vom US-Kongress befragt. Antworten, die die Wall Street zunächst zufriedenstellten, kommen bei den Abgeordneten weniger gut an. Ihre Vortagsgewinne büßt die Aktie …"
+          "title": "Nvidia-Chef in Anhörung: Trump: Kongress kann mit Huang machen, was er will",
+          "link": "https://www.n-tv.de/wirtschaft/Trump-Kongress-kann-mit-Huang-machen-was-er-will-id31608879.html",
+          "published": "2026-12-04T01:07:35+00:00",
+          "summary": "Nvidia-Chef Huang und seine Affäre stürzen das Unternehmen in die Krise. Nur Tage nach seinem Rücktritt kehrt er zurück, auch dank US-Präsident Trump. Angesichts der Befragung des Tech-Moguls durch …"
         },
         {
-          "title": "Streit um Nazi-Konten: US-Senator stellt Banklizenz der UBS infrage",
-          "link": "https://www.n-tv.de/wirtschaft/US-Senator-stellt-Banklizenz-der-UBS-infrage-id31604447.html",
-          "published": "2026-12-02T21:17:22+00:00",
-          "summary": "Die Aufarbeitung der Vergangenheit der übernommenen Credit Suisse bringt die UBS in den USA unter Druck. Ein einflussreicher Republikaner fordert nun von der Regierung Antworten."
+          "title": "Bitcoin auf Zweijahrestief: Angst vor Quantencomputern treiben US-Cybersecurity-Aktien an",
+          "link": "https://www.n-tv.de/wirtschaft/Angst-vor-Quantencomputern-treiben-US-Cybersecurity-Aktien-an-id31608814.html",
+          "published": "2026-12-03T23:56:48+00:00",
+          "summary": "Die stundenlange Anhörung von Jensen Huang durch den US-Kongress wirkt sich negativ auf die Aktie von Nvidia aus. Konkurrierende Halbleiterkonzerne legen dagegen zu. Noch besser läuft es an der Wall …"
         }
       ],
       "error": null
@@ -133,16 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
+          "title": "Marktbericht: Anleger warten auf US-Jobdaten",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+          "published": "2026-12-04T06:29:50+00:00",
+          "summary": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt …"
+        },
+        {
           "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
           "published": "2026-12-03T13:37:36+00:00",
           "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken …"
-        },
-        {
-          "title": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-          "published": "2026-12-03T09:48:37+00:00",
-          "summary": "Der DAX rückt weiter vor - trotz schwacher US-Technologietitel. Vor dem US-Arbeitsmarktbericht am Freitag könnten die Anleger aber eher zurückhaltend bleiben."
         },
         {
           "title": "Marktbericht: Ölpreise legen wieder zu",
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Außenpolitik: Russischer Botschafter nach Drohnen-Absturz einbestellt",
-          "link": "https://www.wiwo.de/politik/ausland/deutsche-botschaft-in-kiew-russischer-botschafter-nach-drohnen-absturz-einbestellt/100274686.html",
-          "published": "2026-12-03T14:14:00+00:00",
-          "summary": "Bei einem Drohnen-Absturz wurde die deutsche Botschaft in Kiew beschädigt. Ob es ein gezielter Angriff war, ist noch unklar."
+          "title": "Stromproduktion: Fast zwei Drittel des Stroms aus erneuerbarer Energie",
+          "link": "https://www.wiwo.de/unternehmen/energie/stromproduktion-fast-zwei-drittel-des-stroms-aus-erneuerbarer-energie/100275035.html",
+          "published": "2026-12-04T08:43:37+00:00",
+          "summary": "Strom aus Wind, Sonne und Biomasse erreicht im dritten Quartal einen Rekordanteil an der deutschen Stromproduktion. Und auch Kohlekraftwerke legen an Bedeutung zu."
         },
         {
-          "title": "Zinsroulette: Das steckt hinter dem irren Tagesgeld-Kampf",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/tagesgeld-das-steckt-hinter-dem-zinskampf-der-banken/100274373.html",
-          "published": "2026-12-03T14:09:58+00:00",
-          "summary": "Mit seinem Fünf-Prozent-Zins heizt Trade Republic den Wettbewerb um Kundeneinlagen weiter an. Was solche Lockangebote überhaupt bringen."
+          "title": "KI-Abhängigkeit: KI-Sorgen schicken Asiens Börsen auf Talfahrt",
+          "link": "https://www.wiwo.de/finanzen/boerse/ki-abhaengigkeit-ki-sorgen-schicken-asiens-boersen-auf-talfahrt/100275012.html",
+          "published": "2026-12-04T08:31:00+00:00",
+          "summary": "Der KI-Boom gerät an den asiatischen Börsen ins Wanken. OpenAIs Umsatzziele belasten Halbleiterwerte und schüren Sorgen um die Rentabilität."
         },
         {
-          "title": "Automarkt: E-Auto-Boom in Deutschland hält an",
-          "link": "https://www.wiwo.de/unternehmen/auto/automarkt-e-auto-boom-in-deutschland-haelt-an/100274844.html",
-          "published": "2026-12-03T14:09:14+00:00",
-          "summary": "Elektroautos sind in Deutschland weiterhin gefragt. Im November wurden fast 100.000 E-Autos neu zugelassen. Ein Experte warnt davor, das als nachhaltige Erholung zu deuten."
+          "title": "Bitcoin-Kurs aktuell: Kurs gibt auch am Freitag nach – Bitcoin fällt unter die 51.000-Dollar-Marke",
+          "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-faellt-unter-die-51.000-dollar-marke/27382428.html",
+          "published": "2026-12-04T08:15:00+00:00",
+          "summary": "Die US-Inflation stieg im Oktober um 0,4 Prozent zum Vormonat. Experten hatten mit 0,3 Prozent gerechnet. Der Bitcoin-Kurs gibt nach."
         },
         {
-          "title": "BörsenTag: Die Angst der Wall Street vor der Fed",
-          "link": "https://www.wiwo.de/finanzen/boerse/fed-zinserhoehung-droht-warum-tech-und-ki-aktien-zittern/100274772.html",
-          "published": "2026-12-03T14:03:41+00:00",
-          "summary": "Die US-Anleiherenditen steigen, die Aussichten auf ein baldiges Ende der Zinserhöhungen schwinden zusehends. Keine guten Nachrichten für Techaktien."
+          "title": "Kandidat Ulrich Siegmund: So läuft die Wahl zum Ministerpräsidenten in Sachsen-Anhalt",
+          "link": "https://www.wiwo.de/politik/deutschland/ulrich-siegmund-wahl-zum-ministerpraesidenten-so-laeuft-es-in-sachsen-anhalt/100273671.html",
+          "published": "2026-12-04T08:11:00+00:00",
+          "summary": "Die AfD hat die absolute Mehrheit im Landtag von Sachsen-Anhalt knapp verpasst. Ulrich Siegmund fehlen drei Stimmen. Das sind die Folgen für die Ministerpräsidentenwahl."
         },
         {
-          "title": "Bitcoin-Hashrate: Bitcoin-Kurs crasht – Hashrate bleibt stabil",
-          "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-crasht-hashrate-bleibt-stabil-was-die-rate-ueber-das-netzwerk-aussagt/29214032.html",
-          "published": "2026-12-03T13:58:00+00:00",
-          "summary": "Während der Bitcoin-Kurs auf den niedrigste Stand seit zwei Jahren fällt, bewegt sich die Hashrate weiterhin um die Marke von einem Zetahash. Doch was bedeutet dieser Wert eigentlich?"
+          "title": "Gas, Strom, Sprit: So federn Sie Energiepreisschocks ab",
+          "link": "https://www.wiwo.de/unternehmen/energie/boersenstrompreis-steigt-ueber-einen-euro-je-kwh-wie-sie-energiepreis-schocks-trotzen/100274879.html",
+          "published": "2026-12-04T08:06:00+00:00",
+          "summary": "Die Preise für Gas, Strom und Treibstoffe engen den Spielraum privater Verbraucher ein. Was erwartet sie in den nächsten Monaten? Und wie können sie sich wappnen?"
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Hohlwellenbremsen für Torquemotoren: Sicher halten trotz freier Mitte",
+          "title": "Der Tag, an dem ich Warren Buffett traf",
+          "link": "https://www.ingenieur.de/der-tag-an-dem-ich-warren-buffet-traf-53045fb9-249b-416b-836d-0044a9c716f3/",
+          "published": "2026-12-03T17:00:00+00:00",
+          "summary": "Warren Buffett ist tot. Er war einer der reichsten Menschen der Welt, doch als ich ihn vor 20 Jahren auf einer Fachmesse in Stuttgart traf, beeindruckte mich etwas ganz anderes als sein Vermögen."
+        },
+        {
+          "title": "Bitcoin fällt um 12 %: Warum Apple, Google und die NSA jetzt warnen",
+          "link": "https://www.ingenieur.de/bitcoin-fallt-um-12-warum-apple-google-und-die-nsa-jetzt-warnen-f1f99ec8-d0f7-4804-acf9-32d41471347f/",
+          "published": "2026-12-03T14:30:00+00:00",
+          "summary": "Tech-Konzerne und NSA warnen vor KI-Risiken für gängige Verschlüsselung. Bitcoin verliert fast 12 %. Wie ernst die Lage ist und was Fachleute sagen."
+        },
+        {
+          "title": "Made in Europe: Würgt Brüssel die eigene Autoindustrie ab?",
+          "link": "https://www.ingenieur.de/made-in-europe-wurgt-brussel-die-eigene-autoindustrie-ab-8abf5062-b65b-4e9b-b3d7-7e153dde13d9/",
+          "published": "2026-12-03T14:00:00+00:00",
+          "summary": "Die Europäische Union will ihre Automobilindustrie vor der chinesischen Konkurrenz schützen. Doch neue Importbeschränkungen, Herkunftsvorschriften und drohende Exportzölle könnten ausgerechnet jene …"
+        },
+        {
+          "title": "Hohlwellenbremsen für Torquemotoren: So halten sie trotz freier Mitte",
           "link": "https://www.ingenieur.de/hohlwellenbremsen-fur-torquemotoren-sicher-halten-trotz-freier-mitte-3a0ca0a4-b559-48b7-8ac7-2ce92c45561a/",
           "published": "2026-12-03T13:00:00+00:00",
-          "summary": "Elektromagnetische Hohlwellenbremsen von Mayr Antriebstechnik ergänzen rahmenlose Torquemotoren von Alva Industries. Die kundenspezifischen Lösungen verbinden eine kompakte Bauform mit einer freien …"
+          "summary": "Roboterarme, schwenkbare Kameras und Tauchroboter arbeiten oft mit Motoren, die in der Mitte ein großes Loch haben. Durch diese Öffnung laufen Kabel und Leitungen. Fällt der Strom aus, muss eine …"
         },
         {
           "title": "Amazon floppte mehrfach: Was Mittelständler daraus lernen können",
           "link": "https://www.ingenieur.de/amazon-floppte-mehrfach-was-mittelstandler-daraus-lernen-konnen-9ee80bcb-424c-4a1e-bbb0-2a3fe3599ae2/",
           "published": "2026-12-03T12:30:00+00:00",
           "summary": "Amazon gilt als eines der innovativsten Unternehmen der Welt. Im Buch \"The Secret Playbook\" erklären ehemalige Manager, welche Methoden dahinterstecken und wie sie sich auf KMU übertragen lassen."
-        },
-        {
-          "title": "Bahnausbau: Wie viele Jahrzehnte sollen unsere Nachbarn noch warten?",
-          "link": "https://www.ingenieur.de/bahnausbau-wie-viele-jahrzehnte-sollen-unsere-nachbarn-noch-warten-22faf73b-23bb-4486-9dc8-1d2440b7107f/",
-          "published": "2026-12-03T12:00:13+00:00",
-          "summary": "Unsere Nachbarn treiben Tunnel durch die Alpen, bauen Güterverkehrsstrecken und elektrifizieren Bahnverbindungen. Deutschland diskutiert noch über die Anschlüsse. Seit Jahrzehnten."
-        },
-        {
-          "title": "Die Baustelle als Fabrik ohne Dach",
-          "link": "https://www.ingenieur.de/die-baustelle-als-fabrik-ohne-dach-a28b5459-612c-4524-9afb-736ebf0ce283/",
-          "published": "2026-12-03T11:30:00+00:00",
-          "summary": "Baustellenlogistik ist oft von Verzögerungen, Engpässen und unkoordinierten Abläufen geprägt. Dabei lässt sich die Baustelle wie ein temporäres Produktionssystem organisieren."
-        },
-        {
-          "title": "Netto nur 400.000: KI schafft mehr Jobs, als sie vernichtet – aber in anderen Berufen",
-          "link": "https://www.ingenieur.de/netto-nur-400-000-ki-schafft-mehr-jobs-als-sie-vernichtet-nur-in-anderen-berufen-d9780bae-dd27-44d4-8a0c-9aa21bf8b12d/",
-          "published": "2026-12-03T11:01:35+00:00",
-          "summary": "Bis 2032 entstehen laut Weltwirtschaftsforum weltweit 217 Mio. neue Jobs, 128 Mio. fallen weg. KI ist in beide Richtungen der größte Treiber. Welche Berufe gewinnen, welche verlieren und warum jeder …"
         }
       ],
       "error": null
