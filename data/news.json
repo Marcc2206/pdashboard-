@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:41:59+00:00",
+  "generatedAt": "2026-12-06T02:57:23+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
-          "published": "2026-12-05T21:11:37+00:00",
-          "summary": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft …"
-        },
-        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1695966.html",
-          "published": "2026-12-05T20:17:23+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1695990.html",
+          "published": "2026-12-06T02:07:44+00:00",
           "summary": ""
         },
         {
-          "title": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-          "link": "https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html",
-          "published": "2026-12-05T20:06:51+00:00",
-          "summary": "Der zum Tode verurteilte Attentäter von Fort Hood, Nidal Hasan, ist in Texas von einem Erschießungskommando hingerichtet worden. Es war die erste Exekution durch das US-Militär seit 65 Jahren."
+          "title": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82480.html",
+          "published": "2026-12-05T23:46:39+00:00",
+          "summary": ""
         },
         {
-          "title": "Grünen-Vorsitzende Brantner und Banaszak wiedergewählt",
-          "link": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html",
-          "published": "2026-12-05T19:36:07+00:00",
-          "summary": "Felix Banaszak und Franziska Brantner bleiben Parteichef der Grünen. Beim Parteitag in Berlin wurden beide in ihren Ämtern bestätigt. Bei der Auseinandersetzung über eine mögliche Vermögensteuer …"
+          "title": "Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1695974.html",
+          "published": "2026-12-05T22:49:02+00:00",
+          "summary": ""
         },
         {
-          "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
-          "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-          "published": "2026-12-05T19:32:54+00:00",
-          "summary": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand und gewann 2:1."
+          "title": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
+          "published": "2026-12-05T22:44:52+00:00",
+          "summary": ""
+        },
+        {
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13016.html",
+          "published": "2026-12-05T22:36:38+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Parteitag: Brantner und Banaszak bleiben Grünen-Chefs",
-          "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-bleiben-gruenen-chefs/100275252.html",
-          "published": "2026-12-05T20:39:05+00:00",
-          "summary": "Franziska Brantner und Felix Banaszak dürfen gemeinsam an der Grünen-Spitze bleiben. Sie wollen eine Partei, die auf Menschen außerhalb der eigenen Blase zugeht und ihnen nicht „auf den Sack geht“."
+          "title": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD",
+          "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html",
+          "published": "2026-12-06T01:56:40+00:00",
+          "summary": "Sollte der AfD-Politiker Siegmund mit Stimmen der CDU zum Ministerpräsidenten gewählt werden, fürchtet die Union einen Bruch der Koalition mit der SPD. Die Grünen warnen vor den Folgen."
         },
         {
-          "title": "Künstliche Intelligenz: OpenAI und Anthropic beschleunigen Wechsel zu Post-Quanten-Verschlüsselung",
-          "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-beschleunigen-wechsel-zu-post-quanten-verschluesselung/100275362.html",
-          "published": "2026-12-05T20:03:56+00:00",
-          "summary": "Die KI-Entwickler wollen die Sicherheitsvorkehrungen für ihre Modelle bis zum Ende der ersten Jahreshälfte 2027 verschärfen. Bei Tests seien Schwachstellen in der Kryptografie entdeckt worden."
+          "title": "AfD: CDU-Spitze warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
+          "link": "https://www.handelsblatt.com/politik/deutschland/afd-cdu-spitze-warnt-magdeburger-abgeordnete-vor-wahl-siegmunds/100275370.html",
+          "published": "2026-12-06T00:00:04+00:00",
+          "summary": "Vor der geheimen Ministerpräsidentenwahl in Sachsen-Anhalt warnt CDU-Generalsekretärin Hoppermann ihre Parteikollegen in Magdeburg, für den AfD-Mann zu stimmen. Auch Bundesministerinnen mahnen."
         },
         {
-          "title": "Terrorangriff in Unruheregion: Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet",
-          "link": "https://www.handelsblatt.com/politik/international/terrorangriff-in-unruheregion-armee-beendet-geiselnahme-in-pakistan-acht-arbeiter-getoetet/100275277.html",
-          "published": "2026-12-05T19:47:10+00:00",
-          "summary": "Angreifer überfallen ein Camp bei einer Gold- und Kupfermine in Pakistan. Sie töten acht Arbeiter. Pakistan wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken."
+          "title": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
+          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
+          "published": "2026-12-05T23:30:00+00:00",
+          "summary": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der …"
         },
         {
-          "title": "Todesstrafe: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-          "link": "https://www.handelsblatt.com/politik/international/todesstrafe-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/100275254.html",
-          "published": "2026-12-05T19:39:39+00:00",
-          "summary": "Noch kurz vor seinem Tod versuchte ein Attentäter, seine Hinrichtung zu stoppen. Vergebens. Nun ist er auf dem Militärstützpunkt in Texas hingerichtet worden. Dort hatte er einst ein Massaker verübt."
+          "title": "Handelsblatt-Adventskalender: Welches Arbeitsmodell wird 2027 in deutschen Unternehmen am stärksten an Bedeutung gewinnen?",
+          "link": "https://www.handelsblatt.com/was-bringt-2027-fuer-deutschland-und-die-wirtschaft/100090976.html",
+          "published": "2026-12-05T23:09:00+00:00",
+          "summary": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, eine Apple Watch „Series 12“ zu gewinnen."
         },
         {
-          "title": "+++ USA unter Trump +++: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-          "link": "https://www.handelsblatt.com/politik/international/usa-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/29669594.html",
-          "published": "2026-12-05T19:36:00+00:00",
-          "summary": "Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog."
+          "title": "+++ Ukraine-Krieg +++: Kreml nennt Gespräche mit den Europäern sinnlos",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-kreml-nennt-gespraeche-mit-den-europaeern-sinnlos/27982126.html",
+          "published": "2026-12-05T22:04:00+00:00",
+          "summary": "Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Russische Drohne gegen Weihnachtsbaum – Kinder verletzt +++ 600.000 russische Soldaten in der Ukraine getötet +++ Der …"
         }
       ],
       "error": null

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:42:01+00:00",
+  "generatedAt": "2026-12-06T02:57:26+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,12 +7,12 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-05T22:30",
-    "temperatur": -2.0,
-    "gefuehlt": -4.9,
-    "luftfeuchte": 99,
+    "zeit": "2026-12-06T03:45",
+    "temperatur": -2.3,
+    "gefuehlt": -5.3,
+    "luftfeuchte": 100,
     "niederschlag": 0.0,
-    "wind": 3.2,
+    "wind": 3.7,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
@@ -23,35 +23,22 @@
   },
   "tage": [
     {
-      "datum": "2026-12-05",
-      "max": 3.3,
-      "min": -2.4,
-      "regenwahrscheinlichkeit": 0,
-      "sonnenaufgang": "2026-12-05T08:17",
-      "sonnenuntergang": "2026-12-05T16:15",
-      "wetter": {
-        "code": 48,
-        "text": "Reifnebel",
-        "icon": "🌫️"
-      }
-    },
-    {
       "datum": "2026-12-06",
-      "max": 1.5,
-      "min": -2.9,
+      "max": 0.8,
+      "min": -2.6,
       "regenwahrscheinlichkeit": 0,
       "sonnenaufgang": "2026-12-06T08:18",
       "sonnenuntergang": "2026-12-06T16:14",
       "wetter": {
-        "code": 51,
-        "text": "Leichter Sprühregen",
-        "icon": "🌦️"
+        "code": 77,
+        "text": "Schneegriesel",
+        "icon": "🌨️"
       }
     },
     {
       "datum": "2026-12-07",
-      "max": 3.6,
-      "min": 1.0,
+      "max": 4.7,
+      "min": 0.8,
       "regenwahrscheinlichkeit": 20,
       "sonnenaufgang": "2026-12-07T08:19",
       "sonnenuntergang": "2026-12-07T16:14",
@@ -68,6 +55,19 @@
       "regenwahrscheinlichkeit": 75,
       "sonnenaufgang": "2026-12-08T08:21",
       "sonnenuntergang": "2026-12-08T16:14",
+      "wetter": {
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
+      }
+    },
+    {
+      "datum": "2026-12-09",
+      "max": 8.5,
+      "min": 3.1,
+      "regenwahrscheinlichkeit": 100,
+      "sonnenaufgang": "2026-12-09T08:22",
+      "sonnenuntergang": "2026-12-09T16:13",
       "wetter": {
         "code": 61,
         "text": "Leichter Regen",
