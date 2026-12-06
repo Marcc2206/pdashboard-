@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:57:23+00:00",
+  "generatedAt": "2026-12-06T12:51:48+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1695990.html",
-          "published": "2026-12-06T02:07:44+00:00",
+          "title": "Italiens Rechte bei Partei-Treffen von Ministerpräsidentin Meloni",
+          "link": "https://www.tagesschau.de/video/video-1696100.html",
+          "published": "2026-12-06T12:46:25+00:00",
           "summary": ""
         },
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82480.html",
-          "published": "2026-12-05T23:46:39+00:00",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82422.html",
+          "published": "2026-12-06T12:43:33+00:00",
           "summary": ""
         },
         {
-          "title": "Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1695974.html",
-          "published": "2026-12-05T22:49:02+00:00",
+          "title": "Bei Bundesparteitag der Grünen diskutieren Delegierte auch über KI-Infrastruktur",
+          "link": "https://www.tagesschau.de/video/video-1696096.html",
+          "published": "2026-12-06T12:42:45+00:00",
           "summary": ""
         },
         {
-          "title": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
-          "published": "2026-12-05T22:44:52+00:00",
+          "title": "\"We Are One - From Darkness to Light, Raureif, Dakar Fashion Week",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10610.html",
+          "published": "2026-12-06T12:12:10+00:00",
           "summary": ""
         },
         {
-          "title": "tagesthemen",
-          "link": "https://www.tagesschau.de/tagesthemen/tt-13016.html",
-          "published": "2026-12-05T22:36:38+00:00",
-          "summary": ""
+          "title": "Zu viele Nachlader - DSV-Frauen hoffen nur kurz",
+          "link": "https://www.sportschau.de/wintersport/biathlon/zu-viele-nachlader-dsv-frauen-hoffen-nur-kurz,staffel-frauen-hochfilzen-104.html",
+          "published": "2026-12-06T12:02:35+00:00",
+          "summary": "Die deutschen Biathletinnen sind in der ersten Staffel des Winters lange hinterhergelaufen. Die kleine Podiums-Hoffnung am Ende erfüllte sich nicht."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD",
-          "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html",
-          "published": "2026-12-06T01:56:40+00:00",
-          "summary": "Sollte der AfD-Politiker Siegmund mit Stimmen der CDU zum Ministerpräsidenten gewählt werden, fürchtet die Union einen Bruch der Koalition mit der SPD. Die Grünen warnen vor den Folgen."
+          "title": "Reformpläne: Koalition streitet weiter über geplante Rentenreform",
+          "link": "https://www.handelsblatt.com/politik/deutschland/reformplaene-koalition-streitet-weiter-ueber-geplante-rentenreform/100275436.html",
+          "published": "2026-12-06T12:19:58+00:00",
+          "summary": "Die Regierung streitet über die Rente – und wollte dann eigentlich nur noch einen Kompromiss in das ansonsten fertige Reformgesetz schreiben. Doch es hakt weiter und die Zeit wird knapp."
         },
         {
-          "title": "AfD: CDU-Spitze warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
-          "link": "https://www.handelsblatt.com/politik/deutschland/afd-cdu-spitze-warnt-magdeburger-abgeordnete-vor-wahl-siegmunds/100275370.html",
-          "published": "2026-12-06T00:00:04+00:00",
-          "summary": "Vor der geheimen Ministerpräsidentenwahl in Sachsen-Anhalt warnt CDU-Generalsekretärin Hoppermann ihre Parteikollegen in Magdeburg, für den AfD-Mann zu stimmen. Auch Bundesministerinnen mahnen."
+          "title": "BYD: Kommt der neue Volks-Wagen aus China?",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/byd-das-steckt-hinter-der-rasanten-expansion-in-deutschland/100275186.html",
+          "published": "2026-12-06T11:28:53+00:00",
+          "summary": "BYD verkauft in Deutschland schon so viele E-Autos wie Tesla. Und positioniert jetzt die Luxusmarke Denza am Markt. Die Hintergründe des chinesischen Triumphzugs – und seine Opfer."
         },
         {
-          "title": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
-          "published": "2026-12-05T23:30:00+00:00",
-          "summary": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der …"
+          "title": "Swetlana Tichanowskaja: „Natürlich hängt das Schicksal von Belarus vom Ausgang des Ukraine-Kriegs ab“",
+          "link": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
+          "published": "2026-12-06T11:09:13+00:00",
+          "summary": "Die belarussische Oppositionsführerin spricht im Interview über die Rolle ihres Landes im Ukraine-Krieg, die Haltung der USA und die Frage, warum Europa weiter Druck auf Machthaber Lukaschenko …"
         },
         {
-          "title": "Handelsblatt-Adventskalender: Welches Arbeitsmodell wird 2027 in deutschen Unternehmen am stärksten an Bedeutung gewinnen?",
-          "link": "https://www.handelsblatt.com/was-bringt-2027-fuer-deutschland-und-die-wirtschaft/100090976.html",
-          "published": "2026-12-05T23:09:00+00:00",
-          "summary": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, eine Apple Watch „Series 12“ zu gewinnen."
+          "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+          "published": "2026-12-06T10:48:09+00:00",
+          "summary": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr. Eines der wichtigsten Verkaufsargumente für den Bitcoin steht infrage – zu Recht?"
         },
         {
-          "title": "+++ Ukraine-Krieg +++: Kreml nennt Gespräche mit den Europäern sinnlos",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-kreml-nennt-gespraeche-mit-den-europaeern-sinnlos/27982126.html",
-          "published": "2026-12-05T22:04:00+00:00",
-          "summary": "Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Russische Drohne gegen Weihnachtsbaum – Kinder verletzt +++ 600.000 russische Soldaten in der Ukraine getötet +++ Der …"
+          "title": "Russland: „Großartiges Gespräch“: AfD-Außenpolitiker Frohnmaier trifft Kreml-Unterhändler Dmitrijew",
+          "link": "https://www.handelsblatt.com/politik/deutschland/russland-afd-aussenpolitiker-frohnmaier-trifft-kreml-unterhaendler-dmitrijew/100275429.html",
+          "published": "2026-12-06T10:38:25+00:00",
+          "summary": "Man arbeite an einer „gemeinsamen Vision“ für eine bessere Zukunft, sagt der AfD-Politiker. Dmitrijew spricht von der Vorbereitung eines Wirtschaftsforums mit Russland, Deutschland und den USA."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "\"Man hätte sich einigen können\": Habeck: Abschaltung der letzten AKW war politischer Fehler",
+          "link": "https://www.n-tv.de/wirtschaft/Habeck-Abschaltung-der-letzten-AKW-war-politischer-Fehler-id31614990.html",
+          "published": "2026-12-06T07:38:22+00:00",
+          "summary": "Mitten in der Energiekrise schaltet Deutschland 2023 die letzten drei Atomkraftwerke ab. Ein Fehler? Ja, sagt Robert Habeck in einem Interview. \"Politisch hat das Kapital gekostet.\""
+        },
         {
           "title": "35-Stunden-Woche aufgeweicht: Mercedes-Benz will alle deutschen Werke erhalten - Mitarbeiter müssen mehr arbeiten",
           "link": "https://www.n-tv.de/wirtschaft/Mercedes-Benz-will-alle-deutschen-Werke-erhalten-Mitarbeiter-muessen-mehr-arbeiten-id31614256.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Fuellstaende-der-Gasspeicher-rutschen-unter-50-Prozent-id31613376.html",
           "published": "2026-12-05T10:35:30+00:00",
           "summary": "Die deutschen Gasspeicher sind deutlich leerer als im vergangenen Jahr und auch schwächer gefüllt als die der meisten EU-Länder. Die Gefahr eines Gasmangels in Deutschland sieht das …"
-        },
-        {
-          "title": "Seltene \"sexuelle Begegnungen\": Jensen Huang sagte 138 Mal \"Ich kann mich nicht erinnern\"",
-          "link": "https://www.n-tv.de/wirtschaft/Jensen-Huang-sagte-138-Mal-Ich-kann-mich-nicht-erinnern-id31613234.html",
-          "published": "2026-12-05T10:31:43+00:00",
-          "summary": "Nicht nur öffentlich, auch hinter verschlossenen Türen wird der Nvidia-Chef ins Kreuzverhör genommen. Das Protokoll offenbart nun massive Gedächtnislücken von Jensen Huang, zumindest nach dessen …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Wirtschaftspolitik: Der Handwerkspräsident bringt den Grünen ein Sandwich mit",
-          "link": "https://www.wiwo.de/politik/deutschland/wirtschaftspolitik-der-handwerkspraesident-bringt-den-gruenen-ein-sandwich-mit/100275334.html",
-          "published": "2026-12-05T17:06:33+00:00",
-          "summary": "Die Grünen setzen beim Bundesparteitag auf Wachstum, Bürokratieabbau - und eine Vermögensteuer. Handwerkspräsident Jörg Dittrich ist mit manchem davon uneins."
+          "title": "Händler unzufrieden: Weihnachtsgeschäft bleibt hinter Erwartungen zurück",
+          "link": "https://www.wiwo.de/unternehmen/handel/weihnachtsgeschaeft-mehrheit-der-haendler-laut-hde-unzufrieden/100275433.html",
+          "published": "2026-12-06T12:03:26+00:00",
+          "summary": "Bücher und Schmuck laufen gut, kleinere Händler haben es schwerer: Das Weihnachtsgeschäft entwickelt sich nicht zufriedenstellend, aber noch gibt es Hoffnung."
         },
         {
-          "title": "Autoindustrie: Mercedes will keine Werke schließen – Arbeitnehmer sollen mehr arbeiten",
-          "link": "https://www.wiwo.de/unternehmen/auto/mercedes-einigung-mehrarbeit-ohne-lohnausgleich-sichert-werke/100275200.html",
-          "published": "2026-12-05T16:59:32+00:00",
+          "title": "Wirtschaft von oben: So schlecht steht es um Russlands Drohnen-Industrie",
+          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/putins-drohnenfabrik-wie-russland-zehntausende-arbeiter-lockt/100273707.html",
+          "published": "2026-12-06T12:03:00+00:00",
+          "summary": "Satellitenbilder zeigen, wohin Russland Gastarbeiter lockt, um die Drohnenproduktion trotz Kriegsverlusten und wachsendem Personalmangel abzusichern."
+        },
+        {
+          "title": "Bitcoin-Kurs: Soll ich jetzt meine Bitcoins verkaufen?",
+          "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-aktuell-soll-ich-jetzt-meine-bitcoins-verkaufen/100275300.html",
+          "published": "2026-12-06T10:45:00+00:00",
+          "summary": "Der Crash am Kryptomarkt setzt sich radikal fort. Am Sonntag liegt der Bitcoin bei gerade einmal 44.000 Dollar. Wie sich Anleger jetzt positionieren können."
+        },
+        {
+          "title": "Von Nvidia umworben: Unersetzbar wie Nvidia? Die verborgene Macht von ARM",
+          "link": "https://www.wiwo.de/unternehmen/it/warum-der-chipdesigner-arm-fast-so-unersetzbar-wie-nvidia-ist/100274763.html",
+          "published": "2026-12-06T10:38:00+00:00",
+          "summary": "Der Chipdesigner ARM beherrscht die Halbleiterwelt, drängt nun mit eigenen KI-Chips auf den Markt – und fordert damit sogar Kunden wie Nvidia heraus."
+        },
+        {
+          "title": "Autoindustrie: Wie Mercedes deutsche Werke sichert – und welchen Preis die Arbeiter zahlen",
+          "link": "https://www.wiwo.de/unternehmen/auto/mercedes-und-ig-metall-mehrarbeit-statt-werksschliessung/100275200.html",
+          "published": "2026-12-06T10:25:00+00:00",
           "summary": "In dem monatelangen Streit um zu hohe Arbeitskosten einigt sich Mercedes mit der IG Metall. Dabei nutzt das Unternehmen die Flexibilität des neuen Tarifvertrags."
-        },
-        {
-          "title": "Modellbau: Wie hält Revell im kriselnden Spielwarenmarkt stand?",
-          "link": "https://www.wiwo.de/unternehmen/handel/revell-trotzt-der-spielzeugkrise-wie-der-modellbauer-waechst/100274741.html",
-          "published": "2026-12-05T16:30:00+00:00",
-          "summary": "Revell, das klingt nach Panzerbausatz, Hobbykeller – Vergangenheit. Stefan Krings hat es geschafft, die Marke wieder in die Zukunft zu führen."
-        },
-        {
-          "title": "Leben mit Aktien: Mit diesen Dividenden können Anleger im neuen Jahr bei Dax-Werten rechnen",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/leben-mit-aktien-mit-diesen-dividenden-koennen-anleger-im-neuen-jahr-bei-dax-werten-rechnen/100275075.html",
-          "published": "2026-12-05T15:28:00+00:00",
-          "summary": "Die Dividenden im Dax könnten 2027 einen neuen Rekord erreichen. Welche Aktien für Dividendenjäger besonders attraktiv sind."
-        },
-        {
-          "title": "Cyber-Sicherheit: MI6-Chefin warnt vor „katastrophalen“ KI-Risiken",
-          "link": "https://www.wiwo.de/unternehmen/it/cyber-sicherheit-mi6-chefin-warnt-vor-katastrophalen-ki-risiken/100275336.html",
-          "published": "2026-12-05T15:24:00+00:00",
-          "summary": "Auch die britische Geheimdienstchefin Metreweli spricht in einer Rede eine Warnung vor KI aus. Neben KI stelle auch Russland eine Gefahr für Europa dar."
         }
       ],
       "error": null
