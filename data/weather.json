@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:58:57+00:00",
+  "generatedAt": "2026-12-07T14:39:41+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,39 +7,39 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-07T03:45",
-    "temperatur": 1.0,
-    "gefuehlt": -1.3,
-    "luftfeuchte": 98,
+    "zeit": "2026-12-07T15:30",
+    "temperatur": 3.1,
+    "gefuehlt": -0.1,
+    "luftfeuchte": 88,
     "niederschlag": 0.0,
-    "wind": 1.9,
+    "wind": 8.7,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 45,
-      "text": "Nebel",
-      "icon": "🌫️"
+      "code": 3,
+      "text": "Bedeckt",
+      "icon": "☁️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-07",
-      "max": 3.5,
+      "max": 3.1,
       "min": 0.8,
-      "regenwahrscheinlichkeit": 0,
+      "regenwahrscheinlichkeit": 3,
       "sonnenaufgang": "2026-12-07T08:19",
       "sonnenuntergang": "2026-12-07T16:14",
       "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
+        "code": 51,
+        "text": "Leichter Sprühregen",
         "icon": "🌦️"
       }
     },
     {
       "datum": "2026-12-08",
-      "max": 5.0,
+      "max": 3.0,
       "min": 1.6,
-      "regenwahrscheinlichkeit": 93,
+      "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2026-12-08T08:21",
       "sonnenuntergang": "2026-12-08T16:14",
       "wetter": {
@@ -50,9 +50,9 @@
     },
     {
       "datum": "2026-12-09",
-      "max": 8.2,
-      "min": 2.2,
-      "regenwahrscheinlichkeit": 100,
+      "max": 8.0,
+      "min": 2.3,
+      "regenwahrscheinlichkeit": 99,
       "sonnenaufgang": "2026-12-09T08:22",
       "sonnenuntergang": "2026-12-09T16:13",
       "wetter": {
@@ -63,9 +63,9 @@
     },
     {
       "datum": "2026-12-10",
-      "max": 9.4,
-      "min": 5.3,
-      "regenwahrscheinlichkeit": 76,
+      "max": 8.9,
+      "min": 4.8,
+      "regenwahrscheinlichkeit": 91,
       "sonnenaufgang": "2026-12-10T08:23",
       "sonnenuntergang": "2026-12-10T16:13",
       "wetter": {

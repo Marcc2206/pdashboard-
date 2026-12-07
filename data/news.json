@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:58:54+00:00",
+  "generatedAt": "2026-12-07T14:39:37+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1696440.html",
-          "published": "2026-12-07T02:06:15+00:00",
+          "title": "Wahl Sachsen-Anhalt im Liveticker: Zieschang kandidiert gegen AfD-Mann Siegmund",
+          "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang,liveticker-ministerpraesident-wahl-106.html",
+          "published": "2026-12-07T14:33:39+00:00",
+          "summary": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt ringen CDU, SPD, Grüne und Linke um ihre Kandidatinnen gegen Siegmund. Eva von Angern hält ihre Kandidatur aufrecht. Alle Entwicklungen im Liveticker."
+        },
+        {
+          "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
+          "published": "2026-12-07T14:25:02+00:00",
+          "summary": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der …"
+        },
+        {
+          "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+          "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
+          "published": "2026-12-07T14:12:47+00:00",
+          "summary": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung …"
+        },
+        {
+          "title": "Lars Frohmüller, MDR, zur Ministerpräsidentenwahl in Sachsen-Anhalt",
+          "link": "https://www.tagesschau.de/video/video-1696698.html",
+          "published": "2026-12-07T14:09:17+00:00",
           "summary": ""
         },
         {
-          "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-          "link": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-          "published": "2026-12-07T02:05:29+00:00",
-          "summary": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen …"
-        },
-        {
-          "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-          "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-          "published": "2026-12-07T00:03:43+00:00",
-          "summary": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet."
-        },
-        {
-          "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-          "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-          "published": "2026-12-06T23:03:13+00:00",
-          "summary": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches …"
-        },
-        {
-          "title": "Schick schießt Gladbach ab",
-          "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-          "published": "2026-12-06T23:01:04+00:00",
-          "summary": "Bis in die Schlussphase führte Borussia Mönchengladbach in Leverkusen. Doch dann brachte Bayer-Torjäger Schick die Wende und traf drei Mal."
+          "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+          "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+          "published": "2026-12-07T13:57:08+00:00",
+          "summary": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Hackerangriff: LG stoppt weltweite Batterieproduktion",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/hackerangriff-lg-stoppt-weltweite-batterieproduktion/100275515.html",
-          "published": "2026-12-07T02:27:18+00:00",
-          "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos."
+          "title": "Autos: Wie gut schützen günstige Kleinwagen bei einem Unfall?",
+          "link": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/autos-schuetzen-guenstige-kleinwagen-bei-einem-unfall-01/100274771.html",
+          "published": "2026-12-07T14:29:00+00:00",
+          "summary": "Auch preiswerte Autos können einen guten Unfallschutz bieten. Allerdings gilt das nicht für alle Modelle, zeigt die jüngste Statistik der Sicherheitsorganisation Euro NCAP."
         },
         {
-          "title": "Hackerangriffe: Cyberangriff verzögert IPO des japanischen Unternehmens WHI",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/hackerangriffe-cyberangriff-verzoegert-ipo-des-japanischen-unternehmens-whi/100275513.html",
-          "published": "2026-12-07T02:16:49+00:00",
-          "summary": "Ein Cyberangriff bringt den geplanten Börsengang des japanischen Softwareanbieters WHI Holdings ins Wanken. Die Firma muss Insidern zufolge die Bekanntgabe des Ausgabepreises verschieben."
+          "title": "Ukraine-Krieg: Kiew kommt militärisch in die Offensive – Verheerende Bilanz für Russlands Militär",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-kommt-gegen-russland-militaerisch-in-die-offensive/100275578.html",
+          "published": "2026-12-07T14:25:30+00:00",
+          "summary": "Die Ukraine stabilisiert die Front in wichtigen Abschnitten und gewinnt stellenweise Gelände zurück. Zugleich schafft es Russland offenbar nicht mehr, die Verluste auf dem Schlachtfeld auszugleichen."
         },
         {
-          "title": "Südkorea: Cyberangriff: LG stoppt weltweite Batterieproduktion",
-          "link": "https://www.handelsblatt.com/politik/deutschland/suedkorea-cyberangriff-lg-stoppt-weltweite-batterieproduktion/100275516.html",
-          "published": "2026-12-07T02:16:00+00:00",
-          "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos."
+          "title": "Sachsen-Anhalt: Der Lehrer, der nicht schweigen will – „sehr reich, frei von Moral oder nicht bei klarem Verstand“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-der-lehrer-der-trotz-abmahnung-nicht-zur-afd-schweigt-01/100272345.html",
+          "published": "2026-12-07T14:21:00+00:00",
+          "summary": "Max Heckel hatte die AfD im Unterricht kritisiert und dafür eine Abmahnung kassiert, die nun zurückgenommen wurde. Was dürfen Lehrer politisch äußern – und was nicht? Ein Besuch in Stendal."
         },
         {
-          "title": "Rüstungshersteller: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestungshersteller-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275511.html",
-          "published": "2026-12-07T02:07:21+00:00",
-          "summary": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das für einen Umsatzrekord. Von dem Rüstungsboom profitieren auch vier deutsche Hersteller."
+          "title": "Niederlande: Großbrand mit Wasserstoff legt zeitweise Hafen von Rotterdam lahm",
+          "link": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-zeitweise-hafen-von-rotterdam-lahm/100275648.html",
+          "published": "2026-12-07T14:14:25+00:00",
+          "summary": "Nach einem Baggerunfall hat sich in einer Pipeline Wasserstoff entzündet. Aktuell wird das Gas kontrolliert abgebrannt. Inzwischen läuft der Verkehr im Hafen wieder."
         },
         {
-          "title": "Neuer Sipri-Bericht: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
-          "link": "https://www.handelsblatt.com/politik/international/neuer-sipri-bericht-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275509.html",
-          "published": "2026-12-07T01:45:05+00:00",
-          "summary": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das für einen Umsatzrekord. Von dem Rüstungsboom profitieren auch vier deutsche Hersteller."
+          "title": "Krisendiplomatie: Wadephul vorsichtig optimistisch nach Gesprächen in Peking",
+          "link": "https://www.handelsblatt.com/politik/international/krisendiplomatie-wadephul-vorsichtig-optimistisch-nach-gespraechen-in-peking/100275536.html",
+          "published": "2026-12-07T14:10:56+00:00",
+          "summary": "Der Bundesaußenminister ist angesichts der Kriege in der Ukraine und im Iran sowie im Handelsstreit mit klaren Forderungen nach China gereist. Werden seine Appelle gehört?"
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Forschung mit Risikopotenzial: NSA will Firmen bei KI-Verschlüsselung an die Leine legen",
-          "link": "https://www.n-tv.de/wirtschaft/NSA-will-Firmen-bei-KI-Verschluesselung-an-die-Leine-legen-id31616363.html",
-          "published": "2026-12-06T22:59:14+00:00",
-          "summary": "Die bisherigen Verschlüsselungssysteme werden künftigen Angriffen mit KI und Quantencomputern nicht standhalten, fürchtet die US-Regierung. Tech-Konzerne sollen ihre Arbeiten an solchen Projekten …"
+          "title": "Branche unter Druck: BDI-Chef: Deutschland verliert monatlich 15.000 Industriejobs",
+          "link": "https://www.n-tv.de/wirtschaft/BDI-Chef-sagt-15-000-Stellen-in-der-Industrie-gehen-monatlich-verloren-id31618354.html",
+          "published": "2026-12-07T13:05:10+00:00",
+          "summary": "Hohe Energiekosten und eine ausufernde Bürokratie machen in Deutschland nach Einschätzung von BDI-Präsident Leibinger monatlich Zehntausende Industriearbeitsplätze zunichte. Um den Jobabbau zu …"
         },
         {
-          "title": "Ökonom rügt Rüstungsmilliarden: \"Kaum jemand hinterfragt mehr die Preise für Panzer\"",
-          "link": "https://www.n-tv.de/wirtschaft/Kaum-jemand-hinterfragt-die-Preise-fuer-Panzer-id31611384.html",
-          "published": "2026-12-06T17:02:08+00:00",
-          "summary": "Deutschland investiert 2027 mit 140 Milliarden Euro so viel Geld wie nie in die Verteidigung. Doch die Prioritäten sind falsch gesetzt, sagt Ökonom Johannes Binder vom Kiel Institut für …"
+          "title": "Autobauer beendet Gespräche: Fusion von Tesla und SpaceX überraschend geplatzt",
+          "link": "https://www.n-tv.de/wirtschaft/Fusion-von-Tesla-und-SpaceX-vorerst-geplatzt-id31618318.html",
+          "published": "2026-12-07T12:02:41+00:00",
+          "summary": "Wochenlang bahnt sich die größte Fusion aller Zeiten an: Mit Tesla und SpaceX sollen zwei Firmen von Elon Musk verschmelzen. Doch nun sind die Pläne gestoppt."
         },
         {
-          "title": "Als Massenarbeitgeber: US-Ökonom sieht keine Hoffnung für Comeback der deutschen Industrie",
-          "link": "https://www.n-tv.de/wirtschaft/US-Oekonom-sieht-keine-Hoffnung-fuer-Comeback-der-deutschen-Industrie-id31615830.html",
-          "published": "2026-12-06T15:23:26+00:00",
-          "summary": "Der Harvard-Ökonom Dani Rodrik sieht den Plan der Bundesregierung, die deutsche Industrie zu stärken, als zum Scheitern verurteilt an. Aus Sicht des Wissenschaftlers ist das Ende des …"
+          "title": "Vor allem im Gastgewerbe: Mindestlohn drückt Zahl der Geringverdiener spürbar",
+          "link": "https://www.n-tv.de/wirtschaft/Mindestlohn-drueckt-Zahl-der-Geringverdiener-spuerbar-id31617362.html",
+          "published": "2026-12-07T09:50:50+00:00",
+          "summary": "Millionen Beschäftigte in Deutschland profitieren vom angehobenen Mindestlohn. Nur noch knapp 13 Prozent aller Jobs fallen in den Niedriglohnbereich, vor einem Jahr waren es noch 16 Prozent. …"
         },
         {
-          "title": "Drei Euro für saubere Energie: \"Grüner Wasserstoff kann so günstig werden wie Erdgas\"",
-          "link": "https://www.n-tv.de/wirtschaft/Gruener-Wasserstoff-kann-so-guenstig-werden-wie-Erdgas-id31607412.html",
-          "published": "2026-12-06T14:55:06+00:00",
-          "summary": "Grüner Wasserstoff soll in Industrie, Raffinerien und der Stromversorgung Erdgas ersetzen. Doch der Hochlauf klemmt. Die Herstellung ist zu teuer. Elektrolyseur-Hersteller Nils Aldag hält …"
+          "title": "\"Zurück auf Boden der Tatsachen\": Überraschend deutlicher Einbruch bei Aufträgen in der deutschen Industrie",
+          "link": "https://www.n-tv.de/wirtschaft/Ueberraschend-deutlicher-Einbruch-bei-Auftraegen-in-der-deutschen-Industrie-id31617174.html",
+          "published": "2026-12-07T09:08:57+00:00",
+          "summary": "Im September glänzt die Industrie mit einem hohen Auftragseingang. Einen Monat später folgt die Ernüchterung, es gibt einen deutlichen Einbruch. Einem Experten zufolge haben vor allem die …"
         },
         {
-          "title": "Alles muss raus: Buffett hinterlässt seinen Kindern Milliarden - und eine Mammutaufgabe",
-          "link": "https://www.n-tv.de/wirtschaft/Buffett-hinterlaesst-seinen-Kindern-Milliarden-und-eine-Mammutaufgabe-id31612035.html",
-          "published": "2026-12-06T14:02:37+00:00",
-          "summary": "Warren Buffetts Erbe ist gigantisch. Rund 160 Milliarden Dollar hinterlässt der Investor seinen Kindern. Sie sollen innerhalb eines Jahrzehnts für wohltätige Zwecke eingesetzt werden. Buffetts eigene …"
+          "title": "Mega-U-Boot-Auftrag im Visier: Rüstungskonzern TKMS freut sich über volle Auftragsbücher",
+          "link": "https://www.n-tv.de/wirtschaft/Ruestungskonzern-TKMS-freut-sich-ueber-volle-Auftragsbuecher-id31616999.html",
+          "published": "2026-12-07T08:30:16+00:00",
+          "summary": "Noch ist es nicht klar, ob die Thyssenkrupp-Rüstungstochter den endgültigen Zuschlag für einen gigantischen U-Boot-Auftrag mit Kanada bekommt. Doch schon jetzt kann sich das Unternehmen nicht …"
         }
       ],
       "error": null
@@ -133,10 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: Anleger wagen sich wieder vor",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-          "published": "2026-12-04T17:18:11+00:00",
-          "summary": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an."
+          "title": "Nvidia-Affäre zieht weitere Kreise",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
+          "published": "2026-12-07T13:34:19+00:00",
+          "summary": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. …"
+        },
+        {
+          "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+          "published": "2026-12-07T09:39:45+00:00",
+          "summary": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls."
         },
         {
           "title": "Droht dem Bitcoin jetzt der Crash?",
@@ -155,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
           "published": "2026-12-03T13:37:36+00:00",
           "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken …"
-        },
-        {
-          "title": "Marktbericht: Ölpreise legen wieder zu",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html",
-          "published": "2026-12-02T13:07:03+00:00",
-          "summary": "Das Thema Ölpreise ist zurück an den Märkten. Angriffe auf Öltanker im Persischen Golf haben die Notierungen steigen lassen - und sorgen für wachsende Nervosität unter Anlegern."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Sipri-Rüstungsreport: Ukraine-Krieg beschert Europas Rüstungskonzernen Umsatzrekord",
-          "link": "https://www.wiwo.de/politik/ausland/sipri-report-europas-ruestungskonzerne-mit-neuem-umsatzrekord/100274473.html",
-          "published": "2026-12-06T23:02:00+00:00",
-          "summary": "Der Krieg in der Ukraine treibt die Rüstungsindustrie zu neuen Rekorden. Besonders stark wachsen Europas Waffenhersteller und KI-Konzerne wie Anduril und Palantir."
+          "title": "Sicherheitsrisiken in der digitalen Finanzwelt: BaFin warnt Finanzbranche vor Risiken durch Quantencomputer",
+          "link": "https://www.wiwo.de/technologie/digitale-welt/sicherheitsrisiken-in-der-digitalen-finanzwelt-bafin-warnt-finanzbranche-vor-risiken-durch-quantencomputer/100275723.html",
+          "published": "2026-12-07T14:27:24+00:00",
+          "summary": "Nach dem Beben in der Bitcoinbranche warnt nun auch die BaFin vor den Sicherheitsrisiken zukünftiger Quantencomputer. Doch die Umstellung auf neue Verfahren dauert."
         },
         {
-          "title": "Rohstoffe: Von Bauruinen zum Bergbau – der zweifelhafte Neustart des Adler-Beraters",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/rohstoffe-von-bauruinen-zum-bergbau-der-zweifelhafte-neustart-des-adler-beraters/100267337.html",
-          "published": "2026-12-06T14:57:16+00:00",
-          "summary": "Cevdet Caner, einst Berater des gescheiterten Immobilienkonzerns Adler, ist in den Bergbau eingestiegen. Seine Firma ist in Chile in eine Klage wegen Bestechung verwickelt. Caner dementiert."
+          "title": "EEG-Reform: SPD wirft Katherina Reiche „Fehlannahmen“ bei Erneuerbaren vor",
+          "link": "https://www.wiwo.de/politik/deutschland/streit-um-eeg-reform-spd-greift-ministerin-katherina-reiche-scharf-an/100275704.html",
+          "published": "2026-12-07T14:25:27+00:00",
+          "summary": "Eigentlich hatten die Koalitionsfraktionen sich auf einen Kompromiss geeinigt. Doch zwischen der Wirtschaftsministerin und der SPD tun sich Gräben auf."
         },
         {
-          "title": "Bitcoin-Kurs: Soll ich jetzt meine Bitcoins verkaufen?",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-crash-sollten-anleger-jetzt-verkaufen-oder-halten/100275300.html",
-          "published": "2026-12-06T14:45:00+00:00",
-          "summary": "Der Bitcoin ist binnen einer Woche massiv gefallen. Warum KI-Sorgen belasten und ob Anleger jetzt verkaufen oder halten sollten."
+          "title": "Auto-Zulieferer: „Das ist primär eine Entscheidung für den Markt in Indien“",
+          "link": "https://www.wiwo.de/unternehmen/industrie/aumovio-investiert-in-indien-sechs-chancen-und-drei-huerden-fuer-konzerne/100275638.html",
+          "published": "2026-12-07T14:21:30+00:00",
+          "summary": "Aumovios Entscheidung offenbart alle sechs Gründe, warum es deutsche Unternehmen gerade nach Indien zieht – und jene drei, die dagegen sprechen."
         },
         {
-          "title": "SK Hynix: „Sie werden Zölle von 100, 200 oder 300 Prozent zahlen“",
-          "link": "https://www.wiwo.de/politik/ausland/sk-hynix-im-visier-was-trumps-300-prozent-zolldrohung-bedeutet/100275411.html",
-          "published": "2026-12-06T14:30:26+00:00",
-          "summary": "Donald Trump droht mit Zöllen von bis zu 300 Prozent. Im Visier: SK Hynix. Welche gravierenden Folgen das für den Chiphersteller und Südkorea haben könnte."
+          "title": "Fusionsleitlinien der EU: EU-Kommission will größere Unternehmensfusionen erleichtern",
+          "link": "https://www.wiwo.de/politik/europa/neue-reglungen-eu-kommission-will-groessere-unternehmensfusionen-erleichtern/100275693.html",
+          "published": "2026-12-07T14:15:00+00:00",
+          "summary": "Mit neuen Regeln will Brüssel seine Wettbewerbsfähigkeit im Wettbewerb um große Fusionen sichern. Doch die Hürden bleiben hoch."
         },
         {
-          "title": "Ministerpräsidentenwahl: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt",
-          "link": "https://www.wiwo.de/politik/deutschland/ministerpraesidentenwahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275452.html",
-          "published": "2026-12-06T13:43:49+00:00",
-          "summary": "Drei Monate nach der Landtagswahl hat Sachsen-Anhalt keine neue Regierung. Nun könnte die CDU einen weiteren Kandidaten gegen AfD-Mann Ulrich Siegmund aufstellen."
+          "title": "Portugiesische Airline: Lufthansa bietet für vollständige Übernahme der Tap",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/vollstaendige-uebernahme-lufthansa-bietet-fuer-portugiesische-airline-tap/100275710.html",
+          "published": "2026-12-07T14:08:00+00:00",
+          "summary": "Knapp die Hälfte der portugiesischen Staats-Airline Tap hat die Lufthansa schon nahezu sicher. Doch der Luftverkehrskonzern drängt auf eine schnelle vollständige Übernahme."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "2000 km ohne Funk: Laser aus dem Reisekoffer erreicht Satelliten",
-          "link": "https://www.ingenieur.de/2000-km-weit-28-000-km-h-schnell-laser-aus-dem-reisekoffer-trifft-satelliten-im-orbit-16909374-9258-4e5b-80c7-71be9927f540/",
-          "published": "2026-12-04T15:30:00+00:00",
-          "summary": "Für Laserverbindungen zu Satelliten braucht es bisher meist feste Bodenstationen mit großen Teleskopen. Ein Unternehmen aus Litauen hat das jetzt mit einem Gerät geschafft, das in einen Reisekoffer …"
+          "title": "28 Jahre für 4,3 km: Die Bahn eröffnet den Rastatter Tunnel",
+          "link": "https://www.ingenieur.de/28-jahre-fur-43-km-die-bahn-eroffnet-den-rastatter-tunnel-1d5cc761-5a70-4774-9cde-c4cc4a734876/",
+          "published": "2026-12-07T12:00:00+00:00",
+          "summary": "Seit Jahrzehnten wartet Europa auf den Ausbau der Eisenbahnverbindung zwischen Rotterdam und Genua. Mit dem Rastatter Tunnel fällt nun eines der deutschen Nadelöhre weg. Doch die Havarie von 2017 …"
         },
         {
-          "title": "50 t Nutzlast: Kommt Europas größte Rakete bald aus Bayern?",
-          "link": "https://www.ingenieur.de/50-t-nutzlast-kommt-europas-groesste-rakete-bald-aus-bayern-76a44943-06e5-41e1-8fe9-e69687f92ac7/",
-          "published": "2026-12-04T14:45:00+00:00",
-          "summary": "Das deutsche Start-Up Isar Aerospace will mit der „Spectrum Super Heavy“ eine Schwerlastrakete bauen, die deutlich leistungsfähiger sein soll als alle bisher bekannten Trägerraketen aus Europa. …"
+          "title": "Offboarding: Warum eine Kündigung weitere Kündigungen auslösen kann",
+          "link": "https://www.ingenieur.de/offboarding-warum-eine-kuendigung-weitere-kuendigungen-ausloesen-kann-7ff4c3a9-9e4f-4c4f-b182-e74fab164842/",
+          "published": "2026-12-07T11:30:00+00:00",
+          "summary": "Strategisches Offboarding sichert Wissen, entlastet Teams und verhindert Kündigungsketten – zugleich eröffnet es neue Wege für Recruiting und Entwicklung."
         },
         {
-          "title": "390 % mehr Kupfer bis 2035: Wo der Elektroindustrie Engpässe drohen",
-          "link": "https://www.ingenieur.de/390-mehr-kupfer-bis-2035-wo-der-elektroindustrie-engpasse-drohen-b330f827-d621-465e-a920-2f7e803b57b8/",
-          "published": "2026-12-04T14:28:22+00:00",
-          "summary": "Stromnetze, Elektroautos und künstliche Intelligenz lassen den Rohstoffhunger der deutschen Elektroindustrie stark wachsen. Eine neue Studie zeigt, welche Metalle bis 2035 knapp werden könnten und …"
+          "title": "Die Aufträge kommen zurück, die Jobs nicht: Der Maschinenbau vor der Trendwende",
+          "link": "https://www.ingenieur.de/5-mehr-auftrage-nach-vier-jahren-krise-worauf-maschinenbauer-jetzt-setzen-98c825a3-bec9-4747-99f5-bd1dbaaf8670/",
+          "published": "2026-12-07T11:00:00+00:00",
+          "summary": "Nach vier Jahren Krise ziehen die Bestellungen im deutschen Maschinenbau wieder an, für 2027 erwartet der VDMA ein Produktionsplus. Trotzdem dürfte die Branche weiter Stellen abbauen. Wo die …"
         },
         {
-          "title": "Feststoffbatterien: Warum Top-Autohersteller auf einen US-Entwickler setzen",
-          "link": "https://www.ingenieur.de/feststoffbatterien-warum-die-autobauer-auf-einen-us-entwickler-setzen-d2c325ed-ca4c-46e8-a4cd-df4d7fb33e44/",
-          "published": "2026-12-04T12:30:00+00:00",
-          "summary": "Mercedes-Benz, Volkswagen, Stellantis und weitere Autokonzerne kooperieren mit dem amerikanischen Batterieentwickler Factorial Energy. Dabei geht es nicht allein um größere Reichweiten und kürzere …"
+          "title": "Warum Lithium-Akkus kaputtgehen: Berliner Forscher schauen live zu",
+          "link": "https://www.ingenieur.de/warum-lithium-akkus-kaputtgehen-berliner-forscher-schauen-live-zu-484e4897-e200-4c4c-8ca9-04d3258afe40/",
+          "published": "2026-12-07T09:30:00+00:00",
+          "summary": "Lithium-Dendriten können Akkus schädigen und Kurzschlüsse verursachen. Forschende am Helmholtz-Zentrum Berlin haben mit einem Mikrochip untersucht, wann diese Metallstrukturen beim Laden entstehen."
         },
         {
-          "title": "Krebsmedikamente werden per Fax bestellt, ein Dresdner Start-up will das ändern",
-          "link": "https://www.ingenieur.de/krebsmedikamente-werden-per-fax-bestellt-ein-dresdner-start-up-will-das-andern-688405a6-152b-4199-9667-960eb55077fb/",
-          "published": "2026-12-04T12:00:00+00:00",
-          "summary": "Das Dresdner Medizintechnik-Start-up Connected Consumables will Chemotherapien automatisieren. Während seine vernetzte Infusionspumpe noch in der Entwicklung ist, kommt die Therapieplanungssoftware …"
+          "title": "VDI-Weihnachtsaktion: Sechs Monate Mitgliedschaft geschenkt",
+          "link": "https://www.ingenieur.de/vdi-weihnachtsaktion-sechs-monate-mitgliedschaft-geschenkt-fc677009-bf19-49b3-837c-d94372238200/",
+          "published": "2026-12-07T07:55:30+00:00",
+          "summary": "Zum Jahresende hat der VDI ein besonderes Angebot für Ingenieurinnen und Ingenieure: Wer bis zum 31. Dezember 2026 Mitglied wird, kann die Vorteile einer VDI-Mitgliedschaft sechs Monate lang …"
         }
       ],
       "error": null
