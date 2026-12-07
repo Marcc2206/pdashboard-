@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:36:54+00:00",
+  "generatedAt": "2026-12-07T02:58:54+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
-          "published": "2026-12-06T20:56:00+00:00",
-          "summary": "Vor dem Revierderby des FC Schalke 04 gegen Borussia Dortmund ist es zu schweren Ausschreitungen gekommen. Fans der Vereine lieferten sich auf der Haupttribüne wüste Schlägereien."
-        },
-        {
-          "title": "Eisenkot meldet Regierungsbildung in Israel",
-          "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-          "published": "2026-12-06T20:10:48+00:00",
-          "summary": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss …"
-        },
-        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1696386.html",
-          "published": "2026-12-06T20:09:19+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1696440.html",
+          "published": "2026-12-07T02:06:15+00:00",
           "summary": ""
         },
         {
-          "title": "Deutschland nach klarem Sieg gegen Serbien in der Hauptrunde",
-          "link": "https://www.tagesschau.de/inland/regional/em-vorrunde-deutschland-serbien,em-deutschland-serbien-100.html",
-          "published": "2026-12-06T19:56:52+00:00",
-          "summary": "Die deutschen Handballerinnen haben gegen Serbien den erhofften klaren Sieg gefeiert und vorzeitig die Hauptrunde bei der EM erreicht. In Bratislava konnte man schon früh einen Klassenunterschied …"
+          "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
+          "link": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
+          "published": "2026-12-07T02:05:29+00:00",
+          "summary": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen …"
         },
         {
-          "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
-          "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-          "published": "2026-12-06T19:56:32+00:00",
-          "summary": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer."
+          "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+          "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+          "published": "2026-12-07T00:03:43+00:00",
+          "summary": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet."
+        },
+        {
+          "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+          "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
+          "published": "2026-12-06T23:03:13+00:00",
+          "summary": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches …"
+        },
+        {
+          "title": "Schick schießt Gladbach ab",
+          "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+          "published": "2026-12-06T23:01:04+00:00",
+          "summary": "Bis in die Schlussphase führte Borussia Mönchengladbach in Leverkusen. Doch dann brachte Bayer-Torjäger Schick die Wende und traf drei Mal."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Iran-Krieg: USA: Kampfjet-Absturz durch eigene Streitkräften verursacht",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-kampfjet-absturz-durch-eigene-streitkraeften-verursacht/100275493.html",
-          "published": "2026-12-06T21:16:33+00:00",
-          "summary": "Vor wenigen Tagen stürzte ein US-Flugzeug in der Nähe der Straße von Hormus ab. Nun macht das US-Militär erstmals Angaben zu der Ursache."
+          "title": "Hackerangriff: LG stoppt weltweite Batterieproduktion",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/hackerangriff-lg-stoppt-weltweite-batterieproduktion/100275515.html",
+          "published": "2026-12-07T02:27:18+00:00",
+          "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos."
         },
         {
-          "title": "Ministerpräsidentenwahl: Sachsen-Anhalt: CDU schlägt Zieschang für Wahl vor",
-          "link": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-cdu-schlaegt-zieschang-fuer-wahl-vor/100275451.html",
-          "published": "2026-12-06T21:04:36+00:00",
-          "summary": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ulrich Siegmund von der AfD hat nun drei Gegenkandidatinnen."
+          "title": "Hackerangriffe: Cyberangriff verzögert IPO des japanischen Unternehmens WHI",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/hackerangriffe-cyberangriff-verzoegert-ipo-des-japanischen-unternehmens-whi/100275513.html",
+          "published": "2026-12-07T02:16:49+00:00",
+          "summary": "Ein Cyberangriff bringt den geplanten Börsengang des japanischen Softwareanbieters WHI Holdings ins Wanken. Die Firma muss Insidern zufolge die Bekanntgabe des Ausgabepreises verschieben."
         },
         {
-          "title": "Nahost: Israel unter Eisenkot: Was sich im Nahen Osten ändern könnte",
-          "link": "https://www.handelsblatt.com/politik/international/nahost-israel-unter-eisenkot-was-sich-im-nahen-osten-aendern-koennte/100275488.html",
-          "published": "2026-12-06T20:54:25+00:00",
-          "summary": "Mit Eisenkot könnte Israel international wieder an Boden gewinnen. Doch kann der Ex-Militärchef auch die verhärteten Fronten im Nahostkonflikt aufbrechen – oder bleibt am Ende alles beim Alten?"
+          "title": "Südkorea: Cyberangriff: LG stoppt weltweite Batterieproduktion",
+          "link": "https://www.handelsblatt.com/politik/deutschland/suedkorea-cyberangriff-lg-stoppt-weltweite-batterieproduktion/100275516.html",
+          "published": "2026-12-07T02:16:00+00:00",
+          "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos."
         },
         {
-          "title": "Israel: Eisenkot meldet Regierungsbildung – Schritt zur Ablösung Netanjahus",
-          "link": "https://www.handelsblatt.com/politik/international/israel-eisenkot-meldet-regierungsbildung-schritt-zur-abloesung-netanjahus/100275484.html",
-          "published": "2026-12-06T19:55:40+00:00",
-          "summary": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung. Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden – welche Rollen spielen arabische Abgeordnete?"
+          "title": "Rüstungshersteller: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestungshersteller-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275511.html",
+          "published": "2026-12-07T02:07:21+00:00",
+          "summary": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das für einen Umsatzrekord. Von dem Rüstungsboom profitieren auch vier deutsche Hersteller."
         },
         {
-          "title": "Regierungsbildung in Israel: Machtwechsel in Israel: Eisenkot meldet Regierungsbildung",
-          "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-machtwechsel-in-israel-eisenkot-meldet-regierungsbildung/100275482.html",
-          "published": "2026-12-06T19:27:10+00:00",
-          "summary": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung. Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden. Werden arabische Abgeordnete jetzt zu Königsmachern?"
+          "title": "Neuer Sipri-Bericht: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
+          "link": "https://www.handelsblatt.com/politik/international/neuer-sipri-bericht-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275509.html",
+          "published": "2026-12-07T01:45:05+00:00",
+          "summary": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das für einen Umsatzrekord. Von dem Rüstungsboom profitieren auch vier deutsche Hersteller."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Forschung mit Risikopotenzial: NSA will Firmen bei KI-Verschlüsselung an die Leine legen",
+          "link": "https://www.n-tv.de/wirtschaft/NSA-will-Firmen-bei-KI-Verschluesselung-an-die-Leine-legen-id31616363.html",
+          "published": "2026-12-06T22:59:14+00:00",
+          "summary": "Die bisherigen Verschlüsselungssysteme werden künftigen Angriffen mit KI und Quantencomputern nicht standhalten, fürchtet die US-Regierung. Tech-Konzerne sollen ihre Arbeiten an solchen Projekten …"
+        },
         {
           "title": "Ökonom rügt Rüstungsmilliarden: \"Kaum jemand hinterfragt mehr die Preise für Panzer\"",
           "link": "https://www.n-tv.de/wirtschaft/Kaum-jemand-hinterfragt-die-Preise-fuer-Panzer-id31611384.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Buffett-hinterlaesst-seinen-Kindern-Milliarden-und-eine-Mammutaufgabe-id31612035.html",
           "published": "2026-12-06T14:02:37+00:00",
           "summary": "Warren Buffetts Erbe ist gigantisch. Rund 160 Milliarden Dollar hinterlässt der Investor seinen Kindern. Sie sollen innerhalb eines Jahrzehnts für wohltätige Zwecke eingesetzt werden. Buffetts eigene …"
-        },
-        {
-          "title": "Händler bisher unzufrieden: Weihnachtsgeschäft läuft nicht richtig an",
-          "link": "https://www.n-tv.de/wirtschaft/Weihnachtsgeschaeft-laeuft-nicht-richtig-an-id31615549.html",
-          "published": "2026-12-06T13:10:00+00:00",
-          "summary": "Für viele Unternehmen ist das Weihnachtsgeschäft die wichtigste Zeit des Jahres. Doch bisher ist die Kauflaune der Deutschen nicht so hoch, nur Schmuck und Bücher gehen gut über die Ladentheke. …"
         }
       ],
       "error": null
@@ -172,6 +172,12 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Sipri-Rüstungsreport: Ukraine-Krieg beschert Europas Rüstungskonzernen Umsatzrekord",
+          "link": "https://www.wiwo.de/politik/ausland/sipri-report-europas-ruestungskonzerne-mit-neuem-umsatzrekord/100274473.html",
+          "published": "2026-12-06T23:02:00+00:00",
+          "summary": "Der Krieg in der Ukraine treibt die Rüstungsindustrie zu neuen Rekorden. Besonders stark wachsen Europas Waffenhersteller und KI-Konzerne wie Anduril und Palantir."
+        },
+        {
           "title": "Rohstoffe: Von Bauruinen zum Bergbau – der zweifelhafte Neustart des Adler-Beraters",
           "link": "https://www.wiwo.de/unternehmen/dienstleister/rohstoffe-von-bauruinen-zum-bergbau-der-zweifelhafte-neustart-des-adler-beraters/100267337.html",
           "published": "2026-12-06T14:57:16+00:00",
@@ -194,12 +200,6 @@
           "link": "https://www.wiwo.de/politik/deutschland/ministerpraesidentenwahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275452.html",
           "published": "2026-12-06T13:43:49+00:00",
           "summary": "Drei Monate nach der Landtagswahl hat Sachsen-Anhalt keine neue Regierung. Nun könnte die CDU einen weiteren Kandidaten gegen AfD-Mann Ulrich Siegmund aufstellen."
-        },
-        {
-          "title": "WEF-Studie zum Arbeitsmarkt: 89 Millionen neue Jobs bis 2032",
-          "link": "https://www.wiwo.de/politik/konjunktur/wef-studie-zum-arbeitsmarkt-89-millionen-neue-jobs-bis-2032/100275446.html",
-          "published": "2026-12-06T13:39:38+00:00",
-          "summary": "Laut einer WEF-Studie entstehen bis 2032 netto 89 Millionen Jobs. Doch der technologische Wandel erfordert massive Weiterbildung für Millionen Beschäftigte."
         }
       ],
       "error": null
