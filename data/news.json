@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:37:09+00:00",
+  "generatedAt": "2026-12-10T07:19:35+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
-          "link": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
-          "published": "2026-12-09T17:14:11+00:00",
-          "summary": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen …"
+          "title": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer",
+          "link": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
+          "published": "2026-12-10T07:04:36+00:00",
+          "summary": "In Deutschland ist künftig jeder ein potenzieller Organspender, der zu Lebzeiten nicht ausdrücklich widerspricht. Von Patientenschützer Brysch kommt Kritik an dem Beschluss, Ärzte sprechen hingegen …"
         },
         {
-          "title": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-          "published": "2026-12-09T17:10:46+00:00",
-          "summary": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die …"
+          "title": "11KM: Milch auf Kosten aller? Wie Molkereien das Grundwasser anzapfen",
+          "link": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-molkereien-grundwasser-100.html",
+          "published": "2026-12-10T07:04:27+00:00",
+          "summary": "Deutsche Molkereien verbrauchen Millionen Kubikmeter Wasser - während vielerorts die Grundwasserpegel sinken. 11KM über fehlende Transparenz und lasche Auflagen."
         },
         {
-          "title": "Marktbericht: DAX auf Klettertour",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-          "published": "2026-12-09T17:06:50+00:00",
-          "summary": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen."
+          "title": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
+          "published": "2026-12-10T06:36:19+00:00",
+          "summary": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine …"
         },
         {
-          "title": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
-          "link": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html",
-          "published": "2026-12-09T17:03:53+00:00",
-          "summary": "Das Bundesamt für Verfassungsschutz hat nach Recherchen von WDR und NDR bereits vor Wochen V-Leute aus der rechtsextremen Szene Sachsen-Anhalts übernommen - um sie vor einer möglichen Enttarnung …"
+          "title": "Marktbericht: Leichte Missstimmung nach Fed-Zinsentscheid",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+          "published": "2026-12-10T06:29:24+00:00",
+          "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom."
         },
         {
-          "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-          "published": "2026-12-09T16:28:29+00:00",
-          "summary": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und …"
+          "title": "Frankreich: Folklore unter Verdacht",
+          "link": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
+          "published": "2026-12-10T06:06:29+00:00",
+          "summary": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Schwierige Regierungsbildung: Eisenkots Regierungsbündnis steht - Mehrheit bleibt knapp",
-          "link": "https://www.handelsblatt.com/politik/international/schwierige-regierungsbildung-eisenkots-regierungsbuendnis-steht-mehrheit-bleibt-knapp/100276261.html",
-          "published": "2026-12-09T17:24:57+00:00",
-          "summary": "Nach zähen Verhandlungen steht Eisenkots Koalition. Doch die Mehrheit bei einem Vertrauensvotum im israelischen Parlament hängt an einzelnen Stimmen – und auch im eigenen Lager gibt es Zweifel."
+          "title": "Jobs: Der Arbeitsmarkt braucht die Zuwanderung, die die AfD stoppen will – eine Analyse in vier Grafiken",
+          "link": "https://www.handelsblatt.com/politik/deutschland/afd-vier-grafiken-zeigen-warum-der-arbeitsmarkt-zuwanderung-braucht/100276326.html",
+          "published": "2026-12-10T06:56:00+00:00",
+          "summary": "Ministerpräsident Siegmund kündigt eine strenge Migrationspolitik an. Doch das Land altert stark, und ganze Branchen hängen an ausländischen Beschäftigten."
         },
         {
-          "title": "Auto: EU-Verhandlungsrunde zu Verbrenner gescheitert",
-          "link": "https://www.handelsblatt.com/politik/deutschland/auto-eu-verhandlungsrunde-zu-verbrenner-gescheitert/100276506.html",
-          "published": "2026-12-09T17:18:16+00:00",
-          "summary": "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Über das Ende des „Verbrenner-Aus“ wird seit Monaten verhandelt. Und es geht weiter."
+          "title": "Rückversicherer: Munich Re erwartet für 2027 mehr als sechs Milliarden Euro Gewinn – und damit trotzdem einen Gewinnrückgang",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-2027-weniger-gewinn/100274769.html",
+          "published": "2026-12-10T06:50:01+00:00",
+          "summary": "Zuwächse in der Lebens- und Kranken-Rückversicherung sollen den Preisdruck bei dem Rückversicherer ausgleichen. Dabei zeigt sich das Unternehmen allerdings optimistischer als Analysten."
         },
         {
-          "title": "Ströer: Finanzinvestoren bieten 2,5 Milliarden Euro für Außenwerber – Ströer-Aktie legt zu",
-          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/stroeer-finanzinvestoren-bieten-25-milliarden-euro-fuer-aussenwerber/100276396.html",
-          "published": "2026-12-09T17:04:29+00:00",
-          "summary": "Wichtiges Geschäftsfeld von Ströer ist die Außenwerbung mit Plakaten und digitalen Großdisplays. Nun soll der Konzern übernommen werden. Der Finanzinvestor I Squared erklärt die Strategie."
+          "title": "Kommentar: Rentenversagen – jetzt auch noch die Merz-Pleite vor Weihnachten",
+          "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-rentenversagen-jetzt-auch-noch-die-merz-pleite-vor-weihnachten-02/100275875.html",
+          "published": "2026-12-10T06:15:00+00:00",
+          "summary": "Die Rentenreform ist das wichtigste Projekt der Bundesregierung. Inhaltlich ist davon kaum mehr etwas übrig. Nicht einmal der Kabinettstermin in diesem Jahr."
         },
         {
-          "title": "Märkte Insight: Die flaue Performance von SpaceX und Anthropic muss kein schlechtes Zeichen sein",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-die-performance-von-spacex-und-anthropic-ist-kein-grund-zur-sorge/100276046.html",
-          "published": "2026-12-09T17:02:23+00:00",
-          "summary": "Die Aktienkurse der beiden US-Tech-Konzerne entwickeln sich bislang nur verhalten. Das erging prominenten Vorbildern ganz ähnlich, analysiert Ulf Sommer."
+          "title": "Kommentar: Die „Kinderstrafe“ bleibt trotz Elterngeld und Kitas",
+          "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-kinderstrafe-bleibt-trotz-elterngeld-und-kitas-02/100275577.html",
+          "published": "2026-12-10T06:13:00+00:00",
+          "summary": "Deutschland hinkt laut der OECD bei der wirtschaftlichen Eigenständigkeit von Frauen hinterher. Neue Reformen sollen das ändern, aber eine entscheidende Phase blenden sie aus."
         },
         {
-          "title": "Nach Siegmund-Wahl: Tumulte im Bundestag bei Merz-Befragung",
-          "link": "https://www.handelsblatt.com/politik/deutschland/nach-siegmund-wahl-tumulte-im-bundestag-bei-merz-befragung/100276451.html",
-          "published": "2026-12-09T17:01:10+00:00",
-          "summary": "Die Schockwelle nach der Wahl eines AfD-Ministerpräsidenten erreicht den Bundestag. Die Befragung des Kanzlers nutzt die Linke zu scharfen Attacken gegen die CDU. Merz hält dagegen."
+          "title": "Daniel Stelter: Verteidigung – Deutschlands schwerer Fehler, über den keiner spricht",
+          "link": "https://www.handelsblatt.com/meinung/wirtschaftsforum/verteidigung-deutschlands-schwerer-fehler-ueber-den-keiner-spricht-02/100275051.html",
+          "published": "2026-12-10T06:09:00+00:00",
+          "summary": "Neun Staaten gründen in Luxemburg eine Bank für Rüstung, Berlin, Paris und Rom bleiben fern. Doch der Finanzminister übersieht etwas ganz Entscheidendes. Ein Gastbeitrag."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Von Banking-App bis Flugzeug: Behörden warnen: Programm Artex hackt weltweit Firmen",
+          "link": "https://www.n-tv.de/wirtschaft/Behoerden-warnen-Programm-Artex-hackt-weltweit-Firmen-id31629968.html",
+          "published": "2026-12-10T06:48:47+00:00",
+          "summary": "Es klingt wie im Film: Kriminelle können innerhalb weniger Minuten gezielte Cyber-Angriffe starten. Große IT-Kenntnisse sind dafür nicht notwendig, die Kosten gering. Nun warnen auch deutsche …"
+        },
+        {
+          "title": "Brisanter Quartalsbericht ist da: Nvidia-Chef Huang bekommt nur noch einen Dollar Gehalt",
+          "link": "https://www.n-tv.de/wirtschaft/Nvidia-Chef-Huang-bekommt-nur-noch-einen-Dollar-Gehalt-id31629635.html",
+          "published": "2026-12-10T01:00:27+00:00",
+          "summary": "Seine Affären kommen den wieder eingesetzten Nvidia-Chef auch finanziell teuer zu stehen. Das Unternehmen teilt mit, dass Huang bis Ende 2028 für ein Grundgehalt von nur noch einem Dollar arbeiten …"
+        },
+        {
+          "title": "Erholung nach Fed-Votum: Wall Street steckt die Zinserhöhung weg",
+          "link": "https://www.n-tv.de/wirtschaft/Wall-Street-steckt-die-Zinserhoehung-weg-id31629543.html",
+          "published": "2026-12-09T22:24:07+00:00",
+          "summary": "Die Lage bei der Inflation ist ernst, aber es wird nicht schlechter: Falkenhafte Äußerungen des Fed-Chefs zur Zinserhöhung der US-Notenbank sorgen an der Wall Street für Verluste, die sich zum …"
+        },
+        {
+          "title": "Spanne steigt um 0,25 Punkte: US-Notenbank erhöht Leitzins",
+          "link": "https://www.n-tv.de/wirtschaft/US-Notenbank-erhoeht-Leitzins-id31629322.html",
+          "published": "2026-12-09T19:02:06+00:00",
+          "summary": "Ein Abschwächen der Teuerungsrate ist in den USA nicht in Sicht. Die US-Notenbank versucht gegenzusteuern: Sie hebt den Leitzins ein weiteres Mal an - und ignoriert damit die Forderungen von …"
+        },
+        {
           "title": "2,5 Milliarden Dollar: Finanzinvestoren bieten für Außenwerber Ströer",
           "link": "https://www.n-tv.de/wirtschaft/Finanzinvestoren-bieten-fuer-Aussenwerber-Stroeer-id31629007.html",
           "published": "2026-12-09T16:52:46+00:00",
           "summary": "Der Außenwerber Ströer ist auf die besten Wege, neue Eigner zu bekommen. Die beiden Hauptaktionäre nehmen eine Offerte von zwei Finanzinvestoren an. Tragen genug Kleinaktionäre ihre Papiere an …"
-        },
-        {
-          "title": "Wette auf fallende Kurse: Leerverkäufer Viceroy Research nimmt sich FMC vor",
-          "link": "https://www.n-tv.de/wirtschaft/Leerverkaeufer-Viceroy-Research-nimmt-sich-FMC-vor-id31628940.html",
-          "published": "2026-12-09T16:34:07+00:00",
-          "summary": "In einem 50-seitigen Bericht greift der Investor Fraser Perring das US-Geschäft des Dialyse-Konzern FMC an. An der Börse gibt der Kurse spürbar nach."
-        },
-        {
-          "title": "Der Börsen-Tag: Apple-Aktie verliert nach Schlappe vor EU-Gericht",
-          "link": "https://www.n-tv.de/wirtschaft/boerse/Apple-Aktie-verliert-nach-Schlappe-vor-EU-Gericht-id31628530.html",
-          "published": "2026-12-09T15:17:09+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Kein Verstoß gegen Vorschriften: Gericht erlaubt dm Weiterbetrieb von Online-Apotheke",
-          "link": "https://www.n-tv.de/wirtschaft/Gericht-erlaubt-dm-Weiterbetrieb-von-Online-Apotheke-id31627941.html",
-          "published": "2026-12-09T14:28:26+00:00",
-          "summary": "Apotheken sind ein lukratives Geschäft. Aus diesem Grund will auch die Drogeriemarktkette dm einen Online-Versandhandel betreiben. Ein Wirtschaftsverband klagt dagegen und warnt vor möglichen …"
-        },
-        {
-          "title": "Marktführer bei Motorsägen: Unternehmer Hans Peter Stihl gestorben",
-          "link": "https://www.n-tv.de/wirtschaft/Unternehmer-Hans-Peter-Stihl-gestorben-id31627774.html",
-          "published": "2026-12-09T14:22:50+00:00",
-          "summary": "Seit inzwischen 100 Jahren und in acht Ländern produziert Stihl seine motorisierten Geräte und Werkzeuge. Jahrzehntelang führte Hans Peter Stihl das Familienunternehmen. Er machte aus der Firma …"
         }
       ],
       "error": null
@@ -133,10 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: DAX auf Klettertour",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-          "published": "2026-12-09T17:06:50+00:00",
-          "summary": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen."
+          "title": "Marktbericht: Leichte Missstimmung nach Fed-Zinsentscheid",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+          "published": "2026-12-10T06:29:24+00:00",
+          "summary": "Die US-Notenbank hat wie erwartet den Leitzins angehoben. Während die Wall Street gelassen reagierte, dürfte der DAX zum Handelsstart nachgeben - trotz starker Zahlen des Chipherstellers Broadcom."
+        },
+        {
+          "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+          "published": "2026-12-10T04:33:21+00:00",
+          "summary": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie …"
         },
         {
           "title": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
@@ -155,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
           "published": "2026-12-07T13:34:19+00:00",
           "summary": "Nicht nur der Nvidia-Chef, auch ein weiterer ehemaliger Topmanager des KI-Vorreiters hatte eine brisante Beziehung. Auch sie könnte die die nationalen Sicherheitsinteressen der USA betreffen. Von D. …"
-        },
-        {
-          "title": "Droht dem Bitcoin jetzt der Crash?",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-          "published": "2026-12-04T14:57:25+00:00",
-          "summary": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Autoindustrie: EU-Verhandlungsrunde zu Verbrenner gescheitert",
-          "link": "https://www.wiwo.de/politik/europa/autoindustrie-eu-verhandlungsrunde-zu-verbrenner-gescheitert/100276140.html",
-          "published": "2026-12-09T17:22:00+00:00",
-          "summary": "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Über das Ende des „Verbrenner-Aus“ wird seit Monaten verhandelt. Noch ohne Ergebnis."
+          "title": "Sparpläne: Audi will vorerst keine Azubis einstellen – das ist ein starkes Warnsignal",
+          "link": "https://www.wiwo.de/erfolg/beruf/automobilindustrie-audi-will-bis-2031-keine-neuen-azubis-einstellen/100275998.html",
+          "published": "2026-12-10T06:56:43+00:00",
+          "summary": "Die Sparpläne bei Audi gehen weit über Stellenstreichungen hinaus. Bis 2031 will der Vorstand auf neue Azubis verzichten. Dabei steht die duale Ausbildung bereits unter Druck."
         },
         {
-          "title": "Fresenius Medical Care: Leerverkäufer Viceroy nimmt Dialysekonzern FMC ins Visier",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/fresenius-medical-care-leerverkaeufer-viceroy-nimmt-dialysekonzern-fmc-ins-visier/100276382.html",
-          "published": "2026-12-09T16:35:00+00:00",
-          "summary": "Ein Investor wirft Fresenius Medical Care justiziable Praktiken vor. Dabei geht es mit den USA um den größten Markt des Dialyseanbieters."
+          "title": "Gold: Goldpreis geht nach Fed-Entscheid auf Talfahrt",
+          "link": "https://www.wiwo.de/finanzen/boerse/gold-goldpreis-geht-nach-fed-entscheid-auf-talfahrt/100276607.html",
+          "published": "2026-12-10T06:55:55+00:00",
+          "summary": "Nach der Zinserhöhung der US-Notenbank Fed gibt der Goldpreis nach. Warum die kommenden Inflationsdaten für Anleger nun besonders wichtig sind."
         },
         {
-          "title": "Neue Flugzeugmodelle: „Die haben die Macht, nicht Airbus“",
-          "link": "https://www.wiwo.de/unternehmen/industrie/airbus-vor-entscheidung-triebwerkswahl-fuer-zukunftsflieger-entscheidend/100275161.html",
-          "published": "2026-12-09T16:27:26+00:00",
-          "summary": "Die Zukunftsprojekte der Luftfahrt hängen an den Herstellern der Triebwerke. Doch die hielten ihre Zusagen zuletzt fast nie ein."
+          "title": "SPD-Machtkampf: Schwesig kandidiert für SPD-Parteivorstand",
+          "link": "https://www.wiwo.de/politik/deutschland/spd-machtkampf-schwesig-kandidiert-fuer-spd-parteivorstand/100276523.html",
+          "published": "2026-12-10T06:54:00+00:00",
+          "summary": "Zwei Kandidaten sind im Rennen um den SPD-Vorsitz: Heil und Schwesig. Die Wunschkandidatin vieler erklärte am Mittwochabend ihre Kandidatur. Mit wem will sie die Partei führen?"
         },
         {
-          "title": "Hypothekenzinsen in den USA: Hiobsbotschaft vor Fed-Zinsentscheid – Geschäft mit Bestandshäusern bricht ein",
-          "link": "https://www.wiwo.de/finanzen/immobilien/hypothekenzinsen-in-den-usa-hiobsbotschaft-vor-fed-zinsentscheid-geschaeft-mit-bestandshaeusern-bricht-ein/100276482.html",
-          "published": "2026-12-09T16:27:10+00:00",
-          "summary": "Die Inflation hält sich hartnäckig hoch. Nun veröffentlicht der US-Maklerverband NAR neue Zahlen für das Geschäft mit Bestandsimmobilien."
+          "title": "Erneuerbare Energien: Energie-Einigung auf den letzten Drücker – Biogas-Bauern freuen sich",
+          "link": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html",
+          "published": "2026-12-10T06:52:00+00:00",
+          "summary": "Die Förderung von Solar- und Windstrom drohte auszulaufen. Nun steht der EEG-Kompromiss zwischen Union und SPD. Und Stromleitungen soll es vor allem überirdisch geben."
         },
         {
-          "title": "Ökostromförderung: Merz und Reiche segnen Energiekompromiss der Fraktionen ab",
-          "link": "https://www.wiwo.de/politik/deutschland/eeg-und-netzpaket-merz-und-reiche-segnen-energiekompromiss-der-fraktionen-ab/100275706.html",
-          "published": "2026-12-09T16:20:00+00:00",
-          "summary": "Nach langem Ringen könnten die Energiereformen nun doch noch in dieser Woche vom Bundestag verabschiedet werden. Das Kabinett will die deutlichen Änderungen der Fraktionen mittragen."
+          "title": "Russland: Putin beantwortet in TV-Show Fragen zum Krieg und zur Weltlage",
+          "link": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html",
+          "published": "2026-12-10T06:38:02+00:00",
+          "summary": "Wladimir Putin beantwortet in seiner alljährlichen Show Fragen handverlesener Bürger und Journalisten. Vorab sind über zwei Millionen Fragen eingegangen."
         }
       ],
       "error": null
