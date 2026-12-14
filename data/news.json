@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:30:13+00:00",
+  "generatedAt": "2026-12-14T06:03:08+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Gudrun Engel, ARD Washington, zum G20-Gipfel in Miami",
-          "link": "https://www.tagesschau.de/video/video-1700502.html",
-          "published": "2026-12-13T15:17:23+00:00",
+          "title": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+          "link": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+          "published": "2026-12-14T06:01:47+00:00",
+          "summary": "Ein Erdbeben hat den Nordwesten China erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten."
+        },
+        {
+          "title": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
+          "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
+          "published": "2026-12-14T05:43:54+00:00",
+          "summary": "Nach der Explosion in der Sprengstofffabrik in Serbien stehen die Ermittler noch ganz am Anfang. Auf das zerstörte Gelände konnten sie bisher kaum vordringen. Wohl auch deshalb gibt es viele …"
+        },
+        {
+          "title": "Zahl der Toten nach Erdbeben in China steigt",
+          "link": "https://www.tagesschau.de/video/video-1700734.html",
+          "published": "2026-12-14T05:42:24+00:00",
           "summary": ""
         },
         {
-          "title": "Papst will sieben neue Kardinäle ernennen",
-          "link": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
-          "published": "2026-12-13T15:14:51+00:00",
-          "summary": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten."
+          "title": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
+          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
+          "published": "2026-12-14T05:28:52+00:00",
+          "summary": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen. Steckt dahinter eine Chance, oder droht der Ausverkauf von deutschem Know-how? Von Bianca von der Au."
         },
         {
-          "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
-          "published": "2026-12-13T14:50:43+00:00",
-          "summary": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel …"
-        },
-        {
-          "title": "Bobpilot Friedrich macht Sieg-Hattrick in Innsbruck perfekt",
-          "link": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-          "published": "2026-12-13T14:37:22+00:00",
-          "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27."
-        },
-        {
-          "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
-          "published": "2026-12-13T14:06:26+00:00",
-          "summary": "Schnee und Glätte haben vor allem im Norden Deutschlands zu teils schweren Unfällen geführt. Bei einem Busunfall auf der A24 starben zwei Menschen, viele wurden verletzt. Für den Nordosten warnen …"
+          "title": "11KM-Podcast: Spitzbergen - wo sich Russland und die NATO treffen",
+          "link": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-nato-russland-spitzbergen-100.html",
+          "published": "2026-12-14T05:19:43+00:00",
+          "summary": "Spitzbergen gehört zu Norwegen, aber Russland betreibt dort eine Bergbausiedlung. 11KM über einen Fleck Land weit im Norden, der ins Zentrum eines geopolitischen Konflikts rückt."
         }
       ],
       "error": null
@@ -45,39 +45,8 @@
       "name": "Handelsblatt",
       "site": "https://www.handelsblatt.com",
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
-      "items": [
-        {
-          "title": "Israel: Kann dieser Mann Israels Ruf in der Welt retten?",
-          "link": "https://www.handelsblatt.com/politik/international/israel-kann-dieser-mann-israels-ruf-in-der-welt-retten/100277053.html",
-          "published": "2026-12-13T14:59:56+00:00",
-          "summary": "Netanjahus Regierung hat Israels Partner verprellt, allen voran die USA. In seiner Antrittsrede erklärt der neue Außenminister Jair Lapid, wie er die Welt wieder mit seinem Land versöhnen will."
-        },
-        {
-          "title": "G20: US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel: „Die Ära des Globalismus ist vorbei“",
-          "link": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html",
-          "published": "2026-12-13T14:30:56+00:00",
-          "summary": "Vor dem Beginn des G20-Gipfels in Florida verlangt J.D. Vance, mehr Industrieproduktion zurück in die USA zu holen. Bei dem Treffen dürfte es eine klare „America-first-Agenda“ geben."
-        },
-        {
-          "title": "Vorsorge: Cybervorfall bei Principal Financial sperrt Millionen US-Sparer von ihrer Rente aus",
-          "link": "https://www.handelsblatt.com/finanzen/vorsorge-cybervorfall-sperrt-millionen-us-sparer-von-ihrer-rente-aus/100277379.html",
-          "published": "2026-12-13T14:23:08+00:00",
-          "summary": "Seit dem dritten Dezember kommen Millionen Amerikaner nicht an ihre Betriebsrente. Der Anbieter Principal nennt kein Datum für die Rückkehr. Nun ermittelt das US-Arbeitsministerium."
-        },
-        {
-          "title": "Serbien: Serbien: 1800 Verletzte und 13 Tote bei Explosion in Munitionsfabrik",
-          "link": "https://www.handelsblatt.com/politik/international/serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html",
-          "published": "2026-12-13T14:16:49+00:00",
-          "summary": "Die Detonationen waren bis nach Belgrad zu hören, in der Nähe des Betriebs stürzten Häuser ein. Am Sonntag tagt der Sicherheitsrat zum Vorfall. Serbien hat eine Staatstrauer ausgerufen."
-        },
-        {
-          "title": "Politischer Neuanfang: Neue Regierung in Israel verspricht Kurswechsel",
-          "link": "https://www.handelsblatt.com/politik/international/politischer-neuanfang-neue-regierung-in-israel-verspricht-kurswechsel/100277389.html",
-          "published": "2026-12-13T13:57:38+00:00",
-          "summary": "Israel will den 7. Oktober aufarbeiten und international verlorenes Vertrauen zurückgewinnen. Doch schon in den ersten Tagen der neuen Regierung eskaliert der innenpolitische Widerstand."
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "ntv-wirtschaft",
@@ -85,6 +54,18 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Folgen der Gesundheitsreform: Elf Krankenkassen senken zum Jahreswechsel ihre Beitragssätze",
+          "link": "https://www.n-tv.de/wirtschaft/Elf-Krankenkassen-senken-zum-Jahreswechsel-ihre-Beitragssaetze-id31641965.html",
+          "published": "2026-12-14T01:38:20+00:00",
+          "summary": "Jahrelang stiegen die Beiträge der gesetzlichen Krankenkassen immer weiter. Ab Januar wird es zumindest für rund 4,6 Millionen Versicherte etwas günstiger - das Sparpaket der Bundesregierung zeigt …"
+        },
+        {
+          "title": "Drittel davon in Ostdeutschland: Bund fördert klimafreundliche Projekte mit Milliardenbetrag",
+          "link": "https://www.n-tv.de/wirtschaft/Bund-foerdert-klimafreundliche-Projekte-mit-Milliardenbetrag-id31641112.html",
+          "published": "2026-12-13T15:36:18+00:00",
+          "summary": "Für klimafreundliche Projekte vergibt der Bund fast fünf Milliarden Euro. Noch bevor die Gewinner bekannt sind, plant das Wirtschaftsministerium bereits die nächste Förderrunde - es soll die bisher …"
+        },
         {
           "title": "Wer nichts hat, kann nicht sparen: Wo das Altersvorsorgedepot nicht aus Riester lernt",
           "link": "https://www.n-tv.de/wirtschaft/Wo-das-Altersvorsorgedepot-nicht-aus-Riester-lernt-id31626786.html",
@@ -102,18 +83,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Neuer-Fahrplan-bei-Deutscher-Bahn-und-Flixtrain-gilt-ab-heute-id31639572.html",
           "published": "2026-12-13T03:16:00+00:00",
           "summary": "Neue Sprinter zwischen Hamburg und München, mehr Sprinter zwischen Berlin und München sowie weitere Verbesserungen: Der Fahrplanwechsel bei der Bahn dürfte viele Zugreisende erfreuen. Auch Konkurrent …"
-        },
-        {
-          "title": "Speicher nur zu 45 Prozent voll: Brantner wirft Bundesregierung bei Gasversorgung \"Sorglosigkeit\" vor",
-          "link": "https://www.n-tv.de/wirtschaft/Gruenen-Chefin-Brantner-attackiert-Merz-Regierung-wegen-geringem-Fuellstand-der-Gasspeicher-id31639858.html",
-          "published": "2026-12-13T00:09:52+00:00",
-          "summary": "Die deutschen Gasspeicher sind derzeit leerer als in den Vorjahren. Franziska Brantner fürchtet bei einem kalten Winter Versorgungsengpässe. Das Industrieland Deutschland \"sollte nicht aufs Wetter …"
-        },
-        {
-          "title": "Annäherung nach schwerer Krise: Kanada und Indien stemmen sich mit Freihandelsabkommen gegen US-Zollpolitik",
-          "link": "https://www.n-tv.de/wirtschaft/Kanada-und-Indien-stemmen-sich-mit-Freihandelsabkommen-gegen-US-Zollpolitik-id31639925.html",
-          "published": "2026-12-13T00:08:36+00:00",
-          "summary": "Trumps aggressive Handelspolitik sorgt verstärkt dafür, dass betroffene Länder neue Partnerschaften schmieden. Ottawa und Neu-Delhi vereinbaren eine weitreichende Handelsallianz. Doch auch die USA …"
         }
       ],
       "error": null
@@ -170,39 +139,8 @@
       "name": "Wirtschaftswoche",
       "site": "https://www.wiwo.de",
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
-      "items": [
-        {
-          "title": "Einzelhandel: Händler sind enttäuscht vom bisherigen Weihnachtsgeschäft",
-          "link": "https://www.wiwo.de/unternehmen/handel/einzelhandel-haendler-sind-enttaeuscht-vom-bisherigen-weihnachtsgeschaeft/100277395.html",
-          "published": "2026-12-13T13:19:11+00:00",
-          "summary": "Vor allem kleinere Händler haben es schwer: Das Weihnachtsgeschäft entwickelt sich nicht zufriedenstellend. Aber noch gibt es Hoffnung."
-        },
-        {
-          "title": "Kryptocrash: „Der Bitcoin könnte schon bald unter 30.000 Dollar fallen“",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-prognose-2027-drohen-30.000-dollar-oder-neue-rekorde/100274528.html",
-          "published": "2026-12-13T13:08:00+00:00",
-          "summary": "Der Bitcoin hat drastisch verloren. Fondsmanager Ha Duong warnt vor einem weiteren Kursfall – und sieht ausgerechnet einen möglichen KI-Crash als Chance."
-        },
-        {
-          "title": "Parteivorsitz: SPD-Präsidium will Schwesig – und gibt ihr freie Hand",
-          "link": "https://www.wiwo.de/politik/deutschland/parteivorsitz-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277167.html",
-          "published": "2026-12-13T12:30:00+00:00",
-          "summary": "Manuela Schwesig soll für die SPD an der Parteispitze stehen – das Präsidium nominiert sie einstimmig. Die „Frau gegen Blau“ soll selbst schauen, wer dort künftig an ihrer Seite stehen könnte."
-        },
-        {
-          "title": "Windkraftkonzern: Was Enercon aus dem Joint-Venture-Streit in Indien lernte",
-          "link": "https://www.wiwo.de/unternehmen/energie/enercon-in-indien-wie-der-windriese-ohne-partner-neu-startet/100274697.html",
-          "published": "2026-12-13T11:51:17+00:00",
-          "summary": "Nach dem Debakel um das Joint Venture fertigt Enercon wieder in Indien: Warum der Windkonzern nun auf Auftragsfertigung und weltweiten Export setzt."
-        },
-        {
-          "title": "Leben mit Aktien: Würde Warren Buffett heute noch bei Coca-Cola einsteigen?",
-          "link": "https://www.wiwo.de/finanzen/boerse/warren-buffett-und-coca-cola-lohnt-sich-die-aktie-auch-heute-noch/100276015.html",
-          "published": "2026-12-13T11:49:00+00:00",
-          "summary": "Kaum eine Aktie verkörpert die Philosophie von Investoren-Legende Warren Buffett so sehr wie Coca-Cola. Was den Getränkehersteller so besonders macht."
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "ingenieur-de",
