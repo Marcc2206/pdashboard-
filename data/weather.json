@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:03:10+00:00",
+  "generatedAt": "2026-12-15T04:27:13+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,12 +7,12 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-14T07:00",
-    "temperatur": 7.0,
-    "gefuehlt": 4.3,
-    "luftfeuchte": 95,
-    "niederschlag": 0.1,
-    "wind": 12.1,
+    "zeit": "2026-12-15T05:15",
+    "temperatur": 9.7,
+    "gefuehlt": 6.3,
+    "luftfeuchte": 92,
+    "niederschlag": 0.0,
+    "wind": 20.3,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
@@ -23,23 +23,10 @@
   },
   "tage": [
     {
-      "datum": "2026-12-14",
-      "max": 8.2,
-      "min": 6.7,
-      "regenwahrscheinlichkeit": 100,
-      "sonnenaufgang": "2026-12-14T08:27",
-      "sonnenuntergang": "2026-12-14T16:13",
-      "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
-        "icon": "🌦️"
-      }
-    },
-    {
       "datum": "2026-12-15",
-      "max": 9.9,
-      "min": 8.1,
-      "regenwahrscheinlichkeit": 28,
+      "max": 10.3,
+      "min": 8.5,
+      "regenwahrscheinlichkeit": 15,
       "sonnenaufgang": "2026-12-15T08:28",
       "sonnenuntergang": "2026-12-15T16:13",
       "wetter": {
@@ -50,24 +37,37 @@
     },
     {
       "datum": "2026-12-16",
-      "max": 9.0,
-      "min": 5.2,
-      "regenwahrscheinlichkeit": 1,
+      "max": 9.8,
+      "min": 5.9,
+      "regenwahrscheinlichkeit": 0,
       "sonnenaufgang": "2026-12-16T08:28",
       "sonnenuntergang": "2026-12-16T16:13",
       "wetter": {
-        "code": 3,
-        "text": "Bedeckt",
-        "icon": "☁️"
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
       }
     },
     {
       "datum": "2026-12-17",
-      "max": 7.1,
-      "min": 5.1,
-      "regenwahrscheinlichkeit": 24,
+      "max": 7.2,
+      "min": 5.4,
+      "regenwahrscheinlichkeit": 14,
       "sonnenaufgang": "2026-12-17T08:29",
       "sonnenuntergang": "2026-12-17T16:14",
+      "wetter": {
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
+      }
+    },
+    {
+      "datum": "2026-12-18",
+      "max": 9.3,
+      "min": 6.5,
+      "regenwahrscheinlichkeit": 24,
+      "sonnenaufgang": "2026-12-18T08:30",
+      "sonnenuntergang": "2026-12-18T16:14",
       "wetter": {
         "code": 61,
         "text": "Leichter Regen",

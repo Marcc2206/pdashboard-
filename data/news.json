@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:03:08+00:00",
+  "generatedAt": "2026-12-15T04:27:10+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-          "link": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-          "published": "2026-12-14T06:01:47+00:00",
-          "summary": "Ein Erdbeben hat den Nordwesten China erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten."
+          "title": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+          "link": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+          "published": "2026-12-15T04:05:18+00:00",
+          "summary": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen …"
         },
         {
-          "title": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
-          "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
-          "published": "2026-12-14T05:43:54+00:00",
-          "summary": "Nach der Explosion in der Sprengstofffabrik in Serbien stehen die Ermittler noch ganz am Anfang. Auf das zerstörte Gelände konnten sie bisher kaum vordringen. Wohl auch deshalb gibt es viele …"
-        },
-        {
-          "title": "Zahl der Toten nach Erdbeben in China steigt",
-          "link": "https://www.tagesschau.de/video/video-1700734.html",
-          "published": "2026-12-14T05:42:24+00:00",
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1701294.html",
+          "published": "2026-12-15T03:56:54+00:00",
           "summary": ""
         },
         {
-          "title": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
-          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
-          "published": "2026-12-14T05:28:52+00:00",
-          "summary": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen. Steckt dahinter eine Chance, oder droht der Ausverkauf von deutschem Know-how? Von Bianca von der Au."
+          "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+          "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+          "published": "2026-12-15T02:42:52+00:00",
+          "summary": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". …"
         },
         {
-          "title": "11KM-Podcast: Spitzbergen - wo sich Russland und die NATO treffen",
-          "link": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-nato-russland-spitzbergen-100.html",
-          "published": "2026-12-14T05:19:43+00:00",
-          "summary": "Spitzbergen gehört zu Norwegen, aber Russland betreibt dort eine Bergbausiedlung. 11KM über einen Fleck Land weit im Norden, der ins Zentrum eines geopolitischen Konflikts rückt."
+          "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+          "published": "2026-12-15T01:58:05+00:00",
+          "summary": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich …"
+        },
+        {
+          "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+          "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+          "published": "2026-12-15T01:42:16+00:00",
+          "summary": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen …"
         }
       ],
       "error": null
@@ -45,8 +45,39 @@
       "name": "Handelsblatt",
       "site": "https://www.handelsblatt.com",
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
-      "items": [],
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "items": [
+        {
+          "title": "Asien: Chinas Wirtschaft verliert zum Jahresende an Schwung",
+          "link": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-wirtschaft-verliert-zum-jahresende-an-schwung/100277790.html",
+          "published": "2026-12-15T04:18:11+00:00",
+          "summary": "Chinas Industrieproduktion wuchs im Jahresvergleich um 4,6 Prozent und verfehlte damit die Prognose der Analysten. Auch in anderen Bereichen schwächelt die Volkswirtschaft."
+        },
+        {
+          "title": "Gereiztheit: Stresstoleranz: Warum so dünnhäutig?",
+          "link": "https://www.handelsblatt.com/technik/medizin/gereiztheit-stresstoleranz-warum-so-duennhaeutig/100277797.html",
+          "published": "2026-12-15T04:15:05+00:00",
+          "summary": "Volle S-Bahn, Zeitdruck, zu wenig Schlaf: Manchmal reicht eine Kleinigkeit, um die Geduld zu verlieren. Was unsere Stresstoleranz beeinflusst und was hilft, wenn unsere Belastbarkeit am Limit ist."
+        },
+        {
+          "title": "Progressive Muskelentspannung: Methode zum Stressabbau: Entspannung durch Anspannung",
+          "link": "https://www.handelsblatt.com/technik/medizin/progressive-muskelentspannung-methode-zum-stressabbau-entspannung-durch-anspannung/100277796.html",
+          "published": "2026-12-15T04:15:04+00:00",
+          "summary": "Diese Methode soll bei Stress, Schlafstörungen, Bluthochdruck oder Ängsten helfen. Wie progressive Muskelentspannung funktioniert und worauf es ankommt, damit sie auch in Stresssituationen hilft."
+        },
+        {
+          "title": "Klimawandel: Studie: Europas Wälder brauchen Milliarden neuer Setzlinge",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/klimawandel-studie-europas-waelder-brauchen-milliarden-neuer-setzlinge/100277788.html",
+          "published": "2026-12-15T04:00:37+00:00",
+          "summary": "Die Temperaturen steigen - und viele Baumarten vertragen diesen Wandel nicht. Um Wälder in Europa zu erhalten, ist ein Umbau nötig. Eine Studie entwirft ein Szenario."
+        },
+        {
+          "title": "Interview: Trade-Republic-Chef: „Das ist eine historische Chance für Deutschland“",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-chef-das-ist-eine-historische-chance-fuer-deutschland/100273738.html",
+          "published": "2026-12-15T04:00:28+00:00",
+          "summary": "Mitgründer Christian Hecker spricht im Handelsblatt über das Altersvorsorgedepot, neue Angebote und Zielgruppen sowie ein aufschlussreiches Gespräch mit einer EU-Kommissarin."
+        }
+      ],
+      "error": null
     },
     {
       "id": "ntv-wirtschaft",
@@ -55,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Folgen der Gesundheitsreform: Elf Krankenkassen senken zum Jahreswechsel ihre Beitragssätze",
-          "link": "https://www.n-tv.de/wirtschaft/Elf-Krankenkassen-senken-zum-Jahreswechsel-ihre-Beitragssaetze-id31641965.html",
-          "published": "2026-12-14T01:38:20+00:00",
-          "summary": "Jahrelang stiegen die Beiträge der gesetzlichen Krankenkassen immer weiter. Ab Januar wird es zumindest für rund 4,6 Millionen Versicherte etwas günstiger - das Sparpaket der Bundesregierung zeigt …"
+          "title": "Dehoga-Umfrage zum Jahresende: Fast jedes zweite Restaurant meldet schwächeres Weihnachtsgeschäft",
+          "link": "https://www.n-tv.de/wirtschaft/Fast-jedes-zweite-Restaurant-meldet-schwaecheres-Weihnachtsgeschaeft-id31645888.html",
+          "published": "2026-12-15T03:15:45+00:00",
+          "summary": "Für Gastronomen ist die Vorweihnachtszeit traditionell die umsatzstärkste Phase des Jahres. Doch inmitten der Wirtschaftskrise halten sich viele Verbraucher derzeit bei Restaurantbesuchen zurück. …"
         },
         {
-          "title": "Drittel davon in Ostdeutschland: Bund fördert klimafreundliche Projekte mit Milliardenbetrag",
-          "link": "https://www.n-tv.de/wirtschaft/Bund-foerdert-klimafreundliche-Projekte-mit-Milliardenbetrag-id31641112.html",
-          "published": "2026-12-13T15:36:18+00:00",
-          "summary": "Für klimafreundliche Projekte vergibt der Bund fast fünf Milliarden Euro. Noch bevor die Gewinner bekannt sind, plant das Wirtschaftsministerium bereits die nächste Förderrunde - es soll die bisher …"
+          "title": "Bayer profitiert von Mitbewerber: US-Börsen starten verhalten in die letzte volle Handelswoche des Jahres",
+          "link": "https://www.n-tv.de/wirtschaft/US-Boersen-starten-verhalten-in-die-letzte-volle-Handelswoche-des-Jahres-id31645657.html",
+          "published": "2026-12-14T21:46:45+00:00",
+          "summary": "Nach anfänglichen Gewinnen bei KI- und Tech-Werten drehen die US-Börsen am Montag ins Minus. Ein gescheitertes Medikament lässt die Aktie des Pharmakonzerns Bristol Myers Squibb einbrechen - was …"
         },
         {
-          "title": "Wer nichts hat, kann nicht sparen: Wo das Altersvorsorgedepot nicht aus Riester lernt",
-          "link": "https://www.n-tv.de/wirtschaft/Wo-das-Altersvorsorgedepot-nicht-aus-Riester-lernt-id31626786.html",
-          "published": "2026-12-13T14:48:23+00:00",
-          "summary": "Das Altersvorsorgedepot soll ab Jahresbeginn vollbringen, was der Riester-Rente nicht gelang: Menschen im Alter absichern, mithilfe privater Anlageinstrumente, kostengünstig und effizient. Die Reform …"
+          "title": "Zwölf Kassen senken Beiträge: Setzt jetzt die Wende im Gesundheitssystem ein?",
+          "link": "https://www.n-tv.de/wirtschaft/Setzt-jetzt-die-Wende-im-Gesundheitssystem-ein-id31644942.html",
+          "published": "2026-12-14T18:24:04+00:00",
+          "summary": "Um durchschnittlich 0,39 Prozentpunkte wollen zwölf deutsche Krankenkassen im kommenden Jahr ihre Zusatzbeiträge senken. Eine erfreuliche Nachricht, nach Jahren steigender Kosten für Versicherte und …"
         },
         {
-          "title": "Was tun ohne Wind und Sonne?: \"Strom wird in Dunkelflauten immer teuer sein - das ist nicht entscheidend\"",
-          "link": "https://www.n-tv.de/wirtschaft/Strom-wird-in-Dunkelflauten-immer-teuer-sein-das-ist-nicht-entscheidend-id31630392.html",
-          "published": "2026-12-13T06:26:36+00:00",
-          "summary": "Anfang Dezember treibt eine Dunkelflaute die Börsenstrompreise auf einen Höchststand. Solche Preisausschläge werde es auch in Zukunft geben, sagen Energieexpertin Claudia Kemfert und ihr Team vom DIW …"
+          "title": "EZB-Rat hat entschieden: Deutscher Vorschlag setzt sich durch: Das sind die neuen Euroscheine",
+          "link": "https://www.n-tv.de/wirtschaft/Deutscher-Vorschlag-setzt-sich-durch-Das-sind-die-neuen-Euroscheine-id31644939.html",
+          "published": "2026-12-14T16:37:34+00:00",
+          "summary": "Erstmals seit ihrer Ausgabe im Jahr 2002 wird es neue Euro-Banknoten geben. Sie sehen vollkommen anders aus als die aktuellen Scheine. Bis die frischen Noten im Portemonnaie landen, dauert es …"
         },
         {
-          "title": "Baustellen bleiben ein Ärgernis: Neuer Fahrplan bei Deutscher Bahn und Flixtrain gilt ab heute",
-          "link": "https://www.n-tv.de/wirtschaft/Neuer-Fahrplan-bei-Deutscher-Bahn-und-Flixtrain-gilt-ab-heute-id31639572.html",
-          "published": "2026-12-13T03:16:00+00:00",
-          "summary": "Neue Sprinter zwischen Hamburg und München, mehr Sprinter zwischen Berlin und München sowie weitere Verbesserungen: Der Fahrplanwechsel bei der Bahn dürfte viele Zugreisende erfreuen. Auch Konkurrent …"
+          "title": "Folgen für die Lufthansa?: Boeing kassiert nächsten Rückschlag bei der 777X",
+          "link": "https://www.n-tv.de/wirtschaft/Boeing-kassiert-naechsten-Rueckschlag-bei-der-777X-id31644738.html",
+          "published": "2026-12-14T16:24:40+00:00",
+          "summary": "Eigentlich sollte die 777X bereits seit 2020 fliegen. Doch technische Probleme werfen Hersteller Boeing immer wieder zurück. Nun gibt es wieder schlechte Nachrichten. Für den Erstkunden Lufthansa …"
         }
       ],
       "error": null
@@ -102,16 +133,22 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
+          "title": "Marktbericht: DAX macht ein paar Punkte gut",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+          "published": "2026-12-14T17:16:19+00:00",
+          "summary": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös."
+        },
+        {
+          "title": "Marktbericht: Puma-Aktie bricht ein",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html",
+          "published": "2026-12-14T12:43:22+00:00",
+          "summary": "Die Aktionäre von Puma müssen am Montag einen weiteren Rückschlag verkraften. Die Aktie des Sportartikelherstellers verliert nach Bekanntwerden einer millionenschweren Abschreibung über 13 Prozent."
+        },
+        {
           "title": "Was der digitale Euro bringen soll",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
           "published": "2026-12-12T06:48:12+00:00",
           "summary": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. …"
-        },
-        {
-          "title": "Marktbericht: Ist der KI-Boom zu Ende?",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-          "published": "2026-12-11T17:12:44+00:00",
-          "summary": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten."
         },
         {
           "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
@@ -124,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
           "published": "2026-12-10T12:49:57+00:00",
           "summary": "In seiner Gewinnprognose für 2027 bleibt Münchener Rück zwar leicht unter dem laufenden Rekordjahr, aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie sonst kein …"
-        },
-        {
-          "title": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
-          "published": "2026-12-10T12:17:54+00:00",
-          "summary": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein …"
         }
       ],
       "error": null
@@ -139,8 +170,39 @@
       "name": "Wirtschaftswoche",
       "site": "https://www.wiwo.de",
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
-      "items": [],
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "items": [
+        {
+          "title": "Neobroker: Sechs Prozent Zinsen – Scalable Capital heizt Wettkampf beim Tagesgeld weiter an",
+          "link": "https://www.wiwo.de/finanzen/geldanlage/scalable-capital-neobroker-zahlt-6-prozent-zinsen-und-heizt-wettkampf-beim-tagesgeld-weiter-an/100277597.html",
+          "published": "2026-12-15T04:01:00+00:00",
+          "summary": "Der Neobroker lockt Neukunden mit sechs Prozent Zinsen aufs Tagesgeld. Damit führt Scalable Capital im Wettbewerb um Neukunden. Doch das Angebot hat Haken."
+        },
+        {
+          "title": "G20-Gipfel: „Er hört nicht zu, er redet“ – scharfe Kritik von Merz an Putin",
+          "link": "https://www.wiwo.de/politik/ausland/g20-gipfel-friedrich-merz-greift-putin-an-er-hoert-nicht-zu-er-redet/100277740.html",
+          "published": "2026-12-14T19:50:51+00:00",
+          "summary": "Den Auftritt per Videoschalte beim G20-Gipfel hat Russlands Präsident Putin für neue Angriffe gegen die Europäer genutzt. Kanzler Merz reagierte mit deutlichen Worten."
+        },
+        {
+          "title": "Testament: So verteilt der Milliardär Warren Buffett sein Vermögen",
+          "link": "https://www.wiwo.de/finanzen/boerse/warren-buffett-und-sein-testament-so-verteilt-der-milliardaer-sein-vermoegen/100277730.html",
+          "published": "2026-12-14T18:51:20+00:00",
+          "summary": "Schon 2024 hat Buffett festgelegt, wer von seinem Vermögen profitieren soll. Neben seiner Familie bedenkt er auch Freunde und ehemalige Mitarbeiter."
+        },
+        {
+          "title": "Euro-Banknoten: Vögel zieren künftig die neuen Euro-Geldscheine",
+          "link": "https://www.wiwo.de/politik/europa/gemeinschaftswaehrung-eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/100277438.html",
+          "published": "2026-12-14T18:39:00+00:00",
+          "summary": "Eisvogel, Mauerläufer oder Weißstorch – der EZB-Rat hat sich für neue Motive für die Euro-Banknoten entschieden. Bis die Menschen damit bezahlen können, wird es aber noch einige Jahre dauern."
+        },
+        {
+          "title": "Kurzzeitmietverträge: Koalition vereinbart neue Regeln zu Kurzzeitmietverträgen",
+          "link": "https://www.wiwo.de/politik/deutschland/kurzzeitmietvertraege-koalition-vereinbart-neue-regeln-zu-kurzzeitmietvertraegen/100277713.html",
+          "published": "2026-12-14T16:59:06+00:00",
+          "summary": "Möbelzuschlag, Indexmiete, Kündigung: Die Koalition will an mehreren Stellschrauben des Mietrechts drehen. Was Mieter künftig zahlen müssen – und wann ihnen der Rauswurf droht."
+        }
+      ],
+      "error": null
     },
     {
       "id": "ingenieur-de",
@@ -149,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
-          "link": "https://www.ingenieur.de/bis-zu-500-mio-fur-wasserstoff-forschung-die-technik-ist-serienreif-doch-es-fehlen-die-kaufer-fcccd206-95f6-4ebd-ac5f-0c8a292469c2/",
-          "published": "2026-12-11T15:30:00+00:00",
-          "summary": "Das Fraunhofer ISE meldet Fortschritte bei der Serienfertigung von Elektrolyseuren für grünen Wasserstoff. Sie stammen aus dem Leitprojekt H2Giga, das nach vier Jahren endete. Was von dem Großprojekt …"
+          "title": "Quantencomputing: Planqc sichert sich in England 14-Mio.-Pfund-Projekt und holt SAP stärker ins Boot",
+          "link": "https://www.ingenieur.de/quantencomputing-planqc-holt-in-england-14-millionen-pfund-projekt-und-holt-sap-staerker-ins-boot-0147a6ed-8763-4860-b2be-c9fe18edccad/",
+          "published": "2026-12-14T16:15:00+00:00",
+          "summary": "Planqc UK soll in Cambridge ein Neutralatomttestsystem mit mindestens 1000 Qubits bauen. Zuvor hatte das Start-up mit SAP die Live-Integration in eine SAP-Umgebung gezeigt."
         },
         {
-          "title": "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
-          "link": "https://www.ingenieur.de/24-mehr-auftrage-wie-der-ki-boom-den-deutschen-werkzeugmaschinenbau-anschiebt-520651dc-f38d-4bf2-8b3d-1da568fc467b/",
-          "published": "2026-12-11T15:00:00+00:00",
-          "summary": "Die deutsche Werkzeugmaschinenindustrie verzeichnet im dritten Quartal 2026 ein Auftragsplus von 24 %. KI-Investitionen und Exportmärkte geben Impulse."
+          "title": "Erfinderinnenpreis: Warum Frauen im Patentwesen oft außen vor bleiben",
+          "link": "https://www.ingenieur.de/erfinderinnenpreis-warum-frauen-im-patentwesen-oft-aussen-vor-bleiben-9ca78e49-c276-4743-ba41-093a9aca3c2e/",
+          "published": "2026-12-14T13:00:00+00:00",
+          "summary": "Frauen sind im Patentwesen unterrepräsentiert. Zwei Patentanwältinnen erklären, warum Erfindungen von Ingenieurinnen seltener gemeldet werden und wie sie ihre Ideen schützen können."
         },
         {
-          "title": "Audi plant erstes US-Werk: Wie viel Autoindustrie bleibt noch in Deutschland?",
-          "link": "https://www.ingenieur.de/audi-plant-erstes-us-werk-wie-viel-autoindustrie-bleibt-noch-in-deutschland-1d1a490b-52cb-4719-8a9d-4d6907189626/",
-          "published": "2026-12-11T14:00:00+00:00",
-          "summary": "Hoher Kostendruck, handelspolitische Unsicherheiten und der technologische Wandel – die deutsche Automobilindustrie steht vor weitreichenden strategischen Entscheidungen. In dieser Situation gibt …"
+          "title": "Hirnimplantat ohne Batterie: Wie CorTec Gehirn und Computer vernetzt",
+          "link": "https://www.ingenieur.de/hirnimplantat-ohne-batterie-wie-cortec-gehirn-und-computer-vernetzt-2-7a9b6483-a148-4231-b372-990cdda5da75/",
+          "published": "2026-12-14T11:00:00+00:00",
+          "summary": "CorTec entwickelt ein batterieloses Hirnimplantat, das Gehirn und Computer verbindet. Es soll Gelähmten helfen und Therapien individualisieren."
         },
         {
-          "title": "Altautos werden bisher von Hand zerlegt, jetzt sollen Roboter die intakten Teile retten",
-          "link": "https://www.ingenieur.de/altautos-werden-bisher-von-hand-zerlegt-jetzt-sollen-roboter-die-intakten-teile-retten-1e8387ca-5b44-4718-a600-4cebd3e8ff52/",
-          "published": "2026-12-11T13:00:00+00:00",
-          "summary": "In vielen Altautos stecken Teile, die noch einwandfrei funktionieren. Bisher werden sie fast nur von Hand ausgebaut, und das ist aufwendig. Fraunhofer-Forscher aus Chemnitz wollen einen Teil dieser …"
+          "title": "Fachkräftemangel oder Führungsproblem? Warum gute Ingenieure kündigen",
+          "link": "https://www.ingenieur.de/fachkraftemangel-oder-fuhrungsproblem-warum-gute-ingenieure-kundigen-20370598-e720-4a5f-ac2f-b0c5412b406d/",
+          "published": "2026-12-14T10:30:00+00:00",
+          "summary": "Fachkräftemangel ist oft auch ein Führungsproblem: Warum Ingenieure kündigen, welche Warnsignale es gibt und wie Unternehmen Talente halten."
         },
         {
-          "title": "Weniger als 8000 Autos verkauft: Jetzt soll China-Technik Maserati retten",
-          "link": "https://www.ingenieur.de/weniger-als-8000-autos-verkauft-jetzt-soll-china-technik-maserati-retten-5d945b1a-eb7f-43a9-a1ba-ff5e22182059/",
-          "published": "2026-12-11T12:30:00+00:00",
-          "summary": "Mit chinesischer Fahrzeugtechnik will Stellantis seine defizitäre Luxusmarke Maserati sanieren. Auch Opel, Peugeot und Jeep profitieren künftig von Kooperationen mit chinesischen Herstellern. …"
+          "title": "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
+          "link": "https://www.ingenieur.de/effizientere-waermepumpen-koennten-deutschlands-netzausbau-um-bis-zu-60-mrd-verbilligen-7cfd66cd-fcb4-4ab3-a076-46827e2f5fb6/",
+          "published": "2026-12-14T10:00:00+00:00",
+          "summary": "Eine Fraunhofer-Studie beziffert das Einsparpotenzial beim deutschen Verteilnetzausbau auf 30 bis 60 Mrd. €. Doch höhere Anschaffungskosten für effiziente Wärmepumpen können den Vorteil aufzehren."
         }
       ],
       "error": null
