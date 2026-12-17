@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:37:24+00:00",
+  "generatedAt": "2026-12-17T12:20:28+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,26 +7,26 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-17T05:30",
-    "temperatur": 7.2,
-    "gefuehlt": 2.6,
-    "luftfeuchte": 72,
+    "zeit": "2026-12-17T13:15",
+    "temperatur": 8.4,
+    "gefuehlt": 5.1,
+    "luftfeuchte": 85,
     "niederschlag": 0.0,
-    "wind": 19.4,
+    "wind": 16.1,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 3,
-      "text": "Bedeckt",
-      "icon": "☁️"
+      "code": 61,
+      "text": "Leichter Regen",
+      "icon": "🌦️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-17",
-      "max": 8.7,
-      "min": 5.4,
-      "regenwahrscheinlichkeit": 40,
+      "max": 8.6,
+      "min": 5.2,
+      "regenwahrscheinlichkeit": 58,
       "sonnenaufgang": "2026-12-17T08:29",
       "sonnenuntergang": "2026-12-17T16:14",
       "wetter": {
@@ -37,22 +37,22 @@
     },
     {
       "datum": "2026-12-18",
-      "max": 9.6,
-      "min": 6.1,
-      "regenwahrscheinlichkeit": 48,
+      "max": 9.5,
+      "min": 5.8,
+      "regenwahrscheinlichkeit": 55,
       "sonnenaufgang": "2026-12-18T08:30",
       "sonnenuntergang": "2026-12-18T16:14",
       "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
+        "code": 80,
+        "text": "Leichte Schauer",
         "icon": "🌦️"
       }
     },
     {
       "datum": "2026-12-19",
-      "max": 8.4,
-      "min": 5.2,
-      "regenwahrscheinlichkeit": 96,
+      "max": 8.3,
+      "min": 5.0,
+      "regenwahrscheinlichkeit": 90,
       "sonnenaufgang": "2026-12-19T08:31",
       "sonnenuntergang": "2026-12-19T16:14",
       "wetter": {
@@ -64,8 +64,8 @@
     {
       "datum": "2026-12-20",
       "max": 10.2,
-      "min": 7.3,
-      "regenwahrscheinlichkeit": 18,
+      "min": 5.3,
+      "regenwahrscheinlichkeit": 15,
       "sonnenaufgang": "2026-12-20T08:31",
       "sonnenuntergang": "2026-12-20T16:15",
       "wetter": {
