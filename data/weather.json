@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:20:28+00:00",
+  "generatedAt": "2026-12-17T18:49:09+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,25 +7,25 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-17T13:15",
-    "temperatur": 8.4,
-    "gefuehlt": 5.1,
-    "luftfeuchte": 85,
+    "zeit": "2026-12-17T19:45",
+    "temperatur": 5.6,
+    "gefuehlt": 3.7,
+    "luftfeuchte": 94,
     "niederschlag": 0.0,
-    "wind": 16.1,
+    "wind": 3.9,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 61,
-      "text": "Leichter Regen",
-      "icon": "🌦️"
+      "code": 3,
+      "text": "Bedeckt",
+      "icon": "☁️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-17",
       "max": 8.6,
-      "min": 5.2,
+      "min": 4.6,
       "regenwahrscheinlichkeit": 58,
       "sonnenaufgang": "2026-12-17T08:29",
       "sonnenuntergang": "2026-12-17T16:14",
@@ -37,22 +37,22 @@
     },
     {
       "datum": "2026-12-18",
-      "max": 9.5,
+      "max": 9.0,
       "min": 5.8,
-      "regenwahrscheinlichkeit": 55,
+      "regenwahrscheinlichkeit": 70,
       "sonnenaufgang": "2026-12-18T08:30",
       "sonnenuntergang": "2026-12-18T16:14",
       "wetter": {
-        "code": 80,
-        "text": "Leichte Schauer",
+        "code": 61,
+        "text": "Leichter Regen",
         "icon": "🌦️"
       }
     },
     {
       "datum": "2026-12-19",
-      "max": 8.3,
+      "max": 8.4,
       "min": 5.0,
-      "regenwahrscheinlichkeit": 90,
+      "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2026-12-19T08:31",
       "sonnenuntergang": "2026-12-19T16:14",
       "wetter": {
@@ -63,15 +63,15 @@
     },
     {
       "datum": "2026-12-20",
-      "max": 10.2,
-      "min": 5.3,
-      "regenwahrscheinlichkeit": 15,
+      "max": 10.4,
+      "min": 4.6,
+      "regenwahrscheinlichkeit": 25,
       "sonnenaufgang": "2026-12-20T08:31",
       "sonnenuntergang": "2026-12-20T16:15",
       "wetter": {
-        "code": 3,
-        "text": "Bedeckt",
-        "icon": "☁️"
+        "code": 45,
+        "text": "Nebel",
+        "icon": "🌫️"
       }
     }
   ]
