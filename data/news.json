@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:18:26+00:00",
+  "generatedAt": "2026-12-18T17:21:41+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: DAX startet gemächlich in den Tag",
+          "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
+          "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
+          "published": "2026-12-18T17:14:48+00:00",
+          "summary": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die …"
+        },
+        {
+          "title": "Marktbericht: Anleger greifen bei Aktien wieder zu",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-          "published": "2026-12-18T10:10:01+00:00",
-          "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten."
+          "published": "2026-12-18T17:10:23+00:00",
+          "summary": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?"
         },
         {
-          "title": "Seiltänzerin in Delhi, Überschwemmungen in Tansania, Burg im Nebel",
-          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10634.html",
-          "published": "2026-12-18T10:02:07+00:00",
+          "title": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
+          "link": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+          "published": "2026-12-18T16:36:19+00:00",
+          "summary": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 16 Menschen starben, ausschließlich Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch …"
+        },
+        {
+          "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
+          "published": "2026-12-18T16:33:43+00:00",
+          "summary": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen."
+        },
+        {
+          "title": "DFB beschließt Reform der Regionalliga",
+          "link": "https://www.tagesschau.de/video/video-1703694.html",
+          "published": "2026-12-18T16:24:58+00:00",
           "summary": ""
-        },
-        {
-          "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
-          "published": "2026-12-18T09:49:53+00:00",
-          "summary": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor - ein Ansatz, der für deutliche Kritik …"
-        },
-        {
-          "title": "tagesschau in Einfacher Sprache",
-          "link": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1562.html",
-          "published": "2026-12-18T09:48:26+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-          "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-          "published": "2026-12-18T09:39:20+00:00",
-          "summary": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Baumärkte: Nach Kartellamt-Prüfung – Toom darf 21 Hellweg-Filialen übernehmen",
-          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/baumaerkte-nach-kartellamt-pruefung-toom-darf-21-hellweg-filialen-uebernehmen/100278924.html",
-          "published": "2026-12-18T10:07:17+00:00",
-          "summary": "Die letzten Hellweg-Baumärkte wurden im November geschlossen – viele davon für immer. Für einige davon geht es jedoch weiter. Auch Toom will einige weiterbetreiben."
+          "title": "Dax aktuell: Dax schließt im Plus – MTU-Aktie sackt ab",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-mtu-aktie-sackt-ab/100278870.html",
+          "published": "2026-12-18T16:56:02+00:00",
+          "summary": "Der Dax setzt am Freitag seine Erholung fort. Die Anleger zeigen sich von den schwachen Vorgaben von Micron unbeeindruckt, einige Chipwerte legten sogar zu."
         },
         {
-          "title": "Ukraine-Krieg: „Wie eine Krebsfalle“ – Russland gerät auf der Krim unter Druck",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-eine-krebsfalle-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-          "published": "2026-12-18T10:00:24+00:00",
-          "summary": "Die Ukraine hat erneut die Krimbrücke angegriffen und den Bahnverkehr unterbrochen. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“."
+          "title": "Handelsblatt Live: US-Börsenexperte Koch: Micron übertrifft Erwartungen – die Aktie fällt dennoch",
+          "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-micron-uebertrifft-erwartungen-die-aktie-faellt-dennoch/100279070.html",
+          "published": "2026-12-18T16:49:12+00:00",
+          "summary": "Der Chiphersteller hat in seinem Quartalsbericht zwar die Erwartungen der Märkte übertroffen. Der Kurs liegt am Freitag dennoch mehr als acht Prozent im Minus. Hintergrund ist die schwindende …"
         },
         {
-          "title": "Briefe und Postkarten: Briefporto steigt so stark wie noch nie",
-          "link": "https://www.handelsblatt.com/politik/deutschland/briefe-und-postkarten-briefporto-steigt-so-stark-wie-noch-nie/100278931.html",
-          "published": "2026-12-18T09:56:53+00:00",
-          "summary": "Das Briefporto steigt - mal wieder. Alle zwei Jahre werden die Preise neu festgelegt, nun ist es wieder so weit. Erstmals kostet ein Standardbrief-Versand mehr als einen Euro."
+          "title": "US-Börsen: Wall Street notiert im Plus – Micron-Aktie verliert zweistellig",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-plus-micron-aktie-verliert-zweistellig/100278991.html",
+          "published": "2026-12-18T16:41:12+00:00",
+          "summary": "Nach der stärksten zweitägigen Kurserholung seit April 2025 greifen Anleger auch am Freitag wieder zu. Die US-Börsen knüpfen damit an die jüngste Kursrally an."
         },
         {
-          "title": "Veto gegen Epstein-Act gekippt: Wie Trumps Allmacht über die Republikaner schwindet",
-          "link": "https://www.handelsblatt.com/politik/international/veto-gegen-epstein-act-gekippt-wie-trumps-allmacht-ueber-die-republikaner-schwindet/100278904.html",
-          "published": "2026-12-18T09:56:24+00:00",
-          "summary": "Seit der Niederlage bei den Midterm-Wahlen ist US-Präsident Donald Trump Spielraum deutlich begrenzt. Doch dass sich eine Mehrheit in seiner Partei gegen ihn stellt, ist von einer anderen Qualität."
+          "title": "Sozialstaat: Keine Kürzung der Grundsicherung – aber weniger Geld für Asylbewerber",
+          "link": "https://www.handelsblatt.com/politik/deutschland/sozialstaat-grundsicherung-bleibt-ungekuerzt-weniger-geld-fuer-asylbewerber/100279063.html",
+          "published": "2026-12-18T16:38:19+00:00",
+          "summary": "Das Bundeskabinett hat neue Regelsätze für die Grundsicherung, die Sozialhilfe und Asylbewerberleistungen beschlossen. Nur Geflüchtete müssen Abstriche hinnehmen."
         },
         {
-          "title": "Außenhandel: Deutscher Handel mit Kanada wächst rasant",
-          "link": "https://www.handelsblatt.com/politik/konjunktur/aussenhandel-deutscher-handel-mit-kanada-waechst-rasant/100278920.html",
-          "published": "2026-12-18T09:54:10+00:00",
-          "summary": "Zölle von Trump, Konkurrenz aus China: Deutschlands Exporteure stehen auf den Weltmärkten unter Druck. Im Geschäft mit Kanada erleben deutsche Firmen aber einen Boom."
+          "title": "Fahrschulen: Bundesrat billigt Führerscheinreform - Bilger: Kosten senken",
+          "link": "https://www.handelsblatt.com/politik/deutschland/fahrschulen-bundesrat-billigt-fuehrerscheinreform-bilger-kosten-senken/100279068.html",
+          "published": "2026-12-18T16:32:02+00:00",
+          "summary": "Die Reform der Fahrschulausbildung nimmt eine weitere Hürde. Der Bundesrat stimmt einer wichtigen Verordnung zu, aber mit Änderungen."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "\"Super-Baujahre\" werden folgen: Deutsche Bahn kann 100 Milliarden Euro in marode Infrastruktur stecken",
-          "link": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-kann-100-Milliarden-Euro-in-marode-Infrastruktur-stecken-id31659595.html",
-          "published": "2026-12-18T09:59:52+00:00",
-          "summary": "Der Bund steckt in den kommenden Jahren viele Milliarden Euro in die Sanierung der Bahninfrastruktur. Damit sollen zentrale Strecken und Hunderte Bahnhöfe auf Vordermann gebracht werden. Und die Bahn …"
+          "title": "Deutsch-französischer Konzern: Bund kauft Eigentümeranteile von Panzerbauer KNDS",
+          "link": "https://www.n-tv.de/wirtschaft/Bund-kauft-Eigentuemeranteile-von-Panzerbauer-KNDS-id31662183.html",
+          "published": "2026-12-18T16:51:01+00:00",
+          "summary": "Kurz nach dem geplatzten Börsengang des deutsch-französischen Rüstungsunternehmens KNDS steigt der Bund zu 50 Prozent bei dem Konzern ein. Nach mehr als 140 Jahren verlässt damit der Zusammenschluss …"
         },
         {
-          "title": "Haushalte sparen lieber: Konsumlaune in Deutschland fällt ins Bodenlose",
-          "link": "https://www.n-tv.de/wirtschaft/Konsumlaune-in-Deutschland-faellt-ins-Bodenlose-id31659693.html",
-          "published": "2026-12-18T09:56:27+00:00",
-          "summary": "Hohe Kosten für Energie und Lebensmittel zwingen viele Haushalte dazu, den Gürtel enger zu schnallen. Gespart wird an anderer Stelle, was für den Einzelhandel eine große Belastung ist. Experten …"
+          "title": "Alterskontrolle Pflicht ab Juli: Norwegen verbannt Jugendliche unter 16 von Tiktok und Instagram",
+          "link": "https://www.n-tv.de/wirtschaft/Norwegen-verbannt-Jugendliche-unter-16-von-Tiktok-und-Instagram-id31661746.html",
+          "published": "2026-12-18T16:05:34+00:00",
+          "summary": "Norwegens Regierung will Kinder und Jugendliche besser vor \"schädlichen Inhalten\" und fremden Kontakten im Netz schützen. Ab Sommer sind Tiktok, Snapchat und Instagram erst ab 16 Jahren erlaubt. Auch …"
         },
         {
-          "title": "Abrechnung mit der Politik: Unternehmer Herrenknecht erteilt Özdemir \"Hausverbot\" und attackiert Rentenpolitik",
-          "link": "https://www.n-tv.de/wirtschaft/Unternehmer-Herrenknecht-erteilt-Oezdemir-Hausverbot-und-attackiert-Rentenpolitik-id31659476.html",
-          "published": "2026-12-18T09:28:41+00:00",
-          "summary": "Einst wirbt Tunnelbohrer-Hersteller Herrenknecht wie kaum ein anderer Unternehmer für Friedrich Merz. Mittlerweile hält sich seine Begeisterung für den Kanzler in Grenzen. Auch Baden-Württembergs …"
+          "title": "Drei Triebkräfte: Bundesbank prognostiziert bis 2029 Wachstum mit Wermutstropfen",
+          "link": "https://www.n-tv.de/wirtschaft/Bundesbank-prognostiziert-bis-2029-Wachstum-mit-Wermutstropfen-id31660289.html",
+          "published": "2026-12-18T15:21:35+00:00",
+          "summary": "Mit der deutschen Wirtschaft gehe es in den kommenden Jahren bergauf, sagt die Bundesbank. Neben den Exporten würde auch die Binnennachfrage wieder zulegen. Zwei Probleme könnten jedoch am Aufschwung …"
         },
         {
-          "title": "Land im Überlebensmodus: Irans Regime trotzt US-Sanktionen - auf Kosten der Bevölkerung",
-          "link": "https://www.n-tv.de/wirtschaft/Irans-Regime-trotzt-US-Sanktionen-auf-Kosten-der-Bevoelkerung-id31659114.html",
-          "published": "2026-12-18T08:50:59+00:00",
-          "summary": "Verschärfte Sanktionen, andauernde Seeblockade: Die USA setzen den Iran massiv unter Druck. Dennoch funktioniert die Wirtschaft des Landes weiter - noch. Einem Experten zufolge hat es Teherans Regime …"
+          "title": "\"Staat kauft teuer nach\": Grüne werfen Katherina Reiche Versagen bei Gasversorgung vor",
+          "link": "https://www.n-tv.de/wirtschaft/Gruene-werfen-Reiche-Versagen-bei-Gasversorgung-vor-id31661426.html",
+          "published": "2026-12-18T15:08:36+00:00",
+          "summary": "Die deutschen Gasspeicher sind ungewöhnlich schwach gefüllt und die Preise derweil massiv nach oben geschossen. Die Grünen erneuern ihre Kritik an Bundeswirtschaftsministerin Katherina Reiche. Die …"
         },
         {
-          "title": "Demokraten verlangen Antworten: US-Regierung soll SpaceX Marktvorteile verschafft haben",
-          "link": "https://www.n-tv.de/wirtschaft/US-Regierung-soll-SpaceX-Marktvorteile-verschafft-haben-id31658832.html",
-          "published": "2026-12-18T04:24:07+00:00",
-          "summary": "Bei der Vergabe von Milliarden an Fördergeldern soll die US-Regierung die Regeln zugunsten von Elon Musks SpaceX immer wieder geändert haben. Das vermuten 13 demokratische US-Senatoren und setzen dem …"
+          "title": "Expansion auf US-Rüstungsmarkt: Rheinmetall plant erste eigene Werft in den USA",
+          "link": "https://www.n-tv.de/wirtschaft/Rheinmetall-plant-erste-eigene-Werft-in-den-USA-id31661192.html",
+          "published": "2026-12-18T15:06:34+00:00",
+          "summary": "Rheinmetall treibt sein noch junges Marinegeschäft voran und nimmt dafür den größten Rüstungsmarkt der Welt ins Visier. In Florida soll ein neuer Produktionsstandort entstehen - allerdings muss dafür …"
         }
       ],
       "error": null
@@ -133,10 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: DAX startet gemächlich in den Tag",
+          "title": "Marktbericht: Anleger greifen bei Aktien wieder zu",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-          "published": "2026-12-18T10:10:01+00:00",
-          "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten."
+          "published": "2026-12-18T17:10:23+00:00",
+          "summary": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?"
+        },
+        {
+          "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
+          "published": "2026-12-18T13:15:30+00:00",
+          "summary": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein."
         },
         {
           "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
@@ -155,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
           "published": "2026-12-16T13:04:58+00:00",
           "summary": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung."
-        },
-        {
-          "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-          "published": "2026-12-16T12:21:52+00:00",
-          "summary": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Baumarkt: Toom darf 21 Hellweg-Filialen übernehmen",
-          "link": "https://www.wiwo.de/unternehmen/handel/kartellamt-gibt-gruenes-licht-toom-darf-21-hellweg-filialen-uebernehmen/100278926.html",
-          "published": "2026-12-18T10:09:00+00:00",
-          "summary": "Die letzten Hellweg-Baumärkte wurden im November geschlossen – viele davon für immer. Für einige davon geht es jedoch weiter. Auch Toom will einige weiterbetreiben."
+          "title": "Fusion: TK will mit anderer Krankenkasse fusionieren",
+          "link": "https://www.wiwo.de/unternehmen/versicherer/fusion-tk-will-mit-anderer-krankenkasse-fusionieren/100279080.html",
+          "published": "2026-12-18T17:12:05+00:00",
+          "summary": "Die Techniker Krankenkasse hat Millionen Versicherte in Deutschland. Im kommenden Jahr könnten Hunderttausende dazukommen."
         },
         {
-          "title": "Tanken: Bundesrat gibt grünes Licht für Spritpreisdeckel",
-          "link": "https://www.wiwo.de/politik/deutschland/bundesrat-bund-und-laender-steuern-auf-einigung-bei-spritpreisdeckel-zu/100278898.html",
-          "published": "2026-12-18T09:50:00+00:00",
-          "summary": "Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsausschuss verhindert."
+          "title": "Krise in Auto- und Maschinenbau: Können wir nicht doch was von China lernen?",
+          "link": "https://www.wiwo.de/erfolg/management/von-china-lernen-was-die-deutsche-industrie-abschauen-sollte/100278682.html",
+          "published": "2026-12-18T16:49:39+00:00",
+          "summary": "China ist von der Werkbank der Welt zum Beispiel für Innovation geworden. Höchste Zeit, sich zu fragen, was deutsche Firmen sich dort abschauen sollten."
         },
         {
-          "title": "Steuerquote: So hoch ist die Steuerquote in Deutschland aktuell",
-          "link": "https://www.wiwo.de/politik/konjunktur/steuerquote-definition-berechnung-und-chart/100275712.html",
-          "published": "2026-12-18T09:38:14+00:00",
-          "summary": "Was genau misst die Steuerquote, wie rechnet man sie aus und wie hoch ist sie derzeit hierzulande?"
+          "title": "Verteidigung: Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
+          "link": "https://www.wiwo.de/unternehmen/industrie/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279066.html",
+          "published": "2026-12-18T16:37:00+00:00",
+          "summary": "Der französisch-deutsche Panzerbauer KNDS produziert unter anderem den Kampfpanzer Leopard 2. Nun hat sich der Bund Anteile an dem Unternehmen gesichert."
         },
         {
-          "title": "Einfuhrpreise: Diese Faktoren beeinflussen die Einfuhrpreise in Deutschland",
-          "link": "https://www.wiwo.de/politik/konjunktur/einfuhrpreise-deutschland-welche-faktoren-die-einfuhrpreise-beeinflussen/100275713.html",
-          "published": "2026-12-18T09:36:06+00:00",
-          "summary": "Einfuhrpreise zeigen, was Importe kosten – und oft, wohin sich die Inflation bewegt. Was sie antreibt und wie man sie liest."
+          "title": "Gesundheit: Bescherung in der Pharmaindustrie",
+          "link": "https://www.wiwo.de/unternehmen/industrie/standortklausel-fuer-die-pharmaindustrie-warum-die-branche-verhalten-bleibt/100279005.html",
+          "published": "2026-12-18T14:57:51+00:00",
+          "summary": "Kurz vor Jahresende hat die Regierungskoalition eine Erleichterung für die Arzneimittelhersteller auf den Weg gebracht. Doch die Freude in der Branche ist verhalten."
         },
         {
-          "title": "Datenleck: Die Deutsche Bank muss auf ihren Edward-Snowden-Moment hoffen",
-          "link": "https://www.wiwo.de/unternehmen/banken/deutsche-bank-datenleck-wie-gelangten-die-daten-nach-aussen/100277972.html",
-          "published": "2026-12-18T09:24:32+00:00",
-          "summary": "Ein riesiges Datenleck bei der Deutschen Bank sorgte für Schlagzeilen. Auch Wochen später bewegt die Branche die Frage: Wie nur war der Datenabfluss möglich?"
+          "title": "Energie: Europas XXL-Batteriespeicher kommt nach Baden-Württemberg",
+          "link": "https://www.wiwo.de/unternehmen/energie/energie-europas-xxl-batteriespeicher-kommt-nach-baden-wuerttemberg/100279036.html",
+          "published": "2026-12-18T14:40:49+00:00",
+          "summary": "Eine Batterie mit der Leistung eines Kernkraftwerks: Bei Pulverdingen soll ein gigantischer Speicher entstehen. Die Anlage soll das Stromnetz stabilisieren und auch ein geopolitisches Zeichen setzen."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Künstliche Muskeln wie Glasnudeln: Forscher drucken neuartige Roboterantriebe",
-          "link": "https://www.ingenieur.de/kuenstliche-muskeln-wie-glasnudeln-forschende-drucken-neuartige-roboterantriebe-dff9d9d9-7c69-4690-a9e7-c8ef30904c06/",
-          "published": "2026-12-18T07:21:37+00:00",
-          "summary": "Forschende haben künstliche Muskelfasern entwickelt, die sich elektrisch bewegen und ihre eigene Verformung erfassen. Ein neues 3D-Druck-Verfahren vereinfacht ihre Herstellung."
+          "title": "9040 km geplant, 6 % in Betrieb: Wo Deutschlands Wasserstoff-Kernnetz heute steht",
+          "link": "https://www.ingenieur.de/9040-km-geplant-6-in-betrieb-wo-deutschlands-wasserstoff-kernnetz-heute-steht-5fdcc89c-d9f8-4b3a-9ff5-364c9afba261/",
+          "published": "2026-12-18T13:31:17+00:00",
+          "summary": "Vor einem Jahr ging in Deutschland die längste Wasserstoffleitung der Welt in Betrieb, in diesem Dezember folgte die erste Leitung in Bayern. Trotzdem besteht das Kernnetz bisher aus einzelnen …"
         },
         {
-          "title": "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
-          "link": "https://www.ingenieur.de/380-t-schwer-kein-dieselmotor-liebherr-riesenbagger-graebt-in-long-beach-2151ab79-f569-4312-9f07-ba14ab590717/",
-          "published": "2026-12-17T16:36:58+00:00",
-          "summary": "Mit einem 28 t schweren Greifer baggert der Liebherr HS 8300.2 E in rund 24 m Tiefe. Landstrom und Energierückgewinnung versorgen die Maschine."
+          "title": "342 m hohe Pylone, 16 Fahrspuren: China baut Hängebrücke der Superlative",
+          "link": "https://www.ingenieur.de/342-m-hohe-pylone-16-fahrspuren-china-baut-haengebruecke-der-superlative-47e48118-b600-4828-983c-4192bb379d7f/",
+          "published": "2026-12-18T13:00:00+00:00",
+          "summary": "China baut eine Hängebrücke mit 2180 m Spannweite und 16 Fahrspuren. Schon die provisorischen Arbeitsstege brechen einen Weltrekord."
         },
         {
-          "title": "Galaxie mit der chemischen Signatur des Urknalls entdeckt",
-          "link": "https://www.ingenieur.de/galaxie-mit-chemischer-signatur-des-urknalls-entdeckt-ad42ca9b-16b4-41d0-b06b-d6b834e60b7e/",
-          "published": "2026-12-17T15:42:00+00:00",
-          "summary": "Ein kosmischer Zufallsfund ermöglicht einen Blick 12,6 Milliarden Jahre zurück. Eine winzige Galaxie liefert Hinweise auf die ersten Sterne."
+          "title": "Jeder Dritte will 2027 den Job wechseln, doch die Suche wird immer schwerer",
+          "link": "https://www.ingenieur.de/jeder-dritte-will-2027-den-job-wechseln-doch-firmen-stellen-kaum-mehr-ein-052e74e7-c14b-4eae-bf68-d23fb090702f/",
+          "published": "2026-12-18T12:00:00+00:00",
+          "summary": "Mehr als ein Drittel der Beschäftigten will 2027 den Job wechseln – doch der Arbeitsmarkt spielt nicht bei jedem mit. Während klassische Bürofunktionen stocken, ziehen Fertigung, Handwerk und …"
         },
         {
-          "title": "„Parke hinter dem roten SUV“: Bosch bringt KI-Sprachsteuerung ins Auto",
-          "link": "https://www.ingenieur.de/parke-hinter-dem-roten-suv-bosch-bringt-ki-sprachsteuerung-ins-auto-3a7123cb-ab56-4e95-b85c-7cb674a0ffc2/",
-          "published": "2026-12-17T14:30:00+00:00",
-          "summary": "Das Auto soll aufs Wort hören: Bosch und Microsoft präsentieren auf der CES 2027 ihr weiterentwickeltes KI-Cockpit."
+          "title": "Vier Monate bei 300 °C: Dresdner Forscher testen neue Batterie aus Kochsalz",
+          "link": "https://www.ingenieur.de/neue-batterie-aus-kochsalz-lauft-bei-300-c-und-spart-einen-teuren-rohstoff-a87b3a08-ff27-4929-b868-c61079d485dc/",
+          "published": "2026-12-18T11:30:00+00:00",
+          "summary": "Die Salzbatterie gilt als besonders sicher und wird seit Jahrzehnten in Serie gebaut. Ihr teuerster Bestandteil ist Nickel, um das auch die Stahlindustrie konkurriert. Forscher aus Dresden und der …"
         },
         {
-          "title": "Mit einem Trick aus dem 16. Jh. verbessern Karlsruher Forscher MRT-Messungen",
-          "link": "https://www.ingenieur.de/mit-einem-trick-aus-dem-16-jahrhundert-forscher-verbessern-mrt-messungen-39ccd84f-4045-4c4b-80c4-6af55589d5ad/",
-          "published": "2026-12-17T13:45:00+00:00",
-          "summary": "Eine mechanische Uhr liefert die Idee für eine neue MRT-Messmethode. Sie erhöht die Geschwindigkeitsauflösung um den Faktor zehn."
+          "title": "117 Jahre alter Kran am Haken: Japans stärkster Schwimmkran hebt UNESCO-Welterbe an",
+          "link": "https://www.ingenieur.de/117-jahre-alter-kran-am-haken-japan-staerkster-schwimmkran-hebt-unesco-welterbe-an-a46f9d52-1d12-4183-b1de-673f9eea6956/",
+          "published": "2026-12-18T10:30:00+00:00",
+          "summary": "Seit 1909 war der Werftkran in Nagasaki im Einsatz. Jetzt hat Japans stärkster Schwimmkran seinen rund 70 m langen Oberbau abgehoben."
         }
       ],
       "error": null
