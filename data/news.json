@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:53:26+00:00",
+  "generatedAt": "2026-12-18T10:18:26+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703356.html",
-          "published": "2026-12-18T03:44:22+00:00",
+          "title": "Marktbericht: DAX startet gemächlich in den Tag",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+          "published": "2026-12-18T10:10:01+00:00",
+          "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten."
+        },
+        {
+          "title": "Seiltänzerin in Delhi, Überschwemmungen in Tansania, Burg im Nebel",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10634.html",
+          "published": "2026-12-18T10:02:07+00:00",
           "summary": ""
         },
         {
-          "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
-          "published": "2026-12-18T02:03:27+00:00",
-          "summary": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. …"
+          "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
+          "published": "2026-12-18T09:49:53+00:00",
+          "summary": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor - ein Ansatz, der für deutliche Kritik …"
         },
         {
-          "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-          "published": "2026-12-18T00:07:46+00:00",
-          "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen …"
-        },
-        {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82734.html",
-          "published": "2026-12-17T22:48:40+00:00",
+          "title": "tagesschau in Einfacher Sprache",
+          "link": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1562.html",
+          "published": "2026-12-18T09:48:26+00:00",
           "summary": ""
         },
         {
-          "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
-          "link": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html",
-          "published": "2026-12-17T22:01:25+00:00",
-          "summary": "Der SC Freiburg hat sich souverän bei Kauno Zalgiris aus Litauen durchgesetzt und beendet die Ligaphase der Conference League unter den besten acht Teams. Überschattet wurde das Spiel von einem …"
+          "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+          "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+          "published": "2026-12-18T09:39:20+00:00",
+          "summary": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Energieversorgung: Reiche zum Gas: „Werden über den Winter kommen“",
-          "link": "https://www.handelsblatt.com/politik/deutschland/energieversorgung-reiche-zum-gas-werden-ueber-den-winter-kommen/100278819.html",
-          "published": "2026-12-18T03:30:06+00:00",
-          "summary": "Die deutschen Gasspeicher sind ungewöhnlich leer - und es können noch viele kalte Monate kommen. Die Bundeswirtschaftsministerin gibt sich trotzdem zuversichtlich."
+          "title": "Baumärkte: Nach Kartellamt-Prüfung – Toom darf 21 Hellweg-Filialen übernehmen",
+          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/baumaerkte-nach-kartellamt-pruefung-toom-darf-21-hellweg-filialen-uebernehmen/100278924.html",
+          "published": "2026-12-18T10:07:17+00:00",
+          "summary": "Die letzten Hellweg-Baumärkte wurden im November geschlossen – viele davon für immer. Für einige davon geht es jedoch weiter. Auch Toom will einige weiterbetreiben."
         },
         {
-          "title": "Proteste münden in Gewalt: Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
-          "link": "https://www.handelsblatt.com/politik/international/proteste-muenden-in-gewalt-israel-zusammenstoesse-zwischen-regierungsgegnern-und-polizei/100278816.html",
-          "published": "2026-12-18T03:23:56+00:00",
-          "summary": "Wieder gehen Gegner der neuen Regierung auf die Straße, wieder gibt es Ausschreitungen - und Dutzende Festnahmen. Mit auf der Straße: ultraorthodoxe Juden und ein rechtsextremer Ex-Minister."
+          "title": "Ukraine-Krieg: „Wie eine Krebsfalle“ – Russland gerät auf der Krim unter Druck",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-eine-krebsfalle-russland-geraet-auf-der-krim-unter-druck/100277185.html",
+          "published": "2026-12-18T10:00:24+00:00",
+          "summary": "Die Ukraine hat erneut die Krimbrücke angegriffen und den Bahnverkehr unterbrochen. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“."
         },
         {
-          "title": "Bundesrat: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
-          "link": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab/100278815.html",
-          "published": "2026-12-18T03:20:05+00:00",
-          "summary": "Sind die Ziele einer Partei gegen die Verfassung gerichtet, kann sie verboten werden. Die Hürde dafür ist allerdings hoch. Einen ersten vorbereitenden Schritt könnte der Bundesrat jetzt beschließen."
+          "title": "Briefe und Postkarten: Briefporto steigt so stark wie noch nie",
+          "link": "https://www.handelsblatt.com/politik/deutschland/briefe-und-postkarten-briefporto-steigt-so-stark-wie-noch-nie/100278931.html",
+          "published": "2026-12-18T09:56:53+00:00",
+          "summary": "Das Briefporto steigt - mal wieder. Alle zwei Jahre werden die Preise neu festgelegt, nun ist es wieder so weit. Erstmals kostet ein Standardbrief-Versand mehr als einen Euro."
         },
         {
-          "title": "Identität auf dem Telefon: Das Smartphone als Ausweis - Wie Sie „d-you“ nutzen können",
-          "link": "https://www.handelsblatt.com/technik/it-internet/identitaet-auf-dem-telefon-das-smartphone-als-ausweis-wie-sie-d-you-nutzen-koennen/100278812.html",
-          "published": "2026-12-18T03:15:05+00:00",
-          "summary": "Neues Jahr, neue Möglichkeiten: Die „d-you“-App soll den Perso und andere Nachweise wie den Führerschein aufs Smartphone bringen. Was die digitale Brieftasche sofort können soll - und was noch dauert."
+          "title": "Veto gegen Epstein-Act gekippt: Wie Trumps Allmacht über die Republikaner schwindet",
+          "link": "https://www.handelsblatt.com/politik/international/veto-gegen-epstein-act-gekippt-wie-trumps-allmacht-ueber-die-republikaner-schwindet/100278904.html",
+          "published": "2026-12-18T09:56:24+00:00",
+          "summary": "Seit der Niederlage bei den Midterm-Wahlen ist US-Präsident Donald Trump Spielraum deutlich begrenzt. Doch dass sich eine Mehrheit in seiner Partei gegen ihn stellt, ist von einer anderen Qualität."
         },
         {
-          "title": "Notenbanken: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/notenbanken-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
-          "published": "2026-12-18T03:12:08+00:00",
-          "summary": "Die japanische Notenbank will mit dem Schritt der Gefahr vorbeugen, dass die Inflation über das Zwei-Prozent-Ziel steigt. Der Zins liegt nun bei 1,5 Prozent."
+          "title": "Außenhandel: Deutscher Handel mit Kanada wächst rasant",
+          "link": "https://www.handelsblatt.com/politik/konjunktur/aussenhandel-deutscher-handel-mit-kanada-waechst-rasant/100278920.html",
+          "published": "2026-12-18T09:54:10+00:00",
+          "summary": "Zölle von Trump, Konkurrenz aus China: Deutschlands Exporteure stehen auf den Weltmärkten unter Druck. Im Geschäft mit Kanada erleben deutsche Firmen aber einen Boom."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Haftbefehl für Alice Huang?: US-Handelsminister Lutnick gerät bei Nvidia-Anhörung unter Druck",
-          "link": "https://www.n-tv.de/wirtschaft/US-Handelsminister-Lutnick-geraet-bei-Nvidia-Anhoerung-unter-Druck-id31658720.html",
-          "published": "2026-12-18T03:07:24+00:00",
-          "summary": "Am Schmuggel von Nvidia-Chips nach China trage der zeitweise gefeuerte Konzernchef Huang keine Schuld, erklärt Handelsminister Lutnick dem US-Senat. Stattdessen werde seine Geliebte bald angeklagt. …"
+          "title": "\"Super-Baujahre\" werden folgen: Deutsche Bahn kann 100 Milliarden Euro in marode Infrastruktur stecken",
+          "link": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-kann-100-Milliarden-Euro-in-marode-Infrastruktur-stecken-id31659595.html",
+          "published": "2026-12-18T09:59:52+00:00",
+          "summary": "Der Bund steckt in den kommenden Jahren viele Milliarden Euro in die Sanierung der Bahninfrastruktur. Damit sollen zentrale Strecken und Hunderte Bahnhöfe auf Vordermann gebracht werden. Und die Bahn …"
         },
         {
-          "title": "Kursfeuerwerk bei Tech-Werten: KI-Optimismus kehrt an die Wall Street zurück",
-          "link": "https://www.n-tv.de/wirtschaft/KI-Optimismus-kehrt-an-die-Wall-Street-zurueck-id31658474.html",
-          "published": "2026-12-17T22:28:39+00:00",
-          "summary": "Tech-Aktien setzen ihre Rally an der Wall Street fort. Anleger fassen neues Vertrauen in eine stabile Nachfrage bei Künstlicher Intelligenz. Nvidia legt weiter kräftig zu, die Befragungen zum …"
+          "title": "Haushalte sparen lieber: Konsumlaune in Deutschland fällt ins Bodenlose",
+          "link": "https://www.n-tv.de/wirtschaft/Konsumlaune-in-Deutschland-faellt-ins-Bodenlose-id31659693.html",
+          "published": "2026-12-18T09:56:27+00:00",
+          "summary": "Hohe Kosten für Energie und Lebensmittel zwingen viele Haushalte dazu, den Gürtel enger zu schnallen. Gespart wird an anderer Stelle, was für den Einzelhandel eine große Belastung ist. Experten …"
         },
         {
-          "title": "Hohe Investition in Scout-Werk: Audi will \"robusten Sportgeländewagen\" für den US-Markt bauen",
-          "link": "https://www.n-tv.de/wirtschaft/Audi-will-robusten-Sportgelaendewagen-fuer-den-US-Markt-bauen-id31657760.html",
-          "published": "2026-12-17T16:50:20+00:00",
-          "summary": "Audis Geschäft in den USA schwächelt. Die Ingolstädter planen nun nicht nur den Bau einer Fabrik in Georgia, sondern auch massive Investitionen in South Carolina. Ein neues Modell soll auf die …"
+          "title": "Abrechnung mit der Politik: Unternehmer Herrenknecht erteilt Özdemir \"Hausverbot\" und attackiert Rentenpolitik",
+          "link": "https://www.n-tv.de/wirtschaft/Unternehmer-Herrenknecht-erteilt-Oezdemir-Hausverbot-und-attackiert-Rentenpolitik-id31659476.html",
+          "published": "2026-12-18T09:28:41+00:00",
+          "summary": "Einst wirbt Tunnelbohrer-Hersteller Herrenknecht wie kaum ein anderer Unternehmer für Friedrich Merz. Mittlerweile hält sich seine Begeisterung für den Kanzler in Grenzen. Auch Baden-Württembergs …"
         },
         {
-          "title": "\"Geschichte geschrieben\": Klimaschäden-Fonds bewilligt erste Auszahlungen an fünf Länder",
-          "link": "https://www.n-tv.de/wirtschaft/Klimaschaeden-Fonds-bewilligt-erste-Auszahlungen-an-fuenf-Laender-id31656108.html",
-          "published": "2026-12-17T16:27:54+00:00",
-          "summary": "Mit der Schaffung eines Fonds für klimabedingte Schäden und Verluste feiern die Entwicklungsländer einen hart erkämpften Erfolg. Nun gibt der Verwaltungsrat die ersten Mittel frei. Am …"
+          "title": "Land im Überlebensmodus: Irans Regime trotzt US-Sanktionen - auf Kosten der Bevölkerung",
+          "link": "https://www.n-tv.de/wirtschaft/Irans-Regime-trotzt-US-Sanktionen-auf-Kosten-der-Bevoelkerung-id31659114.html",
+          "published": "2026-12-18T08:50:59+00:00",
+          "summary": "Verschärfte Sanktionen, andauernde Seeblockade: Die USA setzen den Iran massiv unter Druck. Dennoch funktioniert die Wirtschaft des Landes weiter - noch. Einem Experten zufolge hat es Teherans Regime …"
         },
         {
-          "title": "Schmuggel von Nvidia-Chips: Lutnick: US-Behörden werden Huang-Geliebte anklagen",
-          "link": "https://www.n-tv.de/wirtschaft/Lutnick-US-Behoerden-werden-Huang-Geliebte-anklagen-id31657605.html",
-          "published": "2026-12-17T16:04:09+00:00",
-          "summary": "Im Skandal um den Nvidia-Chef Jensen Huang, seine Geliebte Alice Huang und mutmaßlichen Chip-Schmuggel droht nun eine Anklage. US-Handelsminister Lutnick zufolge muss sich die Ex-Megaspeed-Managerin …"
+          "title": "Demokraten verlangen Antworten: US-Regierung soll SpaceX Marktvorteile verschafft haben",
+          "link": "https://www.n-tv.de/wirtschaft/US-Regierung-soll-SpaceX-Marktvorteile-verschafft-haben-id31658832.html",
+          "published": "2026-12-18T04:24:07+00:00",
+          "summary": "Bei der Vergabe von Milliarden an Fördergeldern soll die US-Regierung die Regeln zugunsten von Elon Musks SpaceX immer wieder geändert haben. Das vermuten 13 demokratische US-Senatoren und setzen dem …"
         }
       ],
       "error": null
@@ -133,10 +133,10 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: DAX auf Erholungskurs",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-          "published": "2026-12-17T17:11:04+00:00",
-          "summary": "Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung."
+          "title": "Marktbericht: DAX startet gemächlich in den Tag",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+          "published": "2026-12-18T10:10:01+00:00",
+          "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten."
         },
         {
           "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "LNG-Importe aus den USA: Von Russland befreit – jetzt abhängig von den USA",
-          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/wirtschaft-von-oben-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
-          "published": "2026-12-17T19:00:00+00:00",
-          "summary": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas."
+          "title": "Baumarkt: Toom darf 21 Hellweg-Filialen übernehmen",
+          "link": "https://www.wiwo.de/unternehmen/handel/kartellamt-gibt-gruenes-licht-toom-darf-21-hellweg-filialen-uebernehmen/100278926.html",
+          "published": "2026-12-18T10:09:00+00:00",
+          "summary": "Die letzten Hellweg-Baumärkte wurden im November geschlossen – viele davon für immer. Für einige davon geht es jedoch weiter. Auch Toom will einige weiterbetreiben."
         },
         {
-          "title": "Börse USA: US-Aktien erholen sich – Stimmung für Techwerte hellt sich massiv auf",
-          "link": "https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html",
-          "published": "2026-12-17T18:50:00+00:00",
-          "summary": "Die Erholung der KI-Werte setzt sich an der Tech-Börse in den USA fort. Auch in der Pharmabranche gibt es einen großen Gewinner."
+          "title": "Tanken: Bundesrat gibt grünes Licht für Spritpreisdeckel",
+          "link": "https://www.wiwo.de/politik/deutschland/bundesrat-bund-und-laender-steuern-auf-einigung-bei-spritpreisdeckel-zu/100278898.html",
+          "published": "2026-12-18T09:50:00+00:00",
+          "summary": "Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsausschuss verhindert."
         },
         {
-          "title": "Verkehr: Autobahn GmbH darf Kredite aufnehmen",
-          "link": "https://www.wiwo.de/politik/deutschland/autobahn-gmbh-bundeseigene-autobahngesellschaft-darf-kredite-aufnehmen/100278763.html",
-          "published": "2026-12-17T18:40:28+00:00",
-          "summary": "Die bundeseigene Autobahngesellschaft gilt als unterfinanziert. Das soll sich ab 2027 ändern. Der Bundestag hat eine entsprechende Gesetzesänderung verabschiedet."
+          "title": "Steuerquote: So hoch ist die Steuerquote in Deutschland aktuell",
+          "link": "https://www.wiwo.de/politik/konjunktur/steuerquote-definition-berechnung-und-chart/100275712.html",
+          "published": "2026-12-18T09:38:14+00:00",
+          "summary": "Was genau misst die Steuerquote, wie rechnet man sie aus und wie hoch ist sie derzeit hierzulande?"
         },
         {
-          "title": "US-Autobauer: US-Repräsentantenhaus beschließt Aus für chinesische Autos",
-          "link": "https://www.wiwo.de/politik/ausland/us-autobauer-us-repraesentantenhaus-beschliesst-aus-fuer-chinesische-autos/100278540.html",
-          "published": "2026-12-17T18:30:00+00:00",
-          "summary": "Die USA wollen ihre Autoindustrie besser vor der Konkurrenz aus China schützen. Die geplanten Maßnahmen könnten auch ausländische Autobauer mit chinesischer Beteiligung treffen."
+          "title": "Einfuhrpreise: Diese Faktoren beeinflussen die Einfuhrpreise in Deutschland",
+          "link": "https://www.wiwo.de/politik/konjunktur/einfuhrpreise-deutschland-welche-faktoren-die-einfuhrpreise-beeinflussen/100275713.html",
+          "published": "2026-12-18T09:36:06+00:00",
+          "summary": "Einfuhrpreise zeigen, was Importe kosten – und oft, wohin sich die Inflation bewegt. Was sie antreibt und wie man sie liest."
         },
         {
-          "title": "Exklusive Umfrage: So unzufrieden sind die Deutschen mit der Wohnungspolitik",
-          "link": "https://www.wiwo.de/finanzen/immobilien/exklusive-umfrage-so-unzufrieden-sind-die-deutschen-mit-der-wohnungspolitik/100278331.html",
-          "published": "2026-12-17T16:52:28+00:00",
-          "summary": "Der Bundestag hat sich für mehr Mieterschutz ausgesprochen. Eine Umfrage zeigt, dass das sogar bei Vermietern auf Zustimmung stoßen könnte."
+          "title": "Datenleck: Die Deutsche Bank muss auf ihren Edward-Snowden-Moment hoffen",
+          "link": "https://www.wiwo.de/unternehmen/banken/deutsche-bank-datenleck-wie-gelangten-die-daten-nach-aussen/100277972.html",
+          "published": "2026-12-18T09:24:32+00:00",
+          "summary": "Ein riesiges Datenleck bei der Deutschen Bank sorgte für Schlagzeilen. Auch Wochen später bewegt die Branche die Frage: Wie nur war der Datenabfluss möglich?"
         }
       ],
       "error": null
@@ -210,6 +210,12 @@
       "site": "https://www.ingenieur.de",
       "url": "https://www.ingenieur.de/feed/",
       "items": [
+        {
+          "title": "Künstliche Muskeln wie Glasnudeln: Forscher drucken neuartige Roboterantriebe",
+          "link": "https://www.ingenieur.de/kuenstliche-muskeln-wie-glasnudeln-forschende-drucken-neuartige-roboterantriebe-dff9d9d9-7c69-4690-a9e7-c8ef30904c06/",
+          "published": "2026-12-18T07:21:37+00:00",
+          "summary": "Forschende haben künstliche Muskelfasern entwickelt, die sich elektrisch bewegen und ihre eigene Verformung erfassen. Ein neues 3D-Druck-Verfahren vereinfacht ihre Herstellung."
+        },
         {
           "title": "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
           "link": "https://www.ingenieur.de/380-t-schwer-kein-dieselmotor-liebherr-riesenbagger-graebt-in-long-beach-2151ab79-f569-4312-9f07-ba14ab590717/",
@@ -233,12 +239,6 @@
           "link": "https://www.ingenieur.de/mit-einem-trick-aus-dem-16-jahrhundert-forscher-verbessern-mrt-messungen-39ccd84f-4045-4c4b-80c4-6af55589d5ad/",
           "published": "2026-12-17T13:45:00+00:00",
           "summary": "Eine mechanische Uhr liefert die Idee für eine neue MRT-Messmethode. Sie erhöht die Geschwindigkeitsauflösung um den Faktor zehn."
-        },
-        {
-          "title": "Quantenschutz ab 2028: So wollen Entwickler die Verschlüsselung von Bitcoin retten",
-          "link": "https://www.ingenieur.de/quantenschutz-ab-2028-so-wollen-entwickler-die-verschluesselung-von-bitcoin-retten-bb82afb0-f1ad-41ae-99dc-03af2bdc3fba/",
-          "published": "2026-12-17T12:00:00+00:00",
-          "summary": "Wie sicher ist Bitcoin vor Quantencomputern? Führende Entwickler legen einen Fahrplan für eine quantenresistente Blockchain vor."
         }
       ],
       "error": null
