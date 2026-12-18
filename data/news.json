@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:19:49+00:00",
+  "generatedAt": "2026-12-18T03:53:26+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -7,6 +7,24 @@
       "site": "https://www.tagesschau.de",
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
+        {
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703356.html",
+          "published": "2026-12-18T03:44:22+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+          "published": "2026-12-18T02:03:27+00:00",
+          "summary": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. …"
+        },
+        {
+          "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+          "published": "2026-12-18T00:07:46+00:00",
+          "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen …"
+        },
         {
           "title": "tagesschau",
           "link": "https://www.tagesschau.de/tagesschau/ts-82734.html",
@@ -16,26 +34,8 @@
         {
           "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
           "link": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html",
-          "published": "2026-12-17T22:36:08+00:00",
+          "published": "2026-12-17T22:01:25+00:00",
           "summary": "Der SC Freiburg hat sich souverän bei Kauno Zalgiris aus Litauen durchgesetzt und beendet die Ligaphase der Conference League unter den besten acht Teams. Überschattet wurde das Spiel von einem …"
-        },
-        {
-          "title": "tagesthemen",
-          "link": "https://www.tagesschau.de/tagesthemen/tt-13054.html",
-          "published": "2026-12-17T21:52:41+00:00",
-          "summary": ""
-        },
-        {
-          "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-          "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-          "published": "2026-12-17T21:27:17+00:00",
-          "summary": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister …"
-        },
-        {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703312.html",
-          "published": "2026-12-17T21:00:37+00:00",
-          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Kampf gegen Kriminalität: Neue Maßnahmen gegen Menschenhandel und Ausbeutung",
-          "link": "https://www.handelsblatt.com/politik/deutschland/kampf-gegen-kriminalitaet-neue-massnahmen-gegen-menschenhandel-und-ausbeutung/100278787.html",
-          "published": "2026-12-17T22:35:43+00:00",
-          "summary": "Opfer von Menschenhandel arbeiten nicht nur im Rotlichtmilieu, sondern auch in Nagelstudios und auf dem Bau. Darauf reagiert nun auch der Gesetzgeber."
+          "title": "Energieversorgung: Reiche zum Gas: „Werden über den Winter kommen“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/energieversorgung-reiche-zum-gas-werden-ueber-den-winter-kommen/100278819.html",
+          "published": "2026-12-18T03:30:06+00:00",
+          "summary": "Die deutschen Gasspeicher sind ungewöhnlich leer - und es können noch viele kalte Monate kommen. Die Bundeswirtschaftsministerin gibt sich trotzdem zuversichtlich."
         },
         {
-          "title": "Sportartikelhersteller: Nike-Umsatz bricht stärker ein als erwartet – Aktie gibt nach",
-          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sportartikelhersteller-nike-umsatz-bricht-staerker-ein-als-erwartet-aktie-gibt-nach/100278782.html",
-          "published": "2026-12-17T22:21:22+00:00",
-          "summary": "Das China-Geschäft des Adidas-Rivalen schrumpfte im Quartal um 32 Prozent. Trotz der schwachen Zahlen hält der US-Konzern an seiner Jahresprognose fest."
+          "title": "Proteste münden in Gewalt: Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei",
+          "link": "https://www.handelsblatt.com/politik/international/proteste-muenden-in-gewalt-israel-zusammenstoesse-zwischen-regierungsgegnern-und-polizei/100278816.html",
+          "published": "2026-12-18T03:23:56+00:00",
+          "summary": "Wieder gehen Gegner der neuen Regierung auf die Straße, wieder gibt es Ausschreitungen - und Dutzende Festnahmen. Mit auf der Straße: ultraorthodoxe Juden und ein rechtsextremer Ex-Minister."
         },
         {
-          "title": "Sportartikel-Konzern: Nike-Zahlen verfehlen Erwartungen",
-          "link": "https://www.handelsblatt.com/politik/deutschland/sportartikel-konzern-nike-zahlen-verfehlen-erwartungen/100278784.html",
-          "published": "2026-12-17T22:07:23+00:00",
-          "summary": "Nike kämpft sich seit mehr als einem Jahr aus einem weitgehend hausgemachten Tief. Die Sanierung läuft weiterhin holperig."
+          "title": "Bundesrat: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bundesrat-stimmt-ueber-pruefung-von-afd-verbotsantrag-ab/100278815.html",
+          "published": "2026-12-18T03:20:05+00:00",
+          "summary": "Sind die Ziele einer Partei gegen die Verfassung gerichtet, kann sie verboten werden. Die Hürde dafür ist allerdings hoch. Einen ersten vorbereitenden Schritt könnte der Bundesrat jetzt beschließen."
         },
         {
-          "title": "Wohlstandsmüll: Strengere Regeln für Abfall-Exporte",
-          "link": "https://www.handelsblatt.com/politik/deutschland/wohlstandsmuell-strengere-regeln-fuer-abfall-exporte/100278780.html",
-          "published": "2026-12-17T21:55:41+00:00",
-          "summary": "Müll aus der westlichen Welt landet oft irgendwo in Afrika oder Asien. Künftig gelten in Deutschland strengere Regeln. Wer sie nicht einhält, muss mit schärferen Sanktionen rechnen."
+          "title": "Identität auf dem Telefon: Das Smartphone als Ausweis - Wie Sie „d-you“ nutzen können",
+          "link": "https://www.handelsblatt.com/technik/it-internet/identitaet-auf-dem-telefon-das-smartphone-als-ausweis-wie-sie-d-you-nutzen-koennen/100278812.html",
+          "published": "2026-12-18T03:15:05+00:00",
+          "summary": "Neues Jahr, neue Möglichkeiten: Die „d-you“-App soll den Perso und andere Nachweise wie den Führerschein aufs Smartphone bringen. Was die digitale Brieftasche sofort können soll - und was noch dauert."
         },
         {
-          "title": "US-Börsen: Kursrally an der Wall Street – Nasdaq schließt mehr als vier Prozent im Plus",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html",
-          "published": "2026-12-17T21:14:23+00:00",
-          "summary": "Nach den jüngsten Kursverlusten greifen Anleger an der Wall Street den zweiten Tag in Folge zu. Der Nasdaq-Index liegt über vier Prozent im Plus. Nvidia springt um 12 Prozent."
+          "title": "Notenbanken: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
+          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/notenbanken-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
+          "published": "2026-12-18T03:12:08+00:00",
+          "summary": "Die japanische Notenbank will mit dem Schritt der Gefahr vorbeugen, dass die Inflation über das Zwei-Prozent-Ziel steigt. Der Zins liegt nun bei 1,5 Prozent."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Haftbefehl für Alice Huang?: US-Handelsminister Lutnick gerät bei Nvidia-Anhörung unter Druck",
+          "link": "https://www.n-tv.de/wirtschaft/US-Handelsminister-Lutnick-geraet-bei-Nvidia-Anhoerung-unter-Druck-id31658720.html",
+          "published": "2026-12-18T03:07:24+00:00",
+          "summary": "Am Schmuggel von Nvidia-Chips nach China trage der zeitweise gefeuerte Konzernchef Huang keine Schuld, erklärt Handelsminister Lutnick dem US-Senat. Stattdessen werde seine Geliebte bald angeklagt. …"
+        },
         {
           "title": "Kursfeuerwerk bei Tech-Werten: KI-Optimismus kehrt an die Wall Street zurück",
           "link": "https://www.n-tv.de/wirtschaft/KI-Optimismus-kehrt-an-die-Wall-Street-zurueck-id31658474.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Lutnick-US-Behoerden-werden-Huang-Geliebte-anklagen-id31657605.html",
           "published": "2026-12-17T16:04:09+00:00",
           "summary": "Im Skandal um den Nvidia-Chef Jensen Huang, seine Geliebte Alice Huang und mutmaßlichen Chip-Schmuggel droht nun eine Anklage. US-Handelsminister Lutnick zufolge muss sich die Ex-Megaspeed-Managerin …"
-        },
-        {
-          "title": "Dritte Anhebung in diesem Jahr: EZB erhöht Leitzins wegen hoher Inflation auf 2,75 Prozent",
-          "link": "https://www.n-tv.de/wirtschaft/EZB-erhoeht-Leitzins-wegen-hoher-Inflation-auf-2-75-Prozent-id31656766.html",
-          "published": "2026-12-17T13:17:04+00:00",
-          "summary": "Im November liegt die Inflation im Euroraum mit 3,7 Prozent weit über dem Ziel der Europäischen Zentralbank von zwei Prozent. Die Währungshüter reagieren mit der dritten Leitzins-Anhebung in diesem …"
         }
       ],
       "error": null

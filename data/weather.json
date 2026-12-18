@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:19:51+00:00",
+  "generatedAt": "2026-12-18T03:53:29+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,26 +7,26 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-18T00:15",
-    "temperatur": 5.5,
-    "gefuehlt": 3.0,
-    "luftfeuchte": 95,
+    "zeit": "2026-12-18T04:45",
+    "temperatur": 7.3,
+    "gefuehlt": 4.2,
+    "luftfeuchte": 89,
     "niederschlag": 0.0,
-    "wind": 8.9,
+    "wind": 13.8,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 3,
-      "text": "Bedeckt",
-      "icon": "☁️"
+      "code": 61,
+      "text": "Leichter Regen",
+      "icon": "🌦️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-18",
-      "max": 9.1,
-      "min": 5.4,
-      "regenwahrscheinlichkeit": 85,
+      "max": 8.8,
+      "min": 5.2,
+      "regenwahrscheinlichkeit": 53,
       "sonnenaufgang": "2026-12-18T08:30",
       "sonnenuntergang": "2026-12-18T16:14",
       "wetter": {
@@ -37,9 +37,9 @@
     },
     {
       "datum": "2026-12-19",
-      "max": 8.1,
-      "min": 4.8,
-      "regenwahrscheinlichkeit": 100,
+      "max": 8.5,
+      "min": 5.0,
+      "regenwahrscheinlichkeit": 98,
       "sonnenaufgang": "2026-12-19T08:31",
       "sonnenuntergang": "2026-12-19T16:14",
       "wetter": {
@@ -50,9 +50,9 @@
     },
     {
       "datum": "2026-12-20",
-      "max": 10.0,
-      "min": 6.3,
-      "regenwahrscheinlichkeit": 10,
+      "max": 9.8,
+      "min": 6.4,
+      "regenwahrscheinlichkeit": 7,
       "sonnenaufgang": "2026-12-20T08:31",
       "sonnenuntergang": "2026-12-20T16:15",
       "wetter": {
@@ -64,14 +64,14 @@
     {
       "datum": "2026-12-21",
       "max": 7.3,
-      "min": 4.5,
-      "regenwahrscheinlichkeit": 15,
+      "min": 4.3,
+      "regenwahrscheinlichkeit": 22,
       "sonnenaufgang": "2026-12-21T08:32",
       "sonnenuntergang": "2026-12-21T16:15",
       "wetter": {
-        "code": 3,
-        "text": "Bedeckt",
-        "icon": "☁️"
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
       }
     }
   ]
