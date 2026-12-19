@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:00:08+00:00",
+  "generatedAt": "2026-12-19T07:26:18+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+          "published": "2026-12-19T06:14:04+00:00",
+          "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf …"
+        },
+        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703950.html",
-          "published": "2026-12-19T00:42:42+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1703960.html",
+          "published": "2026-12-19T04:03:19+00:00",
           "summary": ""
+        },
+        {
+          "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+          "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+          "published": "2026-12-19T04:00:25+00:00",
+          "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer …"
         },
         {
           "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
           "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-          "published": "2026-12-19T00:01:32+00:00",
+          "published": "2026-12-19T01:06:33+00:00",
           "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 …"
         },
         {
           "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
           "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
           "published": "2026-12-18T23:02:23+00:00",
-          "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte …"
-        },
-        {
-          "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
-          "published": "2026-12-18T21:39:05+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
-          "published": "2026-12-18T21:34:17+00:00",
-          "summary": ""
+          "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Soziale Medien: Abgeordnete – EU soll gegen Wahlmanipulation auf TikTok vorgehen",
-          "link": "https://www.handelsblatt.com/politik/international/soziale-medien-abgeordnete-eu-soll-gegen-wahlmanipulation-auf-tiktok-vorgehen/100279099.html",
-          "published": "2026-12-19T00:15:54+00:00",
-          "summary": "Mit seinen TikTok-Videos erreicht AfD-Ministerpräsident Ulrich Siegmund regelmäßig ein Millionenpublikum. Einige EU-Abgeordnete sehen in solchen Inhalten eine gesetzeswidrige Wahlmanipulation."
+          "title": "Demokratie: Wer führt, wenn die Ordnung zerbricht? – Mit Haltung gegen Kulturkrieger und Neoimperialisten",
+          "link": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
+          "published": "2026-12-19T07:04:00+00:00",
+          "summary": "Kriege, dezimierte Demokratien, geschwächte Wirtschaft – wir erleben eine Polykrise. Doch es gibt Hoffnung, weil es integre, kraftvolle und kreative Menschen gibt, die bereit sind, zu kämpfen."
         },
         {
-          "title": "US-Militär: „Wir sind nicht dumm“: Trump droht Südkorea mit Truppenabzug",
-          "link": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html",
-          "published": "2026-12-18T23:44:53+00:00",
-          "summary": "Trump beklagt ein Handelsdefizit und hohe Kosten für US-Militärpräsenz in Südkorea. Bei einem Treffen der beiden Länder in Florida spricht er eine Drohung aus."
+          "title": "Gastronomie: Drei Töchter, ein Ziehsohn – und dennoch gelang der perfekte Generationenübergang",
+          "link": "https://www.handelsblatt.com/unternehmen/mittelstand/gastronomie-reden-wie-die-qualitaet-hochgeht-nicht-der-preis-runter/100275586.html",
+          "published": "2026-12-19T06:37:00+00:00",
+          "summary": "Ralf Bos war Koch, Tourmanager, Anrufbeantworterverkäufer – und der wichtigste Lieferant der Spitzengastronomie. Heute hält er keinen Anteil mehr an Bos Food. Fünf Regeln, wie eine Übergabe gelingt."
         },
         {
-          "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-          "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html",
-          "published": "2026-12-18T22:17:16+00:00",
-          "summary": "Der Angeklagte erschoss US-Versicherungsmanager Brian Thompson und wurde zur Symbolfigur für den Frust über die Krankenversicherungsbranche. Jetzt fällt das Urteil wegen Stalkings."
+          "title": "Bücher: Zehn Wirtschaftsbücher, die Sie über Weihnachten weiterbringen",
+          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/buecher-zehn-wirtschaftsbuecher-die-sie-ueber-weihnachten-weiterbringen/100277362.html",
+          "published": "2026-12-19T05:42:00+00:00",
+          "summary": "KI, Geopolitik und die Spaltung der westlichen Gesellschaften: Die Probleme der Zeit spiegeln sich in den besten Neuerscheinungen des Jahres wider. Für Optimismus gibt es zwei Romantipps."
         },
         {
-          "title": "+++ Newsblog USA +++: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-          "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/29669594.html",
-          "published": "2026-12-18T21:37:00+00:00",
-          "summary": "Rubio tendiert offenbar gegen Präsidentschaftskandidatur 2028 +++ Gabbard widerspricht Trump im Streit um Epstein-Akten +++ Der Newsblog."
+          "title": "US-Kongress: US-Demokraten stellen Gesetzespläne für ihre neuen Mehrheiten vor",
+          "link": "https://www.handelsblatt.com/politik/international/us-kongress-us-demokraten-stellen-gesetzesplaene-fuer-ihre-neuen-mehrheiten-vor/100279090.html",
+          "published": "2026-12-19T04:05:42+00:00",
+          "summary": "Vor den Zwischenwahlen haben die US-Demokraten viel versprochen und haushoch gewonnen. Jetzt zeigen sie, womit sie es besonders eilig haben."
         },
         {
-          "title": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
-          "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
-          "published": "2026-12-18T19:56:18+00:00",
-          "summary": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden."
+          "title": "+++ Newsblog USA +++: Trump droht Südkorea mit Truppenabzug bei ausbleibenden Zahlungen",
+          "link": "https://www.handelsblatt.com/politik/international/usa-trump-droht-suedkorea-mit-truppenabzug-bei-ausbleibenden-zahlungen/29669594.html",
+          "published": "2026-12-19T04:01:00+00:00",
+          "summary": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt +++ Rubio tendiert offenbar gegen Präsidentschaftskandidatur 2028 +++ Gabbard widerspricht Trump im Streit um Epstein-Akten +++ Der Newsblog."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Fünf Prozent, zehn oder nichts?: Trinkgeld-Vorschläge sind bei Kartenzahlungen unbeliebt",
+          "link": "https://www.n-tv.de/wirtschaft/Trinkgeld-Vorschlaege-sind-bei-Kartenzahlungen-unbeliebt-id31662995.html",
+          "published": "2026-12-19T06:06:04+00:00",
+          "summary": "5, 10 oder sogar 15 Prozent Trinkgeld? In einigen Cafés und Restaurants werden Kunden bei der Kartenzahlung auf dem Display aufgefordert, über die Trinkgeld-Höhe zu entscheiden. Beliebt ist das nicht."
+        },
         {
           "title": "Wochenvorschau: Termine bis 27. Dezember 2026",
           "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-27-Dezember-2026-id31636596.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Moody-s-sieht-Volkswagens-Kreditwuerdigkeit-zunehmend-kritisch-id31662307.html",
           "published": "2026-12-18T18:49:41+00:00",
           "summary": "Harter Wettbewerb, US-Zölle und hohe Umbaukosten setzen Volkswagen unter Druck. Moody's bestätigt zwar die Bonitätsnote des Konzerns, sieht für die kommenden Monate aber wachsende Risiken."
-        },
-        {
-          "title": "Dutzende Anthropic-Milliarden: Daniela Amodei ist die reichste Selfmade-Milliardärin Amerikas",
-          "link": "https://www.n-tv.de/wirtschaft/Daniela-Amodei-ist-die-reichste-Selfmade-Milliardaerin-Amerikas-id31661834.html",
-          "published": "2026-12-18T18:28:41+00:00",
-          "summary": "Mit 39 Jahren gehört die Anthropic-Mitgründerin mit ihrem selbst erarbeiteten Vermögen bereits zu den 100 wohlhabendsten Menschen der Welt. Ihr Geld entspricht allerdings nur einem Bruchteil von Elon …"
         }
       ],
       "error": null
@@ -172,6 +172,24 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Haushalt: Koalitionäre wollen Mehrwertsteuer erhöhen",
+          "link": "https://www.wiwo.de/politik/deutschland/haushalt-koalitionaere-wollen-mehrwertsteuer-erhoehen/100278594.html",
+          "published": "2026-12-19T07:00:00+00:00",
+          "summary": "Bis zu 45 Milliarden Euro könnte eine höhere Mehrwertsteuer einbringen. Das Geld bräuchte die Regierung dringend. Doch es gibt riskante Nebenwirkungen."
+        },
+        {
+          "title": "BörsenWoche 590: Editorial: So haben sich die Musterdepots der BörsenWoche geschlagen",
+          "link": "https://www.wiwo.de/finanzen/boerse/boersenwoche-so-haben-sich-die-musterdepots-der-boersenwoche-geschlagen/100278738.html",
+          "published": "2026-12-19T06:59:17+00:00",
+          "summary": "Ein weiteres Börsenjahr neigt sich dem Ende zu. Die Performance unserer Musterdepots zeigt: Die Zeit der leichten Renditen ist vorbei."
+        },
+        {
+          "title": "Wohnungsbau: Nur 190.000 neue Wohnungen – warum es weiter abwärts geht",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/immobilien-nur-190.000-neue-wohnungen-warum-es-weiter-abwaerts-geht/100278021.html",
+          "published": "2026-12-19T06:57:00+00:00",
+          "summary": "Es werden wieder mehr Bauprojekte beantragt und genehmigt. Doch die Zahl neuer Wohnungen sinkt weiter, sagen Experten. Warum ist das so?"
+        },
+        {
           "title": "Fusion: TK will mit anderer Krankenkasse fusionieren",
           "link": "https://www.wiwo.de/unternehmen/versicherer/fusion-tk-will-mit-anderer-krankenkasse-fusionieren/100279080.html",
           "published": "2026-12-18T17:12:05+00:00",
@@ -182,24 +200,6 @@
           "link": "https://www.wiwo.de/erfolg/management/von-china-lernen-was-die-deutsche-industrie-abschauen-sollte/100278682.html",
           "published": "2026-12-18T16:49:39+00:00",
           "summary": "China ist von der Werkbank der Welt zum Beispiel für Innovation geworden. Höchste Zeit, sich zu fragen, was deutsche Firmen sich dort abschauen sollten."
-        },
-        {
-          "title": "Verteidigung: Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
-          "link": "https://www.wiwo.de/unternehmen/industrie/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279066.html",
-          "published": "2026-12-18T16:37:00+00:00",
-          "summary": "Der französisch-deutsche Panzerbauer KNDS produziert unter anderem den Kampfpanzer Leopard 2. Nun hat sich der Bund Anteile an dem Unternehmen gesichert."
-        },
-        {
-          "title": "Gesundheit: Bescherung in der Pharmaindustrie",
-          "link": "https://www.wiwo.de/unternehmen/industrie/standortklausel-fuer-die-pharmaindustrie-warum-die-branche-verhalten-bleibt/100279005.html",
-          "published": "2026-12-18T14:57:51+00:00",
-          "summary": "Kurz vor Jahresende hat die Regierungskoalition eine Erleichterung für die Arzneimittelhersteller auf den Weg gebracht. Doch die Freude in der Branche ist verhalten."
-        },
-        {
-          "title": "Energie: Europas XXL-Batteriespeicher kommt nach Baden-Württemberg",
-          "link": "https://www.wiwo.de/unternehmen/energie/energie-europas-xxl-batteriespeicher-kommt-nach-baden-wuerttemberg/100279036.html",
-          "published": "2026-12-18T14:40:49+00:00",
-          "summary": "Eine Batterie mit der Leistung eines Kernkraftwerks: Bei Pulverdingen soll ein gigantischer Speicher entstehen. Die Anlage soll das Stromnetz stabilisieren und auch ein geopolitisches Zeichen setzen."
         }
       ],
       "error": null
