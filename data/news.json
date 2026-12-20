@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:37:12+00:00",
+  "generatedAt": "2026-12-20T09:54:33+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-          "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-          "published": "2026-12-20T01:08:18+00:00",
-          "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe …"
+          "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+          "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+          "published": "2026-12-20T09:43:35+00:00",
+          "summary": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein."
         },
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1704310.html",
-          "published": "2026-12-20T00:59:39+00:00",
+          "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+          "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+          "published": "2026-12-20T09:35:21+00:00",
+          "summary": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in …"
+        },
+        {
+          "title": "\"Laut US-Militär Schmugglerboot\", Anina Pommerenke, ARD-aktuell, zu US-Angriff auf mutmaßliches Drogenboot",
+          "link": "https://www.tagesschau.de/video/video-1704366.html",
+          "published": "2026-12-20T09:34:24+00:00",
           "summary": ""
         },
         {
-          "title": "tagesthemen",
-          "link": "https://www.tagesschau.de/tagesthemen/tt-13052.html",
-          "published": "2026-12-19T23:00:36+00:00",
+          "title": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke",
+          "link": "https://www.tagesschau.de/video/video-1704364.html",
+          "published": "2026-12-20T09:28:38+00:00",
           "summary": ""
         },
         {
-          "title": "Die \"Bromigos\" stellen in Kurzvideos Highlights von Dörfern vor",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1704292.html",
-          "published": "2026-12-19T22:43:17+00:00",
-          "summary": ""
-        },
-        {
-          "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
-          "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
-          "published": "2026-12-19T22:40:00+00:00",
+          "title": "Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong, Trauer in Thailand",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
+          "published": "2026-12-20T08:56:26+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Nicola Leibinger-Kammüller: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
-          "link": "https://www.handelsblatt.com/politik/deutschland/nicola-leibinger-kammueller-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279203.html",
-          "published": "2026-12-20T03:00:46+00:00",
-          "summary": "Der Wirtschaftsstandort Deutschland bereitet der Chefin des Maschinenbauers Trumpf Sorgen. Die Bundesregierung hilft nicht wirklich weiter. Unternehmen reagierten und investierten massiv im Ausland."
+          "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
+          "link": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
+          "published": "2026-12-20T09:48:31+00:00",
+          "summary": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026. Auf sich persönlich und das Land blicken sie dabei unterschiedlich."
         },
         {
-          "title": "Schönstes, schwierigstes Fest: Stress und Streit: Das Fest bringt oft Frust statt Freude",
-          "link": "https://www.handelsblatt.com/technik/forschung-innovation/schoenstes-schwierigstes-fest-stress-und-streit-das-fest-bringt-oft-frust-statt-freude/100279202.html",
-          "published": "2026-12-20T03:00:41+00:00",
-          "summary": "„Lustig, die Gans brennt“ - Über Mini-Katastrophen an den Feiertagen zu lachen, lautet ein Expertenrat. Perfektionismus könne ein Grund dafür sein, dass das Fest unschöner ausfällt als erträumt."
+          "title": "Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html",
+          "published": "2026-12-20T09:19:53+00:00",
+          "summary": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke. Zu viel, sagt der Chef. Der Deal zahlt sich langfristig aber aus – auch wegen Toilettentechnik aus Japan."
         },
         {
-          "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
-          "link": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html",
-          "published": "2026-12-20T02:31:39+00:00",
-          "summary": "Tausende demonstrieren in Tel Aviv erneut gegen die neue Regierung unter Gadi Eisenkot. Polizisten werden mit Steinen beworfen - und Demonstranten blockieren stundenlang das Haus des Parlamentschefs."
+          "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
+          "published": "2026-12-20T09:15:18+00:00",
+          "summary": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes. Die Bundesregierung helfe nicht weiter, vor allem an der SPD übt Nicola Leibinger-Kammüller Kritik."
         },
         {
-          "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
-          "link": "https://www.handelsblatt.com/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279196.html",
-          "published": "2026-12-20T02:00:07+00:00",
-          "summary": "Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme."
+          "title": "Ebola im Kongo: WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/ebola-im-kongo-who-chef-in-ebola-region-frieden-ist-die-beste-medizin/100279229.html",
+          "published": "2026-12-20T08:36:04+00:00",
+          "summary": "Anhaltende Unsicherheit und bewaffnete Konflikte erschweren im Kongo die Bekämpfung des Ebola-Ausbruchs. Das hat auch WHO-Chef Tedros bei seinem Besuch in der Region festgestellt."
         },
         {
-          "title": "Protest gegen Trump-Regierung: JD Vance auf konservativer Jugendkonferenz ausgebuht",
-          "link": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html",
-          "published": "2026-12-19T23:41:10+00:00",
-          "summary": "Eigentlich ist es eine Art Heimspiel für Republikaner, wenn sie auf die konservative Jugendkonferenz von Turning Point USA gehen. Doch im Fall von JD Vance verlief sein Auftritt anders."
+          "title": "Explosion in Rüstungsfabrik: US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
+          "link": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-bericht-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
+          "published": "2026-12-20T08:30:31+00:00",
+          "summary": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringt ein Medienbericht Russland ins Spiel."
         }
       ],
       "error": null
@@ -86,10 +86,22 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Standort Deutschland in Gefahr: Trumpf-Chefin kritisiert Bundesregierung scharf",
+          "link": "https://www.n-tv.de/wirtschaft/Trumpf-Chefin-kritisiert-Bundesregierung-scharf-id31664890.html",
+          "published": "2026-12-20T09:09:10+00:00",
+          "summary": "Zerreden, verschieben, schlecht übereinander sprechen: Trumpf-Chefin Leibinger-Kammüller geht mit der Koalition hart ins Gericht. Vor allem die SPD sieht die CDU-Frau als Problem. Der …"
+        },
+        {
+          "title": "Halbleere Gasspeicher im Winter: \"Selbst wenn die Hölle gefriert: Keine Gasheizung wird kalt bleiben\"",
+          "link": "https://www.n-tv.de/wirtschaft/Selbst-wenn-die-Hoelle-gefriert-Keine-Gasheizung-wird-kalt-bleiben-id31654818.html",
+          "published": "2026-12-20T06:06:02+00:00",
+          "summary": "Der Winter hat gerade erst begonnen, die deutschen Gasspeicher sind bereits halb leer. Die Opposition warnt vor einer Versorgungskrise, der Chef der deutschen Gaslobby im Interview vor Panikmache: In …"
+        },
+        {
           "title": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom",
           "link": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html",
           "published": "2026-12-20T00:11:16+00:00",
-          "summary": "Daten des Kraftfahrtbundesamtes zeigen einen drastischen Anstieg bei der Zulassung neuer E-Autos. Umweltminister Scheider spricht von einem Boom, bei dem er für das kommende Jahr eine Fortsetzung …"
+          "summary": "Daten des Kraftfahrtbundesamtes zeigen einen drastischen Anstieg bei der Zulassung neuer E-Autos. Umweltminister Schneider spricht von einem Boom, bei dem er für das kommende Jahr eine Fortsetzung …"
         },
         {
           "title": "Große Opfer, wenig Ertrag: Warum die Macht der IG Metall dahinschmilzt",
@@ -102,18 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Verbraucher-achten-bewusster-auf-Qualitaet-im-Sektglas-id31663952.html",
           "published": "2026-12-19T16:23:21+00:00",
           "summary": "Ob klassischer Sekt, Premiummarke oder Alternative: Wer heute anstößt, entscheidet bewusster denn je. Die großen Hersteller spüren das vor allem im Jahresendgeschäft. Verbraucher geben für besondere …"
-        },
-        {
-          "title": "Kurswechsel nach vier Jahren Hausse: Wo 2027 neue Chancen bietet - trotz Zinsen und Krisen",
-          "link": "https://www.n-tv.de/wirtschaft/Wo-2027-neue-Chancen-bietet-trotz-Zinsen-und-Krisen-id31658191.html",
-          "published": "2026-12-19T14:30:00+00:00",
-          "summary": "Nach vier Jahren mit steigenden Kursen hat sich das Umfeld an den Börsen 2026 etwas eingetrübt. Anlegerinnen und Anleger müssen genauer hinschauen. Wie sehen passende Strategien mit Zertifikaten aus?"
-        },
-        {
-          "title": "Inzwischen 12,6 Millionen Nutzer: Paypal-Alternative \"Wero\" wächst laut Sparkassen",
-          "link": "https://www.n-tv.de/wirtschaft/Paypal-Alternative-Wero-waechst-laut-Sparkassen-id31663444.html",
-          "published": "2026-12-19T11:21:20+00:00",
-          "summary": "Im August hatte der europäische Bezahldienst Wero noch neun Millionen Nutzer in Deutschland, jetzt sind es bereits 12,6 Millionen. Der Dienst soll Paypal, Visa und Mastercard Konkurrenz machen und …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Berufliche Neuerfindung: Fahrplan für die Umorientierung nach der Abfindung – so sieht er aus",
-          "link": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html",
-          "published": "2026-12-19T17:30:00+00:00",
-          "summary": "In der Autobranche sieht es für viele Beschäftigte düster aus, Abfindungen bieten ihnen eine Chance zum Neustart. Manche nutzen sie – und finden eine ganz neue Bestimmung."
+          "title": "Wirtschaft von oben: Von Russland befreit – jetzt abhängig von den USA",
+          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
+          "published": "2026-12-20T09:22:00+00:00",
+          "summary": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas."
         },
         {
-          "title": "Autoindustrie: Moody's senkt Ausblick für Volkswagen auf negativ",
-          "link": "https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html",
-          "published": "2026-12-19T15:00:59+00:00",
-          "summary": "Volkswagen verliert bei der Ratingagentur an Kreditwürdigkeit. Wettbewerb in China, US-Zölle und Elektroautos setzen die Ertragskraft unter Druck."
+          "title": "Tauchsieder: Krise des Liberalismus – warum die Mitte von zwei Seiten wankt",
+          "link": "https://www.wiwo.de/politik/europa/krise-des-liberalismus-warum-die-mitte-von-zwei-seiten-wankt/100278552.html",
+          "published": "2026-12-20T09:05:00+00:00",
+          "summary": "Die liberale Demokratie ist nicht nur von Rechtspopulisten bedroht. Sondern sie wird 2027 aufgrund mangelnder Selbstkritik in der Kritik stehen: von rechts wie links."
         },
         {
-          "title": "Konjunktur 2027: „Die Deutschen entwickeln eine Notgroschen-Mentalität“",
-          "link": "https://www.wiwo.de/politik/konjunktur/konjunktur-2027-die-deutschen-entwickeln-eine-notgroschen-mentalitaet/100276026.html",
-          "published": "2026-12-19T14:39:29+00:00",
-          "summary": "Konsumforscher Rolf Bürkl über die Kaufzurückhaltung der Verbraucher – und die wirtschaftspolitischen Ursachen."
+          "title": "Management-Moment: Diese fünf Faktoren entscheiden darüber, ob eine Doppelspitze durchhält",
+          "link": "https://www.wiwo.de/erfolg/management/spd-doppelspitze-was-fuehrungskraefte-von-schwesig-und-heil-lernen/100278691.html",
+          "published": "2026-12-20T07:43:52+00:00",
+          "summary": "Manuela Schwesig und Hubertus Heil wollen die SPD gemeinsam führen. Schon an der Genese lässt sich viel darüber lernen, was es für den Erfolg eines solchen Tandems braucht."
         },
         {
-          "title": "Leben mit Aktien: Warum der KI-Optimismus seinen Höhepunkt erreicht haben könnte",
-          "link": "https://www.wiwo.de/finanzen/boerse/ki-aktien-warum-der-ki-optimismus-seinen-hoehepunkt-erreicht-haben-koennte/100278224.html",
-          "published": "2026-12-19T14:23:27+00:00",
-          "summary": "Vieles rund um Künstliche Intelligenz war in den vergangenen Jahren mit Euphorie verbunden. Doch die Stimmung hat sich gedreht. Anleger sollten reagieren."
+          "title": "Mega-Investition: Tesla plant Tausende neue Mitarbeiter für Werksausbau in Deutschland",
+          "link": "https://www.wiwo.de/unternehmen/auto/mega-investition-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau/100279214.html",
+          "published": "2026-12-20T05:00:11+00:00",
+          "summary": "20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der „Gigafactory“ in Grünheide mit Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen."
         },
         {
-          "title": "Mein Wendepunkt: „Ich scheiterte im Scheinwerferlicht“",
-          "link": "https://www.wiwo.de/erfolg/management/friedrichstadt-palast-chef-ich-scheiterte-im-scheinwerferlicht/100278027.html",
-          "published": "2026-12-19T14:22:09+00:00",
-          "summary": "Eine frühe berufliche Station verlief für den Chef des Berliner Friedrichstadt-Palasts schmerzhaft. Doch letztlich half das Berndt Schmidt bei der Rettung des Traditionshauses."
+          "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
+          "link": "https://www.wiwo.de/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279197.html",
+          "published": "2026-12-20T02:00:07+00:00",
+          "summary": "Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme."
         }
       ],
       "error": null
