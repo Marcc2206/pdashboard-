@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:32:20+00:00",
+  "generatedAt": "2026-12-20T19:46:14+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Ammour besiegt Friedrich auch im Vierer",
-          "link": "https://www.sportschau.de/wintersport/bob/ammour-besiegt-angeschlagenen-friedrich-auch-im-vierer,bob-vierer-cortina-100.html",
-          "published": "2026-12-20T14:48:38+00:00",
-          "summary": "Bei den Olympischen Spielen in diesem Jahr fuhr Adam Ammour im Vierer noch knapp am Podest vorbei - zehn Monate später dominierte er auf der Olympiabahn."
-        },
-        {
-          "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
-          "link": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
-          "published": "2026-12-20T14:23:16+00:00",
-          "summary": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es …"
-        },
-        {
-          "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-          "published": "2026-12-20T14:15:49+00:00",
-          "summary": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? …"
-        },
-        {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82624.html",
-          "published": "2026-12-20T14:14:05+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82630.html",
+          "published": "2026-12-20T19:32:03+00:00",
           "summary": ""
         },
         {
-          "title": "Gedenkveranstaltung in Magdeburg zwei Jahre nach Anschlag auf den Weihnachtsmarkt",
-          "link": "https://www.tagesschau.de/video/video-1704420.html",
-          "published": "2026-12-20T14:13:22+00:00",
+          "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+          "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+          "published": "2026-12-20T19:21:40+00:00",
+          "summary": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen …"
+        },
+        {
+          "title": "Kathedrale von L'Aquila in Italien nach verheerendem Erdbeben wiederöffnet",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704598.html",
+          "published": "2026-12-20T19:17:39+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Ausschreitungen bei Protesten gegen Eisenkots Regierung in Israel",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
+          "published": "2026-12-20T19:14:56+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Anhänger der Terrororganisation Hisbollah protestieren in Beirut gegen geplante Entwaffnung",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html",
+          "published": "2026-12-20T19:14:54+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-selenskyj-russen-treffen-180-energieanlagen/100279280.html",
-          "published": "2026-12-20T15:20:12+00:00",
-          "summary": "Das russische Militär nimmt verstärkt Trafostationen und Anlagen für Fernwärme in der Ukraine ins Visier. Die Reparaturtrupps kommen nicht zur Ruhe."
+          "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
+          "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
+          "published": "2026-12-20T17:53:27+00:00",
+          "summary": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert."
+        },
+        {
+          "title": "Explosion in Rüstungsfabrik: US-Berichte: Moskau nach Explosion in Serbien verdächtigt",
+          "link": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-berichte-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
+          "published": "2026-12-20T17:27:23+00:00",
+          "summary": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringen Medienberichte Russland ins Spiel."
         },
         {
           "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
           "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-          "published": "2026-12-20T15:13:49+00:00",
+          "published": "2026-12-20T17:11:21+00:00",
           "summary": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“."
         },
         {
-          "title": "Protest gegen Trump-Regierung: Trumps langer Schatten: Buhrufe für JD Vance",
-          "link": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-trumps-langer-schatten-buhrufe-fuer-jd-vance/100279190.html",
-          "published": "2026-12-20T15:02:06+00:00",
-          "summary": "Für US-Präsident Donald Trump läuft es seit den verlorenen Midterms nicht gut. Das färbt auf seinen Vize ab. Was bedeutet das für eine mögliche Präsidentschaftskandidatur?"
+          "title": "Geldanlage: Die neue Zinswelt und ihre Folgen für Anleger",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-die-neue-zinswelt-und-ihre-folgen/100278521.html",
+          "published": "2026-12-20T16:56:06+00:00",
+          "summary": "Die Realzinsen in den USA sind auf dem höchsten Stand seit 20 Jahren. Experten rechnen damit, dass sie dauerhaft auf höherem Niveau bleiben werden. Das verändert die Dynamik an der Börse."
         },
         {
-          "title": "USA: Vance wird ausgebuht: US-Republikaner wirken zerrissen",
-          "link": "https://www.handelsblatt.com/politik/international/usa-vance-wird-ausgebuht-us-republikaner-wirken-zerrissen/100279249.html",
-          "published": "2026-12-20T13:46:09+00:00",
-          "summary": "Der Vizepräsident geht auf einer Konferenz konservativer Jugendlicher mit der eigenen Partei ins Gericht. Doch weder die Teilnehmer noch die US-Bürger kann er für sich einnehmen."
-        },
-        {
-          "title": "Märkte Insight: Anleger können sich über das Klumpenrisiko im MSCI World freuen",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-anleger-koennen-sich-ueber-das-klumpenrisiko-im-msci-world-freuen/100277500.html",
-          "published": "2026-12-20T13:43:55+00:00",
-          "summary": "Der beliebteste ETF der deutschen Anleger hat Schwächen. Handelsblatt-Redakteur Andreas Neuhaus erklärt, warum er darin kein Problem sieht."
+          "title": "Konflikt im Libanon: Machtkampf im Libanon: Wofür die Hisbollah protestiert",
+          "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-machtkampf-im-libanon-wofuer-die-hisbollah-protestiert/100279250.html",
+          "published": "2026-12-20T16:51:04+00:00",
+          "summary": "Seit Anfang Dezember ruft die Hisbollah zu Protesten auf. Erneut kommt es zu einer Großkundgebung. Was steht auf dem Spiel?"
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Suite in Dubai für 9000 Euro: Entflohener Windparkbetrüger Holt lebt offenbar in Luxushotel",
+          "link": "https://www.n-tv.de/wirtschaft/Entflohener-Windparkbetrueger-Holt-lebt-offenbar-in-Luxushotel-id31665892.html",
+          "published": "2026-12-20T16:38:19+00:00",
+          "summary": "Statt seine Haft in Berlin abzusitzen, residiert der verurteilte Millionenbetrüger Hendrik Holt laut einem Medienbericht in einer Hotelsuite in Dubai. Bei seiner Flucht hat er womöglich nicht nur …"
+        },
         {
           "title": "Kaum Kaufimpulse: Weihnachtsgeschäft läuft weiter nur schleppend",
           "link": "https://www.n-tv.de/wirtschaft/Weihnachtsgeschaeft-laeuft-weiter-nur-schleppend-id31665504.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Trumpf-Chefin-kritisiert-Bundesregierung-scharf-id31664890.html",
           "published": "2026-12-20T09:09:10+00:00",
           "summary": "Zerreden, verschieben, schlecht übereinander sprechen: Trumpf-Chefin Leibinger-Kammüller geht mit der Koalition hart ins Gericht. Vor allem die SPD sieht die CDU-Frau als Problem. Der …"
-        },
-        {
-          "title": "Halbleere Gasspeicher im Winter: \"Selbst wenn die Hölle gefriert: Keine Gasheizung wird kalt bleiben\"",
-          "link": "https://www.n-tv.de/wirtschaft/Selbst-wenn-die-Hoelle-gefriert-Keine-Gasheizung-wird-kalt-bleiben-id31654818.html",
-          "published": "2026-12-20T06:06:02+00:00",
-          "summary": "Der Winter hat gerade erst begonnen, die deutschen Gasspeicher sind bereits halb leer. Die Opposition warnt vor einer Versorgungskrise, der Chef der deutschen Gaslobby im Interview vor Panikmache: In …"
         }
       ],
       "error": null
@@ -172,6 +172,18 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Russland-Sanktionen: Schiffsdaten zeigen Europas Torschlusspanik bei russischem LNG",
+          "link": "https://www.wiwo.de/unternehmen/energie/russland-sanktionen-schiffsdaten-zeigen-europas-torschlusspanik-bei-russischem-lng/100278078.html",
+          "published": "2026-12-20T15:44:00+00:00",
+          "summary": "Ab Januar kauft die EU kein russisches Flüssiggas mehr. Eine Analyse von Bewegungsdaten der russischen LNG-Flotte zeigt: Folgen für den Kreml – und unseren Gaspreis."
+        },
+        {
+          "title": "Lebensmittel: So bringt Amazon Eis, Pizza und Monopoly in zwei Stunden an die Haustür",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/lebensmittel-amazon-bringt-eis-pizza-und-monopoly-in-zwei-stunden-an-die-haustuer/100272080.html",
+          "published": "2026-12-20T15:40:56+00:00",
+          "summary": "Zwei Jahre nach dem Stopp ihres Frischedienstes bietet Amazon wieder frische und gekühlte Lebensmittel an. Warum es mit einem neuen Logistikansatz nun klappen könnte."
+        },
+        {
           "title": "Protest gegen Trump-Regierung: Trumps langer Schatten – Buhrufe für JD Vance",
           "link": "https://www.wiwo.de/politik/ausland/protest-gegen-trump-regierung-trumps-langer-schatten-buhrufe-fuer-jd-vance/100279191.html",
           "published": "2026-12-20T15:02:06+00:00",
@@ -188,18 +200,6 @@
           "link": "https://www.wiwo.de/finanzen/geldanlage/ki-in-der-geldanlage-warum-anlagestrategie-ohne-ki-keine-chance-mehr-hat/100278312.html",
           "published": "2026-12-20T14:04:08+00:00",
           "summary": "Künstliche Intelligenz verändert die Finanzwelt, aber nicht überall. Source-4-Alpha-Vorstand Christian Funke erklärt, wo die wirklichen Veränderungen liegen."
-        },
-        {
-          "title": "Ukraine-Krieg: Ukraine greift Krim-Brücke mit Drohnen und Raketen an",
-          "link": "https://www.wiwo.de/politik/europa/ukraine-krieg-ukraine-greift-krim-bruecke-mit-drohnen-und-raketen-an/100279272.html",
-          "published": "2026-12-20T13:47:44+00:00",
-          "summary": "Die Autotrasse der Krim-Brücke ist schon seit einem ukrainischen Angriff im November nicht mehr befahrbar. Nun nahm Kiew das Prestige-Projekt von Kremlchef Putin erneut unter Beschuss."
-        },
-        {
-          "title": "Künftiger US-Präsident: Trumps Erben – kann noch mehr Populismus die Republikaner retten?",
-          "link": "https://www.wiwo.de/politik/ausland/us-wahl-2028-die-wirtschaftsstrategien-von-trumps-erben/100275656.html",
-          "published": "2026-12-20T12:28:31+00:00",
-          "summary": "J.D. Vance, Marco Rubio und Ron DeSantis dürften 2028 ums Weiße Haus konkurrieren. Mit diesen überraschenden Wirtschaftsstrategien wollen sie sich profilieren."
         }
       ],
       "error": null
@@ -211,9 +211,15 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "18 km langer Ostseetunnel bekommt einen Keller, warum das nötig ist",
-          "link": "https://www.ingenieur.de/18-km-langer-ostseetunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
-          "published": "2026-12-20T14:57:11+00:00",
+          "title": "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
+          "link": "https://www.ingenieur.de/windkraft-das-sind-die-groessten-windradhersteller-der-welt-cafa0418-542f-4716-890a-5b4fa8148ffa/",
+          "published": "2026-12-20T18:35:18+00:00",
+          "summary": "China dominiert den Windkraftmarkt. Das aktuelle Ranking zeigt die zehn größten Windradhersteller der Welt und die Marktführer in Deutschland."
+        },
+        {
+          "title": "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
+          "link": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
+          "published": "2026-12-20T17:41:55+00:00",
           "summary": "39 m lang, 47 m breit und 13 m hoch: Der Fehmarnbelt-Tunnel hat seinen ersten Keller bekommen. Das steckt hinter der ungewöhnlichen Konstruktion."
         },
         {
@@ -233,12 +239,6 @@
           "link": "https://www.ingenieur.de/autoindustrie-in-der-krise-ruestung-im-boom-kann-die-rechnung-aufgehen-353d4ebf-46ef-4100-83da-2cb27b2d13e5/",
           "published": "2026-12-19T09:00:00+00:00",
           "summary": "Neue Absatzmärkte für Unternehmen, neue berufliche Perspektiven für Fachkräfte: Die Rüstungsindustrie bietet der kriselnden Automobilindustrie Chancen. Die Branchenkennzahlen zeigen allerdings, wo …"
-        },
-        {
-          "title": "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
-          "link": "https://www.ingenieur.de/9040-km-geplant-6-in-betrieb-wo-deutschlands-wasserstoff-kernnetz-heute-steht-5fdcc89c-d9f8-4b3a-9ff5-364c9afba261/",
-          "published": "2026-12-18T13:31:17+00:00",
-          "summary": "Vor einem Jahr ging in Deutschland die längste Wasserstoffleitung der Welt in Betrieb, in diesem Dezember folgte die erste Leitung in Bayern. Trotzdem besteht das Kernnetz bisher aus einzelnen …"
         }
       ],
       "error": null
