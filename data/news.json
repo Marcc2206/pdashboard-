@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:45:23+00:00",
+  "generatedAt": "2026-12-20T03:37:12+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+          "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+          "published": "2026-12-20T01:08:18+00:00",
+          "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe …"
+        },
+        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1704274.html",
-          "published": "2026-12-19T20:29:40+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1704310.html",
+          "published": "2026-12-20T00:59:39+00:00",
           "summary": ""
         },
         {
-          "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
-          "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-          "published": "2026-12-19T20:14:27+00:00",
-          "summary": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft."
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13052.html",
+          "published": "2026-12-19T23:00:36+00:00",
+          "summary": ""
         },
         {
-          "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-          "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
-          "published": "2026-12-19T20:11:20+00:00",
-          "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen …"
+          "title": "Die \"Bromigos\" stellen in Kurzvideos Highlights von Dörfern vor",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1704292.html",
+          "published": "2026-12-19T22:43:17+00:00",
+          "summary": ""
         },
         {
-          "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-          "published": "2026-12-19T20:06:45+00:00",
-          "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten."
-        },
-        {
-          "title": "tagesschau mit Gebärdensprache",
-          "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12442.html",
-          "published": "2026-12-19T19:38:40+00:00",
+          "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
+          "published": "2026-12-19T22:40:00+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
-          "link": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html",
-          "published": "2026-12-19T22:19:39+00:00",
-          "summary": "Warum will Trump unbedingt vermeiden, dass die geschwärzten Epstein-Akten veröffentlicht werden? Ein prominenter Republikaner bringt eine Spekulation auf. Die First Lady wehrt sich dagegen."
+          "title": "Nicola Leibinger-Kammüller: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+          "link": "https://www.handelsblatt.com/politik/deutschland/nicola-leibinger-kammueller-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279203.html",
+          "published": "2026-12-20T03:00:46+00:00",
+          "summary": "Der Wirtschaftsstandort Deutschland bereitet der Chefin des Maschinenbauers Trumpf Sorgen. Die Bundesregierung hilft nicht wirklich weiter. Unternehmen reagierten und investierten massiv im Ausland."
         },
         {
-          "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
-          "link": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-rechte-opposition-protestiert-gegen-israelische-regierung/100279182.html",
-          "published": "2026-12-19T21:54:21+00:00",
-          "summary": "Das zweite Wochenende in Folge demonstrieren Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung. Nach Ausschreitungen verstärkt die Polizei in Tel Aviv ihr Aufgebot."
+          "title": "Schönstes, schwierigstes Fest: Stress und Streit: Das Fest bringt oft Frust statt Freude",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/schoenstes-schwierigstes-fest-stress-und-streit-das-fest-bringt-oft-frust-statt-freude/100279202.html",
+          "published": "2026-12-20T03:00:41+00:00",
+          "summary": "„Lustig, die Gans brennt“ - Über Mini-Katastrophen an den Feiertagen zu lachen, lautet ein Expertenrat. Perfektionismus könne ein Grund dafür sein, dass das Fest unschöner ausfällt als erträumt."
         },
         {
-          "title": "Anschlag am Breitscheidplatz: Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
-          "link": "https://www.handelsblatt.com/politik/deutschland/anschlag-am-breitscheidplatz-zehn-jahre-nach-terroranschlag-berlin-gedenkt-der-opfer/100279155.html",
-          "published": "2026-12-19T20:10:12+00:00",
-          "summary": "„Mein Glück entglitt“, sagt eine Hinterbliebene bei einer Andacht. Zehn Jahre nach dem Weihnachtsmarkt-Anschlag herrscht in Berlin wieder erhöhte Alarmbereitschaft. Ein Gefährder wird festgenommen."
+          "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
+          "link": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html",
+          "published": "2026-12-20T02:31:39+00:00",
+          "summary": "Tausende demonstrieren in Tel Aviv erneut gegen die neue Regierung unter Gadi Eisenkot. Polizisten werden mit Steinen beworfen - und Demonstranten blockieren stundenlang das Haus des Parlamentschefs."
         },
         {
-          "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-          "link": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-proteste-kleiner/100279166.html",
-          "published": "2026-12-19T19:33:39+00:00",
-          "summary": "Mit 70.000 Polizisten sichert Frankreich angekündigte Proteste ab. Die Beteiligung blieb unter früheren Hochständen. Innenminister Nuñez spricht am Abend von 662 Festnahmen."
+          "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
+          "link": "https://www.handelsblatt.com/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279196.html",
+          "published": "2026-12-20T02:00:07+00:00",
+          "summary": "Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme."
         },
         {
-          "title": "Gastronomie: „Jeden Tag neu beweisen, dass wir nicht nur Töchter sind\" - So gelingt der Generationenwechsel",
-          "link": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmen-diese-familie-beliefert-die-deutsche-gastronomie/100275586.html",
-          "published": "2026-12-19T18:30:00+00:00",
-          "summary": "Ralf Bos war Koch, Tourmanager, Anrufbeantworterverkäufer – und Lieferant der Spitzengastronomie. Heute hält er keinen Anteil mehr an Bos Food. Fünf Regeln, wie eine Übergabe gelingt."
+          "title": "Protest gegen Trump-Regierung: JD Vance auf konservativer Jugendkonferenz ausgebuht",
+          "link": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html",
+          "published": "2026-12-19T23:41:10+00:00",
+          "summary": "Eigentlich ist es eine Art Heimspiel für Republikaner, wenn sie auf die konservative Jugendkonferenz von Turning Point USA gehen. Doch im Fall von JD Vance verlief sein Auftritt anders."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom",
+          "link": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html",
+          "published": "2026-12-20T00:11:16+00:00",
+          "summary": "Daten des Kraftfahrtbundesamtes zeigen einen drastischen Anstieg bei der Zulassung neuer E-Autos. Umweltminister Scheider spricht von einem Boom, bei dem er für das kommende Jahr eine Fortsetzung …"
+        },
         {
           "title": "Große Opfer, wenig Ertrag: Warum die Macht der IG Metall dahinschmilzt",
           "link": "https://www.n-tv.de/wirtschaft/Warum-die-Macht-der-IG-Metall-dahinschmilzt-id31626612.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Paypal-Alternative-Wero-waechst-laut-Sparkassen-id31663444.html",
           "published": "2026-12-19T11:21:20+00:00",
           "summary": "Im August hatte der europäische Bezahldienst Wero noch neun Millionen Nutzer in Deutschland, jetzt sind es bereits 12,6 Millionen. Der Dienst soll Paypal, Visa und Mastercard Konkurrenz machen und …"
-        },
-        {
-          "title": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
-          "link": "https://www.n-tv.de/wirtschaft/Trump-will-Kabinettsstreit-um-Nvidia-Chips-geschlichtet-haben-id31663086.html",
-          "published": "2026-12-19T09:04:04+00:00",
-          "summary": "US-Präsident Trump setzt sich erneut für den Halbleiter- und Technologiekonzern Nvidia ein. Er soll es, nach eigenen Angaben, geschafft haben, dass die Streitigkeiten im Kabinett um …"
         }
       ],
       "error": null
