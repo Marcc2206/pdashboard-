@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:46:14+00:00",
+  "generatedAt": "2026-12-20T23:02:21+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82630.html",
-          "published": "2026-12-20T19:32:03+00:00",
+          "title": "SC Freiburg überwintert auf Platz zwei",
+          "link": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+          "published": "2026-12-20T23:00:24+00:00",
+          "summary": "Der SC Freiburg hat mit einem Tor in letzter Sekunden den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt."
+        },
+        {
+          "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
+          "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+          "published": "2026-12-20T23:00:09+00:00",
+          "summary": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher."
+        },
+        {
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13044.html",
+          "published": "2026-12-20T22:37:45+00:00",
           "summary": ""
         },
         {
-          "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-          "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-          "published": "2026-12-20T19:21:40+00:00",
-          "summary": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen …"
+          "title": "Magdeburg erinnert an den Weihnachtsmarkt-Anschlag",
+          "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026-lichterkette,anschlag-gedenken-136.html",
+          "published": "2026-12-20T21:31:29+00:00",
+          "summary": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. Neben einer Gedenkstunde gab es auch eine Lichterkette. Um 19:02 Uhr, der Tatzeit, läuteten alle …"
         },
         {
-          "title": "Kathedrale von L'Aquila in Italien nach verheerendem Erdbeben wiederöffnet",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704598.html",
-          "published": "2026-12-20T19:17:39+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Ausschreitungen bei Protesten gegen Eisenkots Regierung in Israel",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
-          "published": "2026-12-20T19:14:56+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Anhänger der Terrororganisation Hisbollah protestieren in Beirut gegen geplante Entwaffnung",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html",
-          "published": "2026-12-20T19:14:54+00:00",
-          "summary": ""
+          "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
+          "link": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
+          "published": "2026-12-20T21:14:40+00:00",
+          "summary": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille."
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
+          "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279301.html",
+          "published": "2026-12-20T21:53:25+00:00",
+          "summary": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt – am Montag soll es einen neuen Versuch geben."
+        },
+        {
+          "title": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279300.html",
+          "published": "2026-12-20T21:40:54+00:00",
+          "summary": "Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt."
+        },
+        {
+          "title": "Alphabet: Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+          "link": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html",
+          "published": "2026-12-20T20:56:52+00:00",
+          "summary": "Erstmals legt Alphabet offen, wo der Konzern in der EU Steuern zahlt. Der Großteil fließt nach Irland, im Rest der EU sind es nur 362 Millionen Dollar. Kritiker sprechen von Gewinnverschiebung."
+        },
+        {
+          "title": "Extremismusverdacht: Angriff auf Israelladen - „Katastrophe entgangen“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/extremismusverdacht-angriff-auf-israelladen-katastrophe-entgangen/100279296.html",
+          "published": "2026-12-20T19:55:55+00:00",
+          "summary": "Nach dem Angriff auf ein Geschäft mit israelischen Produkten in der Nähe von Stuttgart ermittelt der Staatsschutz unter anderem wegen versuchten Mordes. Was bisher bekannt ist."
+        },
+        {
           "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
           "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
           "published": "2026-12-20T17:53:27+00:00",
           "summary": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert."
-        },
-        {
-          "title": "Explosion in Rüstungsfabrik: US-Berichte: Moskau nach Explosion in Serbien verdächtigt",
-          "link": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-berichte-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html",
-          "published": "2026-12-20T17:27:23+00:00",
-          "summary": "Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringen Medienberichte Russland ins Spiel."
-        },
-        {
-          "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-          "published": "2026-12-20T17:11:21+00:00",
-          "summary": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“."
-        },
-        {
-          "title": "Geldanlage: Die neue Zinswelt und ihre Folgen für Anleger",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-die-neue-zinswelt-und-ihre-folgen/100278521.html",
-          "published": "2026-12-20T16:56:06+00:00",
-          "summary": "Die Realzinsen in den USA sind auf dem höchsten Stand seit 20 Jahren. Experten rechnen damit, dass sie dauerhaft auf höherem Niveau bleiben werden. Das verändert die Dynamik an der Börse."
-        },
-        {
-          "title": "Konflikt im Libanon: Machtkampf im Libanon: Wofür die Hisbollah protestiert",
-          "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-machtkampf-im-libanon-wofuer-die-hisbollah-protestiert/100279250.html",
-          "published": "2026-12-20T16:51:04+00:00",
-          "summary": "Seit Anfang Dezember ruft die Hisbollah zu Protesten auf. Erneut kommt es zu einer Großkundgebung. Was steht auf dem Spiel?"
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
+          "link": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html",
+          "published": "2026-12-20T22:09:58+00:00",
+          "summary": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss …"
+        },
         {
           "title": "Suite in Dubai für 9000 Euro: Entflohener Windparkbetrüger Holt lebt offenbar in Luxushotel",
           "link": "https://www.n-tv.de/wirtschaft/Entflohener-Windparkbetrueger-Holt-lebt-offenbar-in-Luxushotel-id31665892.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Wie-die-KI-Flut-besonders-kleinen-Buchlaeden-nutzen-koennte-id31665008.html",
           "published": "2026-12-20T11:38:18+00:00",
           "summary": "Reiseführer, Krimis, Kinderbücher: Immer häufiger schreibt eine Künstliche Intelligenz mit. Die Branche schlägt Alarm, denn der Markt wird deshalb von Schrott überschwemmt. Ein Frankfurter …"
-        },
-        {
-          "title": "Standort Deutschland in Gefahr: Trumpf-Chefin kritisiert Bundesregierung scharf",
-          "link": "https://www.n-tv.de/wirtschaft/Trumpf-Chefin-kritisiert-Bundesregierung-scharf-id31664890.html",
-          "published": "2026-12-20T09:09:10+00:00",
-          "summary": "Zerreden, verschieben, schlecht übereinander sprechen: Trumpf-Chefin Leibinger-Kammüller geht mit der Koalition hart ins Gericht. Vor allem die SPD sieht die CDU-Frau als Problem. Der …"
         }
       ],
       "error": null
