@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:46:21+00:00",
+  "generatedAt": "2026-12-22T02:59:38+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+          "published": "2026-12-22T01:36:04+00:00",
+          "summary": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals …"
+        },
+        {
+          "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+          "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+          "published": "2026-12-22T01:22:36+00:00",
+          "summary": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von …"
+        },
+        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1705212.html",
-          "published": "2026-12-21T20:10:06+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1705248.html",
+          "published": "2026-12-22T00:54:56+00:00",
           "summary": ""
         },
         {
-          "title": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
-          "link": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html",
-          "published": "2026-12-21T19:43:27+00:00",
-          "summary": "Seit Tagen kein ziviler Flugverkehr, seit Wochen keine Löhne und nun die vorläufige Insolvenz: Die Zahlunsgunfähigkeit des Airports geht aus einer öffentlichen Bekanntmachung des Amtsgerichtes …"
-        },
-        {
-          "title": "Eigenanteil für Pflegeheimkosten um fast 500 Euro gestiegen",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705196.html",
-          "published": "2026-12-21T19:36:53+00:00",
+          "title": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82848.html",
+          "published": "2026-12-21T23:06:44+00:00",
           "summary": ""
         },
         {
-          "title": "Autobauer VW: IG Metall will Warnstreiks ab Neujahr",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705198.html",
-          "published": "2026-12-21T19:34:10+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Neue Vorschläge für ein Prüfverfahren eines AfD-Verbots",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705200.html",
-          "published": "2026-12-21T19:32:26+00:00",
-          "summary": ""
+          "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+          "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+          "published": "2026-12-21T21:55:27+00:00",
+          "summary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Italien: Meloni gewinnt Haushalts-Vertrauensabstimmung – Etat enthält wählerfreundliche Änderungen",
-          "link": "https://www.handelsblatt.com/politik/international/italien-meloni-gewinnt-haushalts-vertrauensabstimmung/100279572.html",
-          "published": "2026-12-21T20:36:14+00:00",
-          "summary": "Die italienische Ministerpräsidentin Meloni sichert sich eine deutliche Zustimmung zu dem Haushalt für das Jahr 2027. Doch der Etat stößt auch auf Kritik."
+          "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
+          "link": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+          "published": "2026-12-22T00:23:57+00:00",
+          "summary": "Washington will China von KI‑Chips – und von Maschinen zu deren Herstellung abschneiden. Das trifft auch Europas wertvollsten Konzern ASML und dessen deutschen Partner Zeiss."
         },
         {
-          "title": "Streit über AfD-Verbot: CSU-Politiker schlägt Ländern AfD-Prüfung ohne den Bund vor",
-          "link": "https://www.handelsblatt.com/politik/deutschland/streit-ueber-afd-verbot-csu-politiker-schlaegt-laendern-afd-pruefung-ohne-den-bund-vor/100279455.html",
-          "published": "2026-12-21T20:35:16+00:00",
-          "summary": "Der Bundesrat will eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsantrags einsetzen. Der Bundesinnenminister ist dagegen. Jetzt gibt es einen neuen Vorschlag aus der CSU zur Lösung des Konflikts."
+          "title": "Nach Maduro-Vorfall: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+          "link": "https://www.handelsblatt.com/politik/international/nach-maduro-vorfall-us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege/100279587.html",
+          "published": "2026-12-21T23:35:55+00:00",
+          "summary": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen."
         },
         {
-          "title": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-          "published": "2026-12-21T19:53:30+00:00",
-          "summary": "Selenskyj warnt vor neuem Großangriff +++ Ukraine: Russische Angriffe führen zu massiven Stromausfällen +++ Zugreisende zur Krim müssen nach Angriff auf Fähren ausweichen +++ Der Newsblog."
+          "title": "Nach Maduro-Vorfall: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+          "link": "https://www.handelsblatt.com/politik/international/nach-maduro-vorfall-us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege/100279585.html",
+          "published": "2026-12-21T23:18:49+00:00",
+          "summary": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen. Das Ganze hat eine Vorgeschichte."
         },
         {
-          "title": "Deep Read: Verraten statt beraten? Wie ein Cum-Ex-Mandat für die US-Kanzlei Jones Day zum Millionenrisiko wurde",
-          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/kriminalitaet-wie-ein-cum-ex-mandat-fuer-jones-day-zum-millionenrisiko-wurde/100278582.html",
-          "published": "2026-12-21T19:04:03+00:00",
-          "summary": "Drei deutsche Anwälte der US-Kanzlei Jones Day sollen laut Anklage ihre Mandantin, eine Mainzer Bank, hintergangen haben. Die Angeklagten wehren sich gegen den Vorwurf des Parteiverrats."
+          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+          "link": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
+          "published": "2026-12-21T22:21:26+00:00",
+          "summary": "Die Nasa will die Starship-Rakete nutzen, um Astronauten auf den Mond zu befördern, SpaceX hofft sogar auf den Mars. Ein erneuter Testflug zeigt nun erste Erfolge."
         },
         {
-          "title": "Pressefreiheit: „Zeit“-Beschwerde gegen Interview-Sicherstellung erfolgreich",
-          "link": "https://www.handelsblatt.com/unternehmen/it-medien/pressefreiheit-zeit-beschwerde-gegen-interview-sicherstellung-erfolgreich/100279563.html",
-          "published": "2026-12-21T18:13:30+00:00",
-          "summary": "Das Landgericht Hamburg hat Interview-Aufzeichnungen der „Zeit“ zur Entführung der Kinder von Christina Block sicherstellen lassen. Die Zeitung wehrte sich. Eine Entscheidung ist nun gefallen."
+          "title": "Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
+          "published": "2026-12-21T22:20:42+00:00",
+          "summary": "Die Manager bieten Aufhebungsvereinbarungen an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug – und kommt erstmals in einer Pressemitteilung der Commerzbank zu Wort."
         }
       ],
       "error": null
@@ -86,6 +86,24 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Gesetz trifft auch EU-Firmen: US-Kongress beschließt verschärfte Chipexporte nach China",
+          "link": "https://www.n-tv.de/wirtschaft/US-Kongress-beschliesst-verschaerfte-Chipexporte-nach-China-id31670063.html",
+          "published": "2026-12-22T00:54:57+00:00",
+          "summary": "Nach dem Skandal um Nvidia-Chef Huang rückt Chinas Zugang zu KI-Chips aus den USA in den Fokus. Jetzt zieht der US-Kongress Konsequenzen und billigt in seltener Eintracht verschärfte …"
+        },
+        {
+          "title": "Booster wieder aufgefangen: Starship-Testflug startet vielversprechend",
+          "link": "https://www.n-tv.de/wirtschaft/Starship-Testflug-startet-vielversprechend-id31670032.html",
+          "published": "2026-12-21T22:59:40+00:00",
+          "summary": "Zunächst durchkreuzen technische Probleme und das Wetter die Pläne für den 16. Starship-Testflug. Jetzt startet die Riesenrakete doch noch ins All. Und es gibt einen ersten Erfolg."
+        },
+        {
+          "title": "Wall Street im Plus: Anleger können auf Jahresendrally hoffen",
+          "link": "https://www.n-tv.de/wirtschaft/Anleger-haben-Anlass-zur-Hoffnung-auf-eine-Jahresendrally-id31670002.html",
+          "published": "2026-12-21T22:29:17+00:00",
+          "summary": "Nach den turbulenten Wochen der KI-Aktien setzt eine Erholung an der Wall Street ein. Der vierte positive Handelsschluss in Folge weckt Hoffnung auf eine Jahresendrally. Anleger mit Einzelwerten …"
+        },
+        {
           "title": "Aufträge für Kreuzfahrtschiffe: Gerettete Meyer Werft zieht Milliardenauftrag an Land",
           "link": "https://www.n-tv.de/wirtschaft/Gerettete-Meyer-Werft-zieht-Milliardenauftrag-an-Land-id31669260.html",
           "published": "2026-12-21T17:31:00+00:00",
@@ -96,24 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Bruessel-und-London-verschieben-Zollregelung-fuer-E-Autos-id31669508.html",
           "published": "2026-12-21T16:55:32+00:00",
           "summary": "Die Brexit-Vereinbarungen sehen ab Januar Zölle auf E-Autos und Batterien im Handel zwischen dem Kontinent und Großbritannien vor. Doch Chinas Dominanz bei einzelnen Komponenten ist zu groß. Eine …"
-        },
-        {
-          "title": "Verhandlungen gescheitert: EU findet bei \"Made in Europe\" keine gemeinsame Linie",
-          "link": "https://www.n-tv.de/wirtschaft/EU-findet-bei-Made-in-Europe-keine-gemeinsame-Linie-id31669379.html",
-          "published": "2026-12-21T16:26:24+00:00",
-          "summary": "Sechs Monate Verhandlungen und am Ende stehen alle mit leeren Händen da. Bei der Herkunftsbezeichnung und den CO2-Angaben muss nun die nächste EU-Ratspräsidentschaft einen neuen Anlauf nehmen. Unter …"
-        },
-        {
-          "title": "Deutschland entgehen Milliarden: Wie Big Tech in der \"größten Steueroase der Welt\" spart",
-          "link": "https://www.n-tv.de/wirtschaft/Wie-Big-Tech-in-der-groessten-Steueroase-der-Welt-spart-id31667456.html",
-          "published": "2026-12-21T15:57:17+00:00",
-          "summary": "Aus einem Bericht von Alphabet geht hervor, dass die Google-Mutter außerhalb Irlands kaum Steuern in der EU zahlt. Wie funktioniert das System, das die großen Tech-Konzerne in Europa nutzen, um Geld …"
-        },
-        {
-          "title": "200 Millionen Euro fließen: Pharmariese Roche beendet Investitionsstopp in Deutschland",
-          "link": "https://www.n-tv.de/wirtschaft/Pharmariese-Roche-beendet-Investitionsstopp-in-Deutschland-id31668725.html",
-          "published": "2026-12-21T15:00:03+00:00",
-          "summary": "Aus Verärgerung über politische Vorgaben für Arzneimittelpreise stoppte der Schweizer Pharmakonzern Roche die Investitionen in Deutschland vorerst. Nachdem die Bundesregierung nun jedoch Ausnahmen …"
         }
       ],
       "error": null
