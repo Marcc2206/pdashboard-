@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:59:38+00:00",
+  "generatedAt": "2026-12-22T10:58:38+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-          "published": "2026-12-22T01:36:04+00:00",
-          "summary": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals …"
+          "title": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
+          "published": "2026-12-22T10:33:53+00:00",
+          "summary": ""
         },
         {
-          "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-          "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-          "published": "2026-12-22T01:22:36+00:00",
-          "summary": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von …"
+          "title": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
+          "link": "https://www.tagesschau.de/video/video-1705286.html",
+          "published": "2026-12-22T10:33:44+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+          "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+          "published": "2026-12-22T10:20:33+00:00",
+          "summary": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft."
         },
         {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1705248.html",
-          "published": "2026-12-22T00:54:56+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1705346.html",
+          "published": "2026-12-22T10:03:55+00:00",
           "summary": ""
         },
         {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82848.html",
-          "published": "2026-12-21T23:06:44+00:00",
+          "title": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in Ukraine",
+          "link": "https://www.tagesschau.de/video/video-1705338.html",
+          "published": "2026-12-22T09:54:49+00:00",
           "summary": ""
-        },
-        {
-          "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-          "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
-          "published": "2026-12-21T21:55:27+00:00",
-          "summary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
-          "link": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
-          "published": "2026-12-22T00:23:57+00:00",
-          "summary": "Washington will China von KI‑Chips – und von Maschinen zu deren Herstellung abschneiden. Das trifft auch Europas wertvollsten Konzern ASML und dessen deutschen Partner Zeiss."
+          "title": "Energie: Bund verlängert Jobgarantie für PCK Schwedt",
+          "link": "https://www.handelsblatt.com/politik/deutschland/energie-bund-verlaengert-jobgarantie-fuer-pck-schwedt/100279727.html",
+          "published": "2026-12-22T10:45:42+00:00",
+          "summary": "Russisches Öl fließt nicht mehr zur PCK-Raffinerie, Ersatzlieferungen sichern den Betrieb. Für die Beschäftigten soll es trotz aller Schwierigkeiten erst mal weitergehen."
         },
         {
-          "title": "Nach Maduro-Vorfall: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-          "link": "https://www.handelsblatt.com/politik/international/nach-maduro-vorfall-us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege/100279587.html",
-          "published": "2026-12-21T23:35:55+00:00",
-          "summary": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen."
+          "title": "Wetter extrem: WMO: El Niño-Höhepunkt im Januar",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/wetter-extrem-wmo-el-nino-hoehepunkt-im-januar/100279728.html",
+          "published": "2026-12-22T10:42:08+00:00",
+          "summary": "El Niño hat bisherige Rekorde gebrochen und beeinflusst weltweit Dürren und Niederschläge. Was die WMO für die kommenden Monate erwartet – auch für Nord- und Mitteleuropa."
         },
         {
-          "title": "Nach Maduro-Vorfall: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-          "link": "https://www.handelsblatt.com/politik/international/nach-maduro-vorfall-us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege/100279585.html",
-          "published": "2026-12-21T23:18:49+00:00",
-          "summary": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen. Das Ganze hat eine Vorgeschichte."
+          "title": "Dax aktuell: Dax setzt Gewinnserie fort – und kämpft um 26.000-Punkte-Marke",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-kaempft-um-26.000-punkte-marke/100279658.html",
+          "published": "2026-12-22T10:39:24+00:00",
+          "summary": "Der Dax kann den vierten Tag in Folge Gewinne einfahren. Eine Jahresendrally wird damit wahrscheinlicher. Doch einige Unsicherheiten bleiben auch zum Jahresende bestehen."
         },
         {
-          "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
-          "link": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
-          "published": "2026-12-21T22:21:26+00:00",
-          "summary": "Die Nasa will die Starship-Rakete nutzen, um Astronauten auf den Mond zu befördern, SpaceX hofft sogar auf den Mars. Ein erneuter Testflug zeigt nun erste Erfolge."
+          "title": "Unternehmen: SAP will französischen KI-Spezialisten Pigment übernehmen",
+          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/unternehmen-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html",
+          "published": "2026-12-22T10:33:25+00:00",
+          "summary": "SAP will mit der Übernahme der KI-Firma Pigment die Unternehmensplanung weiterentwickeln. Der Softwarekonzern setzt damit auf schnellere, KI-gestützte Entscheidungen."
         },
         {
-          "title": "Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
-          "published": "2026-12-21T22:20:42+00:00",
-          "summary": "Die Manager bieten Aufhebungsvereinbarungen an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug – und kommt erstmals in einer Pressemitteilung der Commerzbank zu Wort."
+          "title": "Arbeitsmarkt: Was sollten junge Menschen im KI-Zeitalter studieren?",
+          "link": "https://www.handelsblatt.com/karriere/karriere-welche-faecher-junge-menschen-angesichts-des-ki-booms-studieren-koennen/100235558.html",
+          "published": "2026-12-22T10:33:00+00:00",
+          "summary": "Weniger Stellen, viel Frust: Junge Akademiker in den USA und Deutschland müssen sich auf einem unsicheren Jobmarkt behaupten. Mit welchen Fächern sich ihnen die größten Chancen bieten."
         }
       ],
       "error": null
@@ -86,16 +86,16 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Gesetz trifft auch EU-Firmen: US-Kongress beschließt verschärfte Chipexporte nach China",
-          "link": "https://www.n-tv.de/wirtschaft/US-Kongress-beschliesst-verschaerfte-Chipexporte-nach-China-id31670063.html",
-          "published": "2026-12-22T00:54:57+00:00",
-          "summary": "Nach dem Skandal um Nvidia-Chef Huang rückt Chinas Zugang zu KI-Chips aus den USA in den Fokus. Jetzt zieht der US-Kongress Konsequenzen und billigt in seltener Eintracht verschärfte …"
+          "title": "Kaum Angebot für Geringverdiener: Studie: Mietbelastung stabil - aber nur bei Altverträgen",
+          "link": "https://www.n-tv.de/wirtschaft/Studie-Mietbelastung-stabil-aber-nur-bei-Altvertraegen-id31670150.html",
+          "published": "2026-12-22T03:52:52+00:00",
+          "summary": "Sind die Mieten in Deutschland zu hoch? Solange man nicht umzieht, nein, sagen die Wirtschaftsforscher vom IfW. Demnach haben die Einkommen mit den Mieterhöhungen Schritt gehalten. Anders ist die …"
         },
         {
-          "title": "Booster wieder aufgefangen: Starship-Testflug startet vielversprechend",
-          "link": "https://www.n-tv.de/wirtschaft/Starship-Testflug-startet-vielversprechend-id31670032.html",
-          "published": "2026-12-21T22:59:40+00:00",
-          "summary": "Zunächst durchkreuzen technische Probleme und das Wetter die Pläne für den 16. Starship-Testflug. Jetzt startet die Riesenrakete doch noch ins All. Und es gibt einen ersten Erfolg."
+          "title": "Gesetz trifft auch EU-Firmen: US-Kongress beschließt verschärfte Regeln für Chipexporte nach China",
+          "link": "https://www.n-tv.de/wirtschaft/US-Kongress-beschliesst-verschaerfte-Regeln-fuer-Chipexporte-nach-China-id31670063.html",
+          "published": "2026-12-22T00:54:57+00:00",
+          "summary": "Nach dem Skandal um Nvidia-Chef Huang rückt Chinas Zugang zu KI-Chips aus den USA in den Fokus. Jetzt zieht der US-Kongress Konsequenzen und billigt in seltener Eintracht verschärfte …"
         },
         {
           "title": "Wall Street im Plus: Anleger können auf Jahresendrally hoffen",
@@ -190,16 +190,16 @@
           "summary": "Der gefallene Politpopstar aus Österreich hat in Israel eine Firma für Cybersicherheit gegründet. Sie ist drei Milliarden Dollar wert – und passt zu ihm."
         },
         {
-          "title": "Radio: Das sind Deutschlands meistgehörte Radiosender im Ranking 2026",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/ranking-2026-das-sind-deutschlands-meistgehoerte-radiosender/100276258.html",
-          "published": "2026-12-21T17:41:48+00:00",
-          "summary": "Millionen Menschen schalten in Deutschland täglich das Radio ein. Welche Sender die meisten Zuhörer haben und wie viel Umsatz die Branche mit Werbung erwirtschaftet."
+          "title": "Schwacher Konsum: „Deutsche entwickeln eine Notgroschen-Mentalität“",
+          "link": "https://www.wiwo.de/politik/konjunktur/konsumforscher-buerkl-warum-deutsche-2027-auf-sparkurs-gehen/100276026.html",
+          "published": "2026-12-22T10:48:00+00:00",
+          "summary": "Konsumforscher Rolf Bürkl über die Kaufzurückhaltung der Verbraucher – und die wirtschaftspolitischen Ursachen."
         },
         {
-          "title": "EU-Währung: Neue Euro-Scheine: Diese Vögel und Gebäude zieren künftig die Banknoten",
-          "link": "https://www.wiwo.de/politik/europa/neue-euro-scheine-so-sehen-die-kuenftigen-eu-banknoten-aus/100277935.html",
-          "published": "2026-12-21T17:37:34+00:00",
-          "summary": "Die EZB hat den Siegerentwurf für die neuen Scheine der Gemeinschaftswährung vorgestellt. Beethoven, Da Vinci und Curie haben es nicht geschafft."
+          "title": "Amazon-Verteilzentren: So bringt Amazon Pizza und Monopoly in zwei Stunden bis an die Haustür",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/amazon-so-funktioniert-die-neue-blitz-lieferung-von-lebensmitteln/100272080.html",
+          "published": "2026-12-22T10:42:00+00:00",
+          "summary": "Zwei Jahre nach dem Stopp ihres Frischedienstes bietet Amazon wieder frische und gekühlte Lebensmittel an. Warum es mit einem neuen Logistikansatz nun klappen könnte."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
+          "title": "Geschichte des Verbrennungsmotors: Von Otto bis heute",
+          "link": "https://www.ingenieur.de/geschichte-des-verbrennungsmotors-wie-otto-diesel-und-benz-die-welt-veraenderten-f4769b54-ec38-477b-85a2-5fe5cc8636ea/",
+          "published": "2026-12-22T09:30:00+00:00",
+          "summary": "1876 gelang Nicolaus August Otto der Durchbruch mit dem Viertaktmotor. Doch die Geschichte der Verbrennungsmotoren begann viel früher. Wie aus den ersten Gasmotoren die Antriebe für Autos, Schiffe …"
+        },
+        {
+          "title": "43 m fehlen noch: Chinas Rekord-Staudamm hat alle vier Turbinen am Netz",
+          "link": "https://www.ingenieur.de/43-m-fehlen-noch-chinas-rekord-staudamm-hat-alle-vier-turbinen-am-netz-158d29eb-bfbf-470f-aebc-1312ea906918/",
+          "published": "2026-12-22T09:00:00+00:00",
+          "summary": "Der Shuangjiangkou-Damm soll 315 m hoch werden. Alle vier Maschinensätze erzeugen bereits Strom, erreichen ihre Nennleistung jedoch noch nicht."
+        },
+        {
+          "title": "Navigation ohne GPS: Ein Diamant weist Flugzeugen den Weg",
+          "link": "https://www.ingenieur.de/navigation-ohne-gps-ein-diamant-weist-flugzeugen-den-weg-d6f5d65c-93c3-44e7-8580-bfdc5965e91c/",
+          "published": "2026-12-22T07:42:04+00:00",
+          "summary": "Forschende des MIT haben einen Diamant-Quantensensor für die Navigation ohne GPS entwickelt. Er erfasst regionale Unterschiede im Erdmagnetfeld. Flugversuche belegen das Potenzial des Verfahrens, an …"
+        },
+        {
+          "title": "Bewerbungsunterlagen für Ingenieurinnen und Ingenieure: Das gehört in Ihre Bewerbung",
+          "link": "https://www.ingenieur.de/was-gehoert-in-die-bewerbungsmappe-4416b16d-a0f0-43f5-8066-7d300c686e34/",
+          "published": "2026-12-22T07:00:00+00:00",
+          "summary": "So wählen Sie als Ingenieurin oder Ingenieur die passenden Zeugnisse, Zertifikate & Anlagen aus und ordnen Ihre Bewerbungsunterlagen."
+        },
+        {
           "title": "Elektroschlitten statt Rentiere: Warum Santa Claus ein Batterieproblem hätte",
           "link": "https://www.ingenieur.de/elektroschlitten-statt-rentiere-fuer-santa-claus-peta-fordert-aenderungen-von-norad-287898df-e6c5-4ed1-94c7-46a57e48f981/",
           "published": "2026-12-21T15:00:00+00:00",
           "summary": "Peta fordert für Santa Claus einen Elektroschlitten statt Rentiere. Doch Batteriegewicht und Energiebedarf machen die Idee zur technischen Herausforderung."
-        },
-        {
-          "title": "Statt Batteriefabrik: Was auf dem Northvolt-Gelände jetzt entstehen soll",
-          "link": "https://www.ingenieur.de/statt-batteriefabrik-was-auf-dem-northvolt-gelaende-jetzt-entstehen-soll-a9648db0-b15c-473c-b661-1575c0efecd9/",
-          "published": "2026-12-21T14:30:00+00:00",
-          "summary": "110 ha Industriefläche, vorbereitetes Baufeld und vorhandene Strominfrastruktur: Der US-Batteriehersteller Lyten hat den Kaufvertrag für den Northvolt-Standort bei Heide unterzeichnet. Anders als …"
-        },
-        {
-          "title": "Weihnachtsmann im falschen Job: Warum Können allein nicht reicht",
-          "link": "https://www.ingenieur.de/santa-im-falschen-job-warum-skills-allein-nicht-reichen-42fab717-6946-41de-8923-f9a05228a915/",
-          "published": "2026-12-21T14:00:00+00:00",
-          "summary": "Ein Weihnachtsmann scheitert als Jockey. Ein KI-generierter Weihnachtsspot zeigt auf humorvolle Weise, warum fachliche Eignung allein noch keinen guten Job ausmacht. Worauf kommt es bei der …"
-        },
-        {
-          "title": "Elektrische Reflexe: Wie Roboter schneller als die Natur reagieren",
-          "link": "https://www.ingenieur.de/schneller-als-ein-fingerschnips-roboterbein-reagiert-bis-zu-1-000-mal-schneller-als-die-natur-96d5c674-e8d7-489f-a69b-6dc052ce592b/",
-          "published": "2026-12-21T13:00:00+00:00",
-          "summary": "Max-Planck-Forschende haben künstlichen Muskeln elektrische Reflexe verliehen. Damit kann ein Roboterbein seine Steifigkeit und Dämpfung innerhalb von Bruchteilen einer Millisekunde verändern. Was …"
-        },
-        {
-          "title": "Bis zu 160 km/h: Zehn der schnellsten E-Scooter im Vergleich",
-          "link": "https://www.ingenieur.de/bis-zu-160-km-h-zehn-der-schnellsten-e-scooter-im-vergleich-b22bbf3a-82b5-4ffa-bf16-9df809afcfe6/",
-          "published": "2026-12-21T12:30:00+00:00",
-          "summary": "Ein E-Scooter mit 20-Zoll-Rädern, einem Akku von rund 10 kWh und einem Gewicht von 170 kg: Der WEPED Sonic S Dual soll laut Hersteller bis zu etwa 160 km/h erreichen. Was steckt hinter solchen …"
         }
       ],
       "error": null
