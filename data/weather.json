@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:58:42+00:00",
+  "generatedAt": "2026-12-22T18:43:53+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,25 +7,25 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-22T11:45",
-    "temperatur": 6.9,
-    "gefuehlt": 4.3,
-    "luftfeuchte": 87,
+    "zeit": "2026-12-22T19:30",
+    "temperatur": 4.0,
+    "gefuehlt": 1.5,
+    "luftfeuchte": 88,
     "niederschlag": 0.0,
-    "wind": 9.7,
+    "wind": 5.0,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 3,
-      "text": "Bedeckt",
-      "icon": "☁️"
+      "code": 2,
+      "text": "Teils bewölkt",
+      "icon": "⛅"
     }
   },
   "tage": [
     {
       "datum": "2026-12-22",
-      "max": 7.8,
-      "min": 3.4,
+      "max": 8.5,
+      "min": 3.5,
       "regenwahrscheinlichkeit": 5,
       "sonnenaufgang": "2026-12-22T08:32",
       "sonnenuntergang": "2026-12-22T16:16",
@@ -37,21 +37,21 @@
     },
     {
       "datum": "2026-12-23",
-      "max": 7.8,
-      "min": 3.9,
-      "regenwahrscheinlichkeit": 80,
+      "max": 8.0,
+      "min": 4.7,
+      "regenwahrscheinlichkeit": 78,
       "sonnenaufgang": "2026-12-23T08:33",
       "sonnenuntergang": "2026-12-23T16:16",
       "wetter": {
-        "code": 80,
-        "text": "Leichte Schauer",
+        "code": 61,
+        "text": "Leichter Regen",
         "icon": "🌦️"
       }
     },
     {
       "datum": "2026-12-24",
       "max": 10.0,
-      "min": 7.8,
+      "min": 8.0,
       "regenwahrscheinlichkeit": 80,
       "sonnenaufgang": "2026-12-24T08:33",
       "sonnenuntergang": "2026-12-24T16:17",
@@ -63,14 +63,14 @@
     },
     {
       "datum": "2026-12-25",
-      "max": 10.7,
-      "min": 9.3,
-      "regenwahrscheinlichkeit": 38,
+      "max": 11.2,
+      "min": 8.7,
+      "regenwahrscheinlichkeit": 45,
       "sonnenaufgang": "2026-12-25T08:33",
       "sonnenuntergang": "2026-12-25T16:17",
       "wetter": {
-        "code": 51,
-        "text": "Leichter Sprühregen",
+        "code": 61,
+        "text": "Leichter Regen",
         "icon": "🌦️"
       }
     }
