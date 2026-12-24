@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:45:41+00:00",
+  "generatedAt": "2026-12-24T23:53:21+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -9,33 +9,33 @@
       "items": [
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
-          "published": "2026-12-24T19:30:36+00:00",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82850.html",
+          "published": "2026-12-24T22:33:35+00:00",
           "summary": ""
         },
         {
-          "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-          "published": "2026-12-24T19:26:32+00:00",
-          "summary": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls …"
+          "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+          "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+          "published": "2026-12-24T20:11:33+00:00",
+          "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die …"
         },
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82808.html",
-          "published": "2026-12-24T18:46:38+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
+          "published": "2026-12-24T19:53:28+00:00",
           "summary": ""
         },
         {
-          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-          "published": "2026-12-24T18:20:38+00:00",
-          "summary": "Am Freitag ist es fast überall bedeckt, vor allem im Osten regnet es hier und da, an den Alpen weiter ergiebiger Regen."
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706664.html",
+          "published": "2026-12-24T19:50:46+00:00",
+          "summary": ""
         },
         {
-          "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-          "published": "2026-12-24T18:00:35+00:00",
-          "summary": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. …"
+          "title": "Schlammlawinen und Überschwemmungen: Mehrere Länder in Südamerika kämpfen mit Extremwetter",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html",
+          "published": "2026-12-24T19:46:48+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -46,6 +46,18 @@
       "site": "https://www.handelsblatt.com",
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
+        {
+          "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+          "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+          "published": "2026-12-24T23:19:16+00:00",
+          "summary": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden."
+        },
+        {
+          "title": "Christmette im Petersdom: Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+          "link": "https://www.handelsblatt.com/politik/international/christmette-im-petersdom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten/100280164.html",
+          "published": "2026-12-24T22:03:07+00:00",
+          "summary": "Leo XIV. sendet an Weihnachten eine Botschaft der Hoffnung: Auch in schwierigen Zeiten sei Frieden möglich. Jeder Einzelne könne mit Liebe und Mitmenschlichkeit dazu beitragen."
+        },
         {
           "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
           "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
@@ -63,18 +75,6 @@
           "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
           "published": "2026-12-24T15:37:41+00:00",
           "summary": "Nachdem der Dow Jones am Mittwoch über der 50.000-Punkte-Marke schloss, verlief auch der Handel an Heiligabend positiv. Im Fokus steht der Handelsfrieden zwischen China und den USA."
-        },
-        {
-          "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-          "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html",
-          "published": "2026-12-24T15:28:00+00:00",
-          "summary": "Im Ukraine-Krieg soll bis Freitag eine Weihnachts-Waffenruhe halten. Der ukrainische Präsident Selenskyj will eine Verlängerung. Doch der Kreml bremst. Derweil gibt es eine neue humanitäre Aktion."
-        },
-        {
-          "title": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
-          "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
-          "published": "2026-12-24T15:22:41+00:00",
-          "summary": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
+          "link": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
+          "published": "2026-12-24T21:17:32+00:00",
+          "summary": "An der Wall Street endet der verkürzte Handelstag mit Gewinnen. Vor allem die Verlängerung des Stillhalteabkommens zwischen Washington und Peking beflügelt die Kurse. Auch die Ölpreise reagieren auf …"
+        },
         {
           "title": "Konzern kündigt Berufung an: Niederlande verbieten Meta Verkauf von KI-Brillen",
           "link": "https://www.n-tv.de/wirtschaft/Niederlande-verbieten-Meta-Verkauf-von-KI-Brillen-id31678023.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/OpenAI-Chef-Altman-plaediert-fuer-staatliche-KI-Kontrollbehoerde-id31677009.html",
           "published": "2026-12-24T00:51:40+00:00",
           "summary": "Der ChatGPT-Entwickler OpenAI sieht wachsende Risiken bei der KI-Entwicklung. Firmenchef Altman wirbt für eine US-Bundesbehörde. Diese solle festlegen, \"wie smart KI im Vergleich zu Menschen sein …"
-        },
-        {
-          "title": "Handelskonflikt schwelt weiter: USA und China verlängern Zoll-Pause vorerst bis Sommer",
-          "link": "https://www.n-tv.de/wirtschaft/USA-und-China-verlaengern-Zoll-Pause-vorerst-bis-Sommer-id31676989.html",
-          "published": "2026-12-24T00:01:03+00:00",
-          "summary": "Washington und Peking ringen um eine Lösung im Handelsstreit. US-Präsident Trump kündigt nun eine weitere Zollpause an und wendet damit eine Eskalation zu Jahresbeginn ab. Auch eine Ausweitung von …"
         }
       ],
       "error": null
@@ -211,16 +211,16 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
+          "title": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
+          "link": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
+          "published": "2026-12-24T20:48:49+00:00",
+          "summary": "Auf dem Gelände des ehemaligen Athener Flughafens und an der angrenzenden Küste wächst Ellinikon. Griechenlands höchstes Gebäude hat seine endgültige Höhe erreicht, 2027 sollen die ersten …"
+        },
+        {
           "title": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
           "link": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
           "published": "2026-12-24T10:00:00+00:00",
           "summary": "Ägypten will 9240 km² Wüste bewässern. So funktioniert New Delta und deshalb stoßen Kanäle und Pumpstationen an technische Grenzen."
-        },
-        {
-          "title": "Dreimal so groß wie Monaco: Athens neue Luxusstadt Ellinikon hat ein Altlastenproblem",
-          "link": "https://www.ingenieur.de/dreimal-so-gross-wie-monaco-athens-neue-luxusstadt-ellinikon-hat-ein-altlastenproblem-8060e626-2177-4538-b563-7cdab8661f34/",
-          "published": "2026-12-24T09:01:51+00:00",
-          "summary": "Auf dem Gelände des ehemaligen Athener Flughafens und an der angrenzenden Küste wächst Ellinikon. Griechenlands höchstes Gebäude hat seine endgültige Höhe erreicht, 2027 sollen die ersten …"
         },
         {
           "title": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
