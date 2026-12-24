@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:32:57+00:00",
+  "generatedAt": "2026-12-24T04:50:22+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+          "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+          "published": "2026-12-24T04:05:52+00:00",
+          "summary": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Vom 1. Januar an hat sie das Amt zwei Monate lang inne."
+        },
+        {
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706438.html",
+          "published": "2026-12-24T04:04:02+00:00",
+          "summary": ""
+        },
+        {
+          "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+          "published": "2026-12-24T00:57:06+00:00",
+          "summary": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit …"
+        },
+        {
+          "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+          "published": "2026-12-23T23:01:20+00:00",
+          "summary": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu …"
+        },
+        {
           "title": "tagesthemen",
           "link": "https://www.tagesschau.de/tagesthemen/tt-13058.html",
-          "published": "2026-12-23T22:28:42+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-          "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-          "published": "2026-12-23T20:53:25+00:00",
-          "summary": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende …"
-        },
-        {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82768.html",
-          "published": "2026-12-23T20:04:02+00:00",
-          "summary": ""
-        },
-        {
-          "title": "US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten Eisenkot",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706348.html",
-          "published": "2026-12-23T19:44:52+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Russland attackiert erneut die Ukraine vor geplanter Waffenruhe über die Feiertage",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706350.html",
-          "published": "2026-12-23T19:44:50+00:00",
+          "published": "2026-12-23T22:53:00+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
-          "published": "2026-12-24T21:16:00+00:00",
-          "summary": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Finnische Luftwaffe schießt mutmaßliche Drohne ab +++ Der Newsblog."
+          "title": "Psychologin gibt Tipps: Selbstständiges Business: Was bei Existenzangst hilft",
+          "link": "https://www.handelsblatt.com/politik/deutschland/psychologin-gibt-tipps-selbststaendiges-business-was-bei-existenzangst-hilft/100280101.html",
+          "published": "2026-12-24T04:07:04+00:00",
+          "summary": "Schlaflose Nächte, Grübelschleifen und Scham: Die Sorge um das eigene Unternehmen kann enorm belasten. Wie Selbstständige wieder klarer auf ihre Lage blicken und handlungsfähig bleiben können."
         },
         {
-          "title": "+++ Newsblog USA +++: Trump will Rotkreuz-Zentrale in Weißes Haus eingliedern",
-          "link": "https://www.handelsblatt.com/politik/international/usa-trump-will-rotkreuz-zentrale-in-weisses-haus-eingliedern/29669594.html",
-          "published": "2026-12-24T20:30:00+00:00",
-          "summary": "US-Richter stoppt vorläufig Abschiebungen somalischer Flüchtlinge +++ US-Marine tötet zwei Menschen in der Karibik +++ China erwägt im Chipstreit mit USA offenbar Exportverbot für Seltene Erden +++ …"
+          "title": "Athener Riviera: Mini-Dubai am Meer? Athens Mega-Projekt kostet Milliarden",
+          "link": "https://www.handelsblatt.com/politik/deutschland/athener-riviera-mini-dubai-am-meer-athens-mega-projekt-kostet-milliarden/100280096.html",
+          "published": "2026-12-24T04:00:32+00:00",
+          "summary": "Auf dem Gelände des ehemaligen Flughafens der griechischen Hauptstadt wächst eines der größten Stadtentwicklungsprojekte Europas. „The Ellinikon“ protzt mit Superlativen. Aber es gibt Sorgen."
         },
         {
-          "title": "+++ Geschäftszahlen +++: Jenoptik verkauft Tochter Hommel Etamic und passt Prognose an",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-jenoptik-verkauft-tochter-hommel-etamic-und-passt-prognose-an/24098412.html",
-          "published": "2026-12-24T20:24:00+00:00",
-          "summary": "Abschreibung auf Valentino frisst Kering-Gewinn auf +++ Micron übertrifft Umsatzerwartungen – aber Aktie fällt nach Warnungen +++ Der Newsblog."
+          "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
+          "link": "https://www.handelsblatt.com/politik/deutschland/zivilgesellschaft-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu/100280095.html",
+          "published": "2026-12-24T04:00:07+00:00",
+          "summary": "Das Bundesprogramm hat 2027 weniger Geld zur Verfügung und wird in Teilen neu aufgestellt. Dafür steckt Bundesfamilienministerin Prien viel Kritik ein. Sie selbst sieht sich auf dem richtigen Weg."
         },
         {
-          "title": "Frieden unterm Weihnachtsbaum?: Bamf zieht „Spickzettel“ für Migrationsdiskussionen zurück",
-          "link": "https://www.handelsblatt.com/politik/deutschland/frieden-unterm-weihnachtsbaum-bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck/100280066.html",
-          "published": "2026-12-23T22:09:27+00:00",
-          "summary": "Politische Debatten können an den Weihnachtstagen für Ärger unter Baum sorgen. Das Flüchtlingsbundesamt gibt Tipps - und zieht sie bald darauf wieder zurück."
+          "title": "Made in Berlin: Ihr fragt, wir antworten – die Weihnachtsfolge Made in Berlin",
+          "link": "https://www.handelsblatt.com/audio/made-in-berlin-podcast/ihr-fragt-wir-antworten-die-weihnachtsfolge-made-in-berlin/100280093.html",
+          "published": "2026-12-24T04:00:00+00:00",
+          "summary": "Kapitalmarktunion, Sondervermögen, steigende Benzinpreise: 2026 war ein bewegtes Jahr. In dieser Sonderfolge geben Josefine Fokuhl und Martin Greive Antworten auf die drängendsten Fragen der …"
         },
         {
-          "title": "Zollstreit: Trump: Handelsstreit-Pause mit China sechs Monate verlängert",
-          "link": "https://www.handelsblatt.com/politik/deutschland/zollstreit-trump-handelsstreit-pause-mit-china-sechs-monate-verlaengert/100280065.html",
-          "published": "2026-12-23T22:07:20+00:00",
-          "summary": ""
+          "title": "Energiekosten: DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen",
+          "link": "https://www.handelsblatt.com/politik/deutschland/energiekosten-dihk-hohe-energiekosten-sorgen-fuer-produktionsverlagerungen/100280090.html",
+          "published": "2026-12-24T03:30:07+00:00",
+          "summary": "Zum Ende des Jahres scheint es in der Wirtschaft keinen Stimmungsumschwung zu geben. Ein Grund sind die weiterhin hohen Energiekosten."
         }
       ],
       "error": null
@@ -85,6 +85,18 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "KI teils \"schlauer als Menschen\": OpenAI-Chef Altman plädiert für staatliche KI-Kontrollbehörde",
+          "link": "https://www.n-tv.de/wirtschaft/OpenAI-Chef-Altman-plaediert-fuer-staatliche-KI-Kontrollbehoerde-id31677009.html",
+          "published": "2026-12-24T00:51:40+00:00",
+          "summary": "Der ChatGPT-Entwickler OpenAI sieht wachsende Risiken bei der KI-Entwicklung. Firmenchef Sam Altman wirbt für eine US-Bundesbehörde. Diese solle festlegen, \"wie smart KI im Vergleich zu Menschen sein …"
+        },
+        {
+          "title": "Handelskonflikt schwelt weiter: USA und China verlängern Zoll-Pause vorerst bis Sommer",
+          "link": "https://www.n-tv.de/wirtschaft/USA-und-China-verlaengern-Zoll-Pause-vorerst-bis-Sommer-id31676989.html",
+          "published": "2026-12-24T00:01:03+00:00",
+          "summary": "Washington und Peking ringen um eine Lösung im Handelsstreit. US-Präsident Trump kündigt nun eine weitere Zollpause an und wendet damit eine Eskalation zu Jahresbeginn ab. Auch eine Ausweitung von …"
+        },
         {
           "title": "US-Teuerungsrate bleibt hoch: Ölpreisrutsch beflügelt die Wall Street vor Weihnachten",
           "link": "https://www.n-tv.de/wirtschaft/Oelpreisrutsch-befluegelt-die-Wall-Street-vor-Weihnachten-id31676851.html",
@@ -102,18 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Kreml-raeumt-Einbruch-bei-Oel-Foerderung-ein-id31676337.html",
           "published": "2026-12-23T17:15:54+00:00",
           "summary": "Die ständigen ukrainischen Angriffe zeigen offenbar Wirkung: Die russische Öl-Förderung ist im laufenden Jahr völlig zurückgegangen. Der Kreml versucht, das mit ungeplanten Wartungsarbeiten zu …"
-        },
-        {
-          "title": "Absturz statt weiterer Rekordjagd: Experten lagen beim Goldpreis 2026 um mehrere Tausend Dollar daneben",
-          "link": "https://www.n-tv.de/wirtschaft/Experten-lagen-beim-Goldpreis-2026-um-mehrere-Tausend-Dollar-daneben-id31675754.html",
-          "published": "2026-12-23T14:00:39+00:00",
-          "summary": "Statt neue Rekorde zu erreichen, steuert Gold auf das schwächste Jahr seit 2013 zu. Während viele Experten mit ihren Prognosen völlig falschlagen, kam ausgerechnet aus der Goldbranche selbst eine …"
-        },
-        {
-          "title": "\"Begehrte Trophy-Immobilie\": Gesellschafter stimmen für Verkauf des Luxushotels Adlon",
-          "link": "https://www.n-tv.de/wirtschaft/Gesellschafter-stimmen-fuer-Verkauf-des-Luxushotels-Adlon-id31675617.html",
-          "published": "2026-12-23T13:49:00+00:00",
-          "summary": "Ein erster Anlauf scheitert, nun ist der Weg frei für den Verkauf des Adlon in Berlin. Eine Mehrheit der Gesellschafter stimmt dafür. Betrieben wird es heute von der Luxushotelgruppe Kempinski. Der …"
         }
       ],
       "error": null
@@ -172,6 +172,24 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Wohnungsbau: „Langfristig müssen wir weniger bauen – und vor allem flexibler“",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
+          "published": "2026-12-24T03:17:00+00:00",
+          "summary": "Bau-Flaute, Kosten, neue Gesetze: Wie Ifo-Immobilienexperte Ludwig Dorffmeister die Zukunft des Wohnungsbaus einschätzt. Ein professioneller Blick in die Glaskugel."
+        },
+        {
+          "title": "Zim Aircraft Seating: Wiedergeburt als Weltkonzern",
+          "link": "https://www.wiwo.de/unternehmen/industrie/zim-aircraft-seating-wie-der-flugsitzbauer-die-pleite-ueberwand/100279404.html",
+          "published": "2026-12-24T03:16:00+00:00",
+          "summary": "Sechs Jahre nach der Insolvenz gilt das Flugsitz-Start-up Zim als Vorreiter – dank eines Finanzinvestors, Glück beim Produkt und dem Kauf eines chinesischen Wettbewerbers."
+        },
+        {
+          "title": "Adler Group: Und welche Adler-Bauruine steht in Ihrer Stadt?",
+          "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-und-welche-adler-bauruine-steht-in-ihrer-stadt/100278347.html",
+          "published": "2026-12-24T03:11:00+00:00",
+          "summary": "Vom einstigen Milliardenportfolio der Adler-Immobiliengruppe bleiben unfertige Projekte in wohl jeder deutschen Metropole. Adler will einige loswerden."
+        },
+        {
           "title": "Farina: „Man will nicht die Generation sein, in der alles schiefgeht“",
           "link": "https://www.wiwo.de/unternehmen/handel/louise-farina-wie-fuehrt-man-einen-ueber-300-jahre-alten-parfuemhersteller/100270702.html",
           "published": "2026-12-23T19:13:00+00:00",
@@ -182,24 +200,6 @@
           "link": "https://www.wiwo.de/unternehmen/auto/ein-jahr-e-auto-praemie-warum-rentner-und-chinas-hersteller-profitieren/100272439.html",
           "published": "2026-12-23T18:02:00+00:00",
           "summary": "Seit einem Jahr gibt es die E-Auto-Prämie. Wieso jetzt Rentner Stromer kaufen, chinesische Hersteller profitieren – und was der Zuschuss auf dem Automarkt sonst noch verändert hat."
-        },
-        {
-          "title": "SAP-Aktie: Die wilde KI-Achterbahnfahrt von SAP geht weiter",
-          "link": "https://www.wiwo.de/unternehmen/it/sap-aktie-kursrally-ki-strategie-und-10.000-stellen-weniger/100271167.html",
-          "published": "2026-12-23T15:18:00+00:00",
-          "summary": "Vom Kurseinbruch im Januar bis zum Anheben der Prognose Ende Oktober – der Ritt von SAP auf der KI-Welle ist noch lange nicht vorbei. Dafür sorgen auch die jüngsten, milliardenschweren Übernahmepläne"
-        },
-        {
-          "title": "Drohnen-Start-up: Florian Seibel zieht sich als Co-Chef von Quantum Systems zurück",
-          "link": "https://www.wiwo.de/unternehmen/it/drohnen-start-up-florian-seibel-zieht-sich-als-co-chef-von-quantum-systems-zurueck/100280024.html",
-          "published": "2026-12-23T15:11:59+00:00",
-          "summary": "lorian Seibel gibt die Führung von Quantum Systems ab: Sven Kruck übernimmt zum 1. Januar als alleiniger Chef, Seibel wechselt an die Board-Spitze."
-        },
-        {
-          "title": "BörsenTag: Diese Aktie profitiert vom Handelsstreit zwischen den USA und China",
-          "link": "https://www.wiwo.de/finanzen/boerse/mp-materials-aktie-profiteur-im-handelsstreit-um-seltene-erden/100279952.html",
-          "published": "2026-12-23T14:59:47+00:00",
-          "summary": "Die USA erschweren Exporte von KI-Chips, Chinas Regierung will sich dagegen wehren. Für Anleger bieten sich dadurch neue Chancen."
         }
       ],
       "error": null
