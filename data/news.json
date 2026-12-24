@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:12:52+00:00",
+  "generatedAt": "2026-12-24T19:45:41+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -9,33 +9,33 @@
       "items": [
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82804.html",
-          "published": "2026-12-24T13:07:57+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
+          "published": "2026-12-24T19:30:36+00:00",
           "summary": ""
         },
         {
-          "title": "Weihnachtsfeierlichkeiten für Bedürftige",
-          "link": "https://www.tagesschau.de/video/video-1706560.html",
-          "published": "2026-12-24T13:05:49+00:00",
+          "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+          "published": "2026-12-24T19:26:32+00:00",
+          "summary": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls …"
+        },
+        {
+          "title": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82808.html",
+          "published": "2026-12-24T18:46:38+00:00",
           "summary": ""
         },
         {
-          "title": "Laut Einzelhandelsverband enttäuschendes Weihnachtsgeschäft für viele Händler",
-          "link": "https://www.tagesschau.de/video/video-1706558.html",
-          "published": "2026-12-24T13:02:33+00:00",
-          "summary": ""
+          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+          "published": "2026-12-24T18:20:38+00:00",
+          "summary": "Am Freitag ist es fast überall bedeckt, vor allem im Osten regnet es hier und da, an den Alpen weiter ergiebiger Regen."
         },
         {
-          "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-          "published": "2026-12-24T13:02:08+00:00",
-          "summary": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen …"
-        },
-        {
-          "title": "Schneemassen und Starkregen führen zu Reisechaos in den USA",
-          "link": "https://www.tagesschau.de/video/video-1706548.html",
-          "published": "2026-12-24T12:30:31+00:00",
-          "summary": ""
+          "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+          "published": "2026-12-24T18:00:35+00:00",
+          "summary": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-          "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
-          "published": "2026-12-24T13:08:00+00:00",
-          "summary": "Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Der Newsblog."
+          "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
+          "published": "2026-12-24T16:57:39+00:00",
+          "summary": "In der Versicherungsbranche sind die Vorsteuergewinne seit 2005 langsamer gewachsen als die Prämieneinnahmen. Künstliche Intelligenz könnte das ändern."
         },
         {
-          "title": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
-          "published": "2026-12-24T12:45:00+00:00",
-          "summary": "Selenskyj: Waffenruhe hält weitgehend +++ Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Der Newsblog."
+          "title": "Deep Read: Weihnachten in der heiligen Stadt – Bethlehem wartet seit vier Jahren auf seine Touristen",
+          "link": "https://www.handelsblatt.com/politik/international/westjordanland-bethlehem-wartet-seit-vier-weihnachten-auf-seine-touristen/100278085.html",
+          "published": "2026-12-24T16:13:18+00:00",
+          "summary": "Seit 2023 bleiben die Touristen am Geburtsort Jesu aus. Hotels stehen leer, Reiseveranstalter kämpfen ums Überleben. Doch die Unternehmer geben die Hoffnung nicht auf."
         },
         {
-          "title": "Die Welt in Bildern: Blickfang",
-          "link": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-          "published": "2026-12-24T12:37:00+00:00",
-          "summary": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
+          "title": "Dow, S&P 500, Nasdaq: Weihnachts-Rally an der Wall Street – US-Märkte schließen im Plus",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
+          "published": "2026-12-24T15:37:41+00:00",
+          "summary": "Nachdem der Dow Jones am Mittwoch über der 50.000-Punkte-Marke schloss, verlief auch der Handel an Heiligabend positiv. Im Fokus steht der Handelsfrieden zwischen China und den USA."
         },
         {
           "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
           "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html",
-          "published": "2026-12-24T12:04:56+00:00",
+          "published": "2026-12-24T15:28:00+00:00",
           "summary": "Im Ukraine-Krieg soll bis Freitag eine Weihnachts-Waffenruhe halten. Der ukrainische Präsident Selenskyj will eine Verlängerung. Doch der Kreml bremst. Derweil gibt es eine neue humanitäre Aktion."
         },
         {
-          "title": "China: Pop Mart muss jetzt beweisen, dass es mehr kann als Labubu",
-          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/china-pop-mart-muss-jetzt-beweisen-dass-es-mehr-kann-als-labubu/100274387.html",
-          "published": "2026-12-24T11:55:56+00:00",
-          "summary": "Labubu hat Pop Mart weltweit bekannt gemacht, doch der Boom um die Plüschfigur ist vorbei. Das chinesische Unternehmen expandiert trotzdem weiter – Experten sind skeptisch."
+          "title": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
+          "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
+          "published": "2026-12-24T15:22:41+00:00",
+          "summary": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Konzern kündigt Berufung an: Niederlande verbieten Meta Verkauf von KI-Brillen",
+          "link": "https://www.n-tv.de/wirtschaft/Niederlande-verbieten-Meta-Verkauf-von-KI-Brillen-id31678023.html",
+          "published": "2026-12-24T15:37:08+00:00",
+          "summary": "Heimliche Videos mitten im Alltag: Für Verbraucherschützer sind Metas Ki-Brillen eine Zumutung. Ein Gericht in Amsterdam folgt ihrer Argumentation und verhängt ein Verkaufsverbot in den Niederlanden. …"
+        },
         {
           "title": "\"Buy now, pay later\" : Wie Inkasso-Fintechs mit kleinen Schulden Millionen verdienen",
           "link": "https://www.n-tv.de/wirtschaft/Online-Schulden-mischen-den-Inkasso-Markt-auf-id31661747.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/USA-und-China-verlaengern-Zoll-Pause-vorerst-bis-Sommer-id31676989.html",
           "published": "2026-12-24T00:01:03+00:00",
           "summary": "Washington und Peking ringen um eine Lösung im Handelsstreit. US-Präsident Trump kündigt nun eine weitere Zollpause an und wendet damit eine Eskalation zu Jahresbeginn ab. Auch eine Ausweitung von …"
-        },
-        {
-          "title": "US-Teuerungsrate bleibt hoch: Ölpreisrutsch und Chip-Werte beflügeln die Wall Street vor Weihnachten",
-          "link": "https://www.n-tv.de/wirtschaft/Oelpreisrutsch-und-Chip-Werte-befluegeln-die-Wall-Street-vor-Weihnachten-id31676851.html",
-          "published": "2026-12-23T21:42:03+00:00",
-          "summary": "Chip-Nachrichten und ein sinkender Ölpreis bewegen die US-Märkte. Dow, S&P 500 und Nasdaq schließen leicht im Plus. Doch im Hintergrund stellen die Anleger Vermutungen auf, wie es angesichts der …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Karriere und Beziehungen: Wie Manager beim Dating heimlich swipen – und was ihnen dabei hilft",
-          "link": "https://www.wiwo.de/erfolg/management/karriere-so-finden-auch-menschen-mit-vollem-kalender-eine-beziehung/100231276.html",
-          "published": "2026-12-24T12:55:00+00:00",
-          "summary": "Wenig Zeit, aber bitte viel Diskretion: Die Partnersuche ist für Männer und Frauen in ­Chefetagen besonders schwer. Wie lässt sie sich meistern?"
+          "title": "Wohnungsbau: „Langfristig müssen wir weniger bauen – und vor allem flexibler“",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
+          "published": "2026-12-24T14:50:00+00:00",
+          "summary": "Bau-Flaute, Kosten, neue Gesetze: Wie Ifo-Immobilienexperte Ludwig Dorffmeister die Zukunft des Wohnungsbaus einschätzt. Ein professioneller Blick in die Glaskugel."
         },
         {
-          "title": "Smart Glasses: Gericht verbietet Verkauf von Meta-KI-Brillen in den Niederlanden",
-          "link": "https://www.wiwo.de/technologie/digitale-welt/smart-glasses-gericht-verbietet-verkauf-von-meta-ki-brillen-in-den-niederlanden/100280144.html",
-          "published": "2026-12-24T12:53:00+00:00",
-          "summary": "Die Smart Glasses von Meta sehen gewöhnlichen Brillen zum Verwechseln ähnlich und können unauffällig filmen. Ein Gericht sieht darin eine Gefahr für die Privatsphäre."
+          "title": "Vermietung: Wann ist es attraktiv, wenn meine Kinder eine Immobilie kaufen?",
+          "link": "https://www.wiwo.de/finanzen/steuern-recht/kinder-ins-grundbuch-eintragen-das-sind-die-steuervorteile-und-risiken/100216735.html",
+          "published": "2026-12-24T14:50:00+00:00",
+          "summary": "Unser Leser erwägt bei einem Hauskauf, seine Kleinkinder ins Grundbuch eintragen zu lassen, um Steuervorteile zu nutzen. Ist das sinnvoll?"
         },
         {
-          "title": "Rentenversicherung: Wirtschaftsweise Schnitzer findet Hausverkauf im Pflegefall zumutbar",
-          "link": "https://www.wiwo.de/politik/deutschland/rentenversicherung-wirtschaftsweise-schnitzer-findet-hausverkauf-im-pflegefall-zumutbar/100280142.html",
-          "published": "2026-12-24T12:09:10+00:00",
-          "summary": "Wenn Pflegekosten das Vermögen aufzehren, kann auch das Eigenheim betroffen sein. Es sei nicht die Aufgabe des Staates, eine Erbschaft zu schützen, sagt Monika Schnitzer."
+          "title": "Änderung ab 2027: Wie arbeitende Rentner sich Krankengeld-Ansprüche sichern können",
+          "link": "https://www.wiwo.de/finanzen/vorsorge/krankengeld-fuer-arbeitende-rentner-wie-sie-den-anspruch-ab-2027-sichern/100278879.html",
+          "published": "2026-12-24T14:39:00+00:00",
+          "summary": "Zum Jahreswechsel ändert sich eine Regel: Rentner, die weiterarbeiten, können ihren Anspruch auf Krankengeld verlieren. Das aber lässt sich ändern – und zwar so."
         },
         {
-          "title": "Gehaltsreport 2026: Über 130.000 Euro mittleres Grundgehalt – in dieser Branche sind Informatiker weiter Topverdiener",
-          "link": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
-          "published": "2026-12-24T11:30:00+00:00",
-          "summary": "Künstliche Intelligenz verändert den Arbeitsmarkt radikal – besonders in der IT. In diesen Branchen winken trotzdem noch Spitzengehälter."
+          "title": "Führungskompetenz: Welche Eigenschaften sich Chefs dringend abgewöhnen sollten",
+          "link": "https://www.wiwo.de/erfolg/management/fuehrungskompetenz-welche-fehler-chefs-sich-dringend-abgewoehnen-sollten/100277095.html",
+          "published": "2026-12-24T14:32:00+00:00",
+          "summary": "Maximal beschäftigt, aber wenig geschafft: Dieses Gefühl kennen viele Führungskräfte. Helfen könnten ein paar Kniffe, die zunächst kontraproduktiv wirken."
         },
         {
-          "title": "Louis Roederer: „Das Schönste ist: Wir haben Zeit“",
-          "link": "https://www.wiwo.de/leben/louis-roederer-champagner-chef-ueber-cristal-und-klimawandel/100278918.html",
-          "published": "2026-12-24T10:31:56+00:00",
-          "summary": "Frédéric Rouzaud ist Chef des Champagnerhauses Louis Roederer. Ein Gespräch über das Erbe von sieben Generationen, die Sonnenseiten des Klimawandels – und die Frage, warum er nie allein Champagner …"
+          "title": "Weihnachtsgespräch: „Wir Deutschen sind beim Thema Zusammenhalt besser als unser Ruf“",
+          "link": "https://www.wiwo.de/politik/deutschland/ekd-chefin-kirsten-fehrs-im-interview-waffen-fuer-die-ukraine-sind-legitim/100272353.html",
+          "published": "2026-12-24T14:30:00+00:00",
+          "summary": "Die Vorsitzende der Evangelischen Kirche in Deutschland, Kirsten Fehrs, spricht über die Sehnsucht nach Frieden, warum Streit darüber wichtig ist – und was Nächstenliebe für die Ukraine ganz konkret …"
         }
       ],
       "error": null
