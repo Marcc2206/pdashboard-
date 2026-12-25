@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:53:21+00:00",
+  "generatedAt": "2026-12-25T04:35:42+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706674.html",
+          "published": "2026-12-25T04:12:04+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+          "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+          "published": "2026-12-25T04:05:58+00:00",
+          "summary": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm."
+        },
+        {
+          "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+          "link": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+          "published": "2026-12-25T01:00:15+00:00",
+          "summary": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano."
+        },
+        {
+          "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+          "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+          "published": "2026-12-25T00:40:22+00:00",
+          "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand …"
+        },
+        {
           "title": "tagesschau",
           "link": "https://www.tagesschau.de/tagesschau/ts-82850.html",
           "published": "2026-12-24T22:33:35+00:00",
-          "summary": ""
-        },
-        {
-          "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-          "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-          "published": "2026-12-24T20:11:33+00:00",
-          "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die …"
-        },
-        {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
-          "published": "2026-12-24T19:53:28+00:00",
-          "summary": ""
-        },
-        {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706664.html",
-          "published": "2026-12-24T19:50:46+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Schlammlawinen und Überschwemmungen: Mehrere Länder in Südamerika kämpfen mit Extremwetter",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html",
-          "published": "2026-12-24T19:46:48+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-          "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
-          "published": "2026-12-24T23:19:16+00:00",
-          "summary": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden."
+          "title": "Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?",
+          "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognosen-rocklaenge-oder-high-heels-als-anzeichen-der-wirtschaftslage/100280195.html",
+          "published": "2026-12-25T04:15:06+00:00",
+          "summary": "Männerunterwäsche, High Heels oder die Längen von Röcken: Einige eher ungewöhnliche Anzeichen sollen angeblich die Wirtschaftsentwicklung vorhersagen. Was Expertinnen und Experten dazu sagen."
         },
         {
-          "title": "Christmette im Petersdom: Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
-          "link": "https://www.handelsblatt.com/politik/international/christmette-im-petersdom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten/100280164.html",
-          "published": "2026-12-24T22:03:07+00:00",
-          "summary": "Leo XIV. sendet an Weihnachten eine Botschaft der Hoffnung: Auch in schwierigen Zeiten sei Frieden möglich. Jeder Einzelne könne mit Liebe und Mitmenschlichkeit dazu beitragen."
+          "title": "Tages- und Festgeld: Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
+          "link": "https://www.handelsblatt.com/politik/deutschland/tages-und-festgeld-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer/100280193.html",
+          "published": "2026-12-25T04:00:23+00:00",
+          "summary": "Sparer profitieren von den drei Zinserhöhungen der EZB im Jahr 2026. Der harte Wettbewerb um Kunden sorgt für immer neue Angebote. Experten warnen jedoch vor unseriösen Anbietern."
         },
         {
-          "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
-          "published": "2026-12-24T16:57:39+00:00",
-          "summary": "In der Versicherungsbranche sind die Vorsteuergewinne seit 2005 langsamer gewachsen als die Prämieneinnahmen. Künstliche Intelligenz könnte das ändern."
+          "title": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine/100280183.html",
+          "published": "2026-12-25T03:57:11+00:00",
+          "summary": "Putin und Selenskyj sprachen gestern von einer weitgehend ruhigen Lage. Einzelne Verstöße gegen die Feuerpause an Weihnachten habe es dennoch gegeben. Auch diese Nacht gibt es Warnungen."
         },
         {
-          "title": "Deep Read: Weihnachten in der heiligen Stadt – Bethlehem wartet seit vier Jahren auf seine Touristen",
-          "link": "https://www.handelsblatt.com/politik/international/westjordanland-bethlehem-wartet-seit-vier-weihnachten-auf-seine-touristen/100278085.html",
-          "published": "2026-12-24T16:13:18+00:00",
-          "summary": "Seit 2023 bleiben die Touristen am Geburtsort Jesu aus. Hotels stehen leer, Reiseveranstalter kämpfen ums Überleben. Doch die Unternehmer geben die Hoffnung nicht auf."
+          "title": "Mobilität: Warum Menschen in Deutschland E-Autos kaufen - oder nicht",
+          "link": "https://www.handelsblatt.com/politik/deutschland/mobilitaet-warum-menschen-in-deutschland-e-autos-kaufen-oder-nicht/100280192.html",
+          "published": "2026-12-25T03:55:04+00:00",
+          "summary": "Eine Befragung im Auftrag von Deloitte zeigt die Beweggründe. Ganz vorne liegen ein aktuelles und ein zeitloses Argument. Die staatliche Förderung schafft es nicht aufs Treppchen."
         },
         {
-          "title": "Dow, S&P 500, Nasdaq: Weihnachts-Rally an der Wall Street – US-Märkte schließen im Plus",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
-          "published": "2026-12-24T15:37:41+00:00",
-          "summary": "Nachdem der Dow Jones am Mittwoch über der 50.000-Punkte-Marke schloss, verlief auch der Handel an Heiligabend positiv. Im Fokus steht der Handelsfrieden zwischen China und den USA."
+          "title": "Passt der Job noch?: Beruflich Bilanz ziehen: Mit sieben Fragen 2027 durchstarten",
+          "link": "https://www.handelsblatt.com/politik/deutschland/passt-der-job-noch-beruflich-bilanz-ziehen-mit-sieben-fragen-2027-durchstarten/100280184.html",
+          "published": "2026-12-25T03:12:05+00:00",
+          "summary": "Noch zufrieden im Job – oder nur daran gewöhnt? Zum Jahreswechsel bietet es sich an, die eigene berufliche Entwicklung genauer zu prüfen. Diese Fragen bringen Klarheit für den nächsten Schritt."
         }
       ],
       "error": null
@@ -172,6 +172,12 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Wirtschaft von oben: Auch Tech-Milliardäre haben Ärger mit Handwerkern",
+          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/villen-der-tech-milliardaere-so-wohnen-elon-musk-sam-altman-und-jensen-huang/100279031.html",
+          "published": "2026-12-25T03:00:00+00:00",
+          "summary": "Tech-Bros wie Jensen Huang, Sam Altman, Dario Amodei und Elon Musk sind die Könige des KI-Booms. Satellitenbilder zeigen, ob sie auch wie Monarchen wohnen. Wirtschaft von oben ist eine Kooperation …"
+        },
+        {
           "title": "Wohnungsbau: „Langfristig müssen wir weniger bauen – und vor allem flexibler“",
           "link": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
           "published": "2026-12-24T14:50:00+00:00",
@@ -194,12 +200,6 @@
           "link": "https://www.wiwo.de/erfolg/management/fuehrungskompetenz-welche-fehler-chefs-sich-dringend-abgewoehnen-sollten/100277095.html",
           "published": "2026-12-24T14:32:00+00:00",
           "summary": "Maximal beschäftigt, aber wenig geschafft: Dieses Gefühl kennen viele Führungskräfte. Helfen könnten ein paar Kniffe, die zunächst kontraproduktiv wirken."
-        },
-        {
-          "title": "Weihnachtsgespräch: „Wir Deutschen sind beim Thema Zusammenhalt besser als unser Ruf“",
-          "link": "https://www.wiwo.de/politik/deutschland/ekd-chefin-kirsten-fehrs-im-interview-waffen-fuer-die-ukraine-sind-legitim/100272353.html",
-          "published": "2026-12-24T14:30:00+00:00",
-          "summary": "Die Vorsitzende der Evangelischen Kirche in Deutschland, Kirsten Fehrs, spricht über die Sehnsucht nach Frieden, warum Streit darüber wichtig ist – und was Nächstenliebe für die Ukraine ganz konkret …"
         }
       ],
       "error": null
