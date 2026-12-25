@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:32:46+00:00",
+  "generatedAt": "2026-12-25T23:40:59+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -9,33 +9,33 @@
       "items": [
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82744.html",
-          "published": "2026-12-25T19:27:01+00:00",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82746.html",
+          "published": "2026-12-25T22:36:09+00:00",
           "summary": ""
         },
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706868.html",
-          "published": "2026-12-25T19:24:46+00:00",
+          "title": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf TS2315 Kornmeier Weihnachtsansprache_SEG.mxf",
+          "link": "https://www.tagesschau.de/video/video-1706906.html",
+          "published": "2026-12-25T22:31:28+00:00",
           "summary": ""
         },
         {
-          "title": "EU: Sorgenvoller Blick auf viele Wahlen",
-          "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-          "published": "2026-12-25T19:21:23+00:00",
-          "summary": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten …"
+          "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+          "published": "2026-12-25T21:40:36+00:00",
+          "summary": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne …"
         },
         {
-          "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-          "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-          "published": "2026-12-25T18:41:30+00:00",
-          "summary": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz …"
+          "title": "tagesschau mit Gebärdensprache",
+          "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12446.html",
+          "published": "2026-12-25T20:15:19+00:00",
+          "summary": ""
         },
         {
-          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-          "published": "2026-12-25T18:23:38+00:00",
-          "summary": "Am Samstag ist es tagsüber meist bedeckt oder neblig-trüb, dabei oft trocken. In der Mitte hier und da Sonne, im Süden häufige Sonne, im Nordwesten ist es windig."
+          "title": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
+          "link": "https://www.tagesschau.de/video/video-1706892.html",
+          "published": "2026-12-25T19:31:13+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -47,6 +47,24 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
+          "title": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet/100280260.html",
+          "published": "2026-12-25T22:37:10+00:00",
+          "summary": "Die zweitägige Weihnachts-Waffenruhe brachte dem ukrainischen Hinterland relative Ruhe. Rund eine Stunde nach ihrem Ende meldet Kiew Angriffe mit ballistischen Raketen."
+        },
+        {
+          "title": "Machtkampf: Eisenkot will Netanjahu regelmäßig treffen",
+          "link": "https://www.handelsblatt.com/politik/international/machtkampf-eisenkot-will-netanjahu-regelmaessig-treffen/100280233.html",
+          "published": "2026-12-25T22:13:08+00:00",
+          "summary": "Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft."
+        },
+        {
+          "title": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachts-waffenruhe-in-der-ukraine-beendet/100280183.html",
+          "published": "2026-12-25T21:30:14+00:00",
+          "summary": "Russische und ukrainische Militärs haben die Weihnachts-Waffenruhe weitgehend respektiert. Mit dem Ende der Feuerpause sind wieder neue Angriffe zu erwarten."
+        },
+        {
           "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
           "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
           "published": "2026-12-25T15:00:24+00:00",
@@ -57,24 +75,6 @@
           "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
           "published": "2026-12-25T14:56:55+00:00",
           "summary": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an."
-        },
-        {
-          "title": "Zwischenfall am Mittwoch: Finnland schießt russische Rakete ab - Nato reagiert",
-          "link": "https://www.handelsblatt.com/politik/international/zwischenfall-am-mittwoch-finnland-schiesst-russische-rakete-ab-nato-reagiert/100280241.html",
-          "published": "2026-12-25T14:06:30+00:00",
-          "summary": "Das über Finnland abgeschossene Flugobjekt war mutmaßlich ein russischer Marschflugkörper. Der neue Ermittlungsstand ruft die Nato-Bündnispartner auf den Plan."
-        },
-        {
-          "title": "Bundeswehr: Bis zu 1000 Verwundete am Tag – Wettstreit um neuen Lazarettzug",
-          "link": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-bis-zu-1000-verwundete-am-tag-wettstreit-um-neuen-lazarettzug/100276373.html",
-          "published": "2026-12-25T13:57:51+00:00",
-          "summary": "Im Ernstfall müsste eine große Zahl Verwundeter mit Zügen in sichere Regionen gebracht und an Bord medizinisch versorgt werden. Diese Konzepte sind in der Entwicklung."
-        },
-        {
-          "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
-          "link": "https://www.handelsblatt.com/politik/deutschland/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280211.html",
-          "published": "2026-12-25T13:42:03+00:00",
-          "summary": "Gerade erst haben China und die USA ihre Zollpause verlängert. Doch Trumps Ankündigung, den Zugang Chinas zu modernen KI-Chips weiter einzuschränken, sorgt für neue Spannungen."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Wochenvorschau: Termine bis 3. Januar 2027",
+          "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-3-Januar-2027-id31661263.html",
+          "published": "2026-12-25T23:01:00+00:00",
+          "summary": "Die wichtigsten Ereignisse der Wirtschaft, Börse und Konjunktur."
+        },
         {
           "title": "\"Fußnote in der Geschichte\": Der Apple-Gründer, der für 2300 Dollar ging",
           "link": "https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Wirtschaftsministerin-Reiche-kann-Reform-Frust-verstehen-id31678463.html",
           "published": "2026-12-25T07:44:09+00:00",
           "summary": "Von den vollmundig versprochenen, tiefgreifenden Reformen der Bundesregierung ist noch nicht viel bei den Bürgerinnen und Bürgern angekommen. Dass dies zu Enttäuschung führt, kann eine der …"
-        },
-        {
-          "title": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
-          "link": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
-          "published": "2026-12-24T21:17:32+00:00",
-          "summary": "An der Wall Street endet der verkürzte Handelstag mit Gewinnen. Vor allem die Verlängerung des Stillhalteabkommens zwischen Washington und Peking beflügelt die Kurse. Auch die Ölpreise reagieren auf …"
         }
       ],
       "error": null
