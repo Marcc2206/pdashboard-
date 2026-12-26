@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:40:59+00:00",
+  "generatedAt": "2026-12-26T04:32:38+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706924.html",
+          "published": "2026-12-26T04:02:49+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Finnland meldet Luftraumverletzung durch Russland",
+          "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+          "published": "2026-12-26T02:51:00+00:00",
+          "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde …"
+        },
+        {
+          "title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+          "published": "2026-12-26T02:50:56+00:00",
+          "summary": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein …"
+        },
+        {
+          "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+          "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+          "published": "2026-12-25T23:53:00+00:00",
+          "summary": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber …"
+        },
+        {
           "title": "tagesschau",
           "link": "https://www.tagesschau.de/tagesschau/ts-82746.html",
           "published": "2026-12-25T22:36:09+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf TS2315 Kornmeier Weihnachtsansprache_SEG.mxf",
-          "link": "https://www.tagesschau.de/video/video-1706906.html",
-          "published": "2026-12-25T22:31:28+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-          "published": "2026-12-25T21:40:36+00:00",
-          "summary": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne …"
-        },
-        {
-          "title": "tagesschau mit Gebärdensprache",
-          "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12446.html",
-          "published": "2026-12-25T20:15:19+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-          "link": "https://www.tagesschau.de/video/video-1706892.html",
-          "published": "2026-12-25T19:31:13+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet/100280260.html",
-          "published": "2026-12-25T22:37:10+00:00",
-          "summary": "Die zweitägige Weihnachts-Waffenruhe brachte dem ukrainischen Hinterland relative Ruhe. Rund eine Stunde nach ihrem Ende meldet Kiew Angriffe mit ballistischen Raketen."
+          "title": "Regelmäßige Marktstudie: Auf gefragte E-Autos gibt es weniger Rabatt",
+          "link": "https://www.handelsblatt.com/politik/deutschland/regelmaessige-marktstudie-auf-gefragte-e-autos-gibt-es-weniger-rabatt/100280286.html",
+          "published": "2026-12-26T04:00:21+00:00",
+          "summary": "Die Nachfrage nach Elektroautos steigt, doch die Preisnachlässe schrumpfen und manche Modelle haben lange Lieferzeiten. Was Käufer in den kommenden Monaten erwarten können."
         },
         {
-          "title": "Machtkampf: Eisenkot will Netanjahu regelmäßig treffen",
-          "link": "https://www.handelsblatt.com/politik/international/machtkampf-eisenkot-will-netanjahu-regelmaessig-treffen/100280233.html",
-          "published": "2026-12-25T22:13:08+00:00",
-          "summary": "Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft."
+          "title": "Kalte Progression: Lies zu Steuerentlastung: Söder hat im Ansatz recht",
+          "link": "https://www.handelsblatt.com/politik/deutschland/kalte-progression-lies-zu-steuerentlastung-soeder-hat-im-ansatz-recht/100280285.html",
+          "published": "2026-12-26T04:00:20+00:00",
+          "summary": "Die kalte Progression zehrt über höhere Steuern an vielen Lohnerhöhungen. Was sagt Niedersachsens Regierungschef zu einem möglichen Ausgleich?"
         },
         {
-          "title": "Ukraine-Krieg: Weihnachts-Waffenruhe in der Ukraine beendet",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachts-waffenruhe-in-der-ukraine-beendet/100280183.html",
-          "published": "2026-12-25T21:30:14+00:00",
-          "summary": "Russische und ukrainische Militärs haben die Weihnachts-Waffenruhe weitgehend respektiert. Mit dem Ende der Feuerpause sind wieder neue Angriffe zu erwarten."
+          "title": "Industrie: Industrie: Lage spitzt sich zu - Produktion geht zurück",
+          "link": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html",
+          "published": "2026-12-26T03:30:06+00:00",
+          "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?"
         },
         {
-          "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
-          "published": "2026-12-25T15:00:24+00:00",
-          "summary": "Der KI-Hype trieb den Kupferpreis in neue Höhen, doch Ende des Jahres ließ die Euphorie nach. Warum die Preisschwäche ein guter Einstiegspunkt sein könnte. Ein Ausblick."
+          "title": "Bundestag: Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung/100280281.html",
+          "published": "2026-12-26T03:30:05+00:00",
+          "summary": "Der Entwurf setzt eine hohe Schwelle für den Entzug des passiven Wahlrechts und überlässt die Entscheidung einem Gericht. Die Justizministerin spricht von einem Beitrag zur wehrhaften Demokratie."
         },
         {
-          "title": "Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
-          "published": "2026-12-25T14:56:55+00:00",
-          "summary": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an."
+          "title": "Wirtschaftspolitik: DGB-Chefin warnt vor chinesischen Dumpingprodukten",
+          "link": "https://www.handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
+          "published": "2026-12-26T03:20:05+00:00",
+          "summary": "Die Bundesregierung tut aus Sicht von DGB-Chefin Fahimi zu wenig für den Schutz des EU-Binnenmarkts. Auch im aktuellen EU-Budget-Streit wirft der DGB der Regierung Merz einen falschen Kurs vor."
         }
       ],
       "error": null
@@ -85,6 +85,18 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "\"Hilft nicht gegen Wohnungsnot\": DIHK hält nichts von Vergesellschaftungen",
+          "link": "https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html",
+          "published": "2026-12-26T00:23:55+00:00",
+          "summary": "Ein Bundesgesetz soll die Hürden für Vergesellschaftungen von Wohnungen erhöhen. Die DIHK fordert schnelles Handeln, weil die Berliner Pläne Investoren verschrecken und Immobilienkredite verteuern …"
+        },
+        {
+          "title": "\"Arbeitsmarkt verändert sich\": Wildberger rät wegen KI zu Handwerksberufen",
+          "link": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
+          "published": "2026-12-26T00:04:19+00:00",
+          "summary": "Dass die Künstliche Intelligenz die Berufsaussichten auf den Kopf stellt, treibt Digitalminister Wildberger um. Jungen Leuten rät er, sich aufs Handwerk, die Pflege oder kreative Berufe zu verlegen. …"
+        },
         {
           "title": "Wochenvorschau: Termine bis 3. Januar 2027",
           "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-3-Januar-2027-id31661263.html",
@@ -102,18 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html",
           "published": "2026-12-25T14:32:28+00:00",
           "summary": "Für die Weltwirtschaft ist es eine erfreuliche Entwicklung. Die Schifffahrt im Nahen Osten nimmt wieder zu, mehr Öl gelangt auf den Weltmarkt, auch auf dem Weg durch die Straße von Hormus. Die …"
-        },
-        {
-          "title": "Peking reagiert auf Trump: Im Chipstreit stehen die Zeichen wieder auf Eskalation",
-          "link": "https://www.n-tv.de/wirtschaft/Im-Chipstreit-stehen-die-Zeichen-wieder-auf-Eskalation-id31678498.html",
-          "published": "2026-12-25T08:09:57+00:00",
-          "summary": "Eigentlich ist US-Präsident Trump um ein gutes Verhältnis zu seinem chinesischen Amtskollegen Xi bemüht. Doch sollte er das vom Kongress beschlossene Gesetzespaket zum Export von KI-Chips …"
-        },
-        {
-          "title": "\"Erwartung nochmal gestiegen\": Wirtschaftsministerin Reiche kann Reform-Frust verstehen",
-          "link": "https://www.n-tv.de/wirtschaft/Wirtschaftsministerin-Reiche-kann-Reform-Frust-verstehen-id31678463.html",
-          "published": "2026-12-25T07:44:09+00:00",
-          "summary": "Von den vollmundig versprochenen, tiefgreifenden Reformen der Bundesregierung ist noch nicht viel bei den Bürgerinnen und Bürgern angekommen. Dass dies zu Enttäuschung führt, kann eine der …"
         }
       ],
       "error": null
@@ -172,6 +172,18 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Wolfgang Grupp: „Jensen Huang ist ein toller Unternehmer, muss aber sein Privatleben im Griff haben!“",
+          "link": "https://www.wiwo.de/unternehmen/industrie/wolfgang-grupp-ueber-seine-lebenskrise-das-comeback-und-ki-bei-trigema/100272171.html",
+          "published": "2026-12-26T03:24:00+00:00",
+          "summary": "Wolfgang Grupp spricht im Interview über sein Comeback nach der Lebenskrise, die Rolle von KI bei Trigema, das Rentensystem und die Fehler der Politik."
+        },
+        {
+          "title": "Dax-Aktien im Check II: Kaufkandidaten für den nächsten Aufschwung",
+          "link": "https://www.wiwo.de/finanzen/boerse/dax-diese-aktien-bieten-die-besten-kaufchancen-nach-der-korrektur/100272296.html",
+          "published": "2026-12-26T03:00:00+00:00",
+          "summary": "Neben langfristigen Favoriten gibt es im Dax Aktien mit aussichtsreicher Entwicklung, die aber in Korrekturen stecken. 2027 könnte es hier Kaufgelegenheiten geben."
+        },
+        {
           "title": "Neuer Blitzdienst: So schafft es Amazon, Eis und Pizza in nur zwei Stunden zu liefern",
           "link": "https://www.wiwo.de/unternehmen/dienstleister/amazon-lebensmittel-neuer-blitz-lieferdienst-startet-in-deutschland/100272080.html",
           "published": "2026-12-25T15:24:00+00:00",
@@ -188,18 +200,6 @@
           "link": "https://www.wiwo.de/unternehmen/auto/bmw-rueckruf-wegen-brandgefahr-stilllegung-droht-teile-fehlen/100272436.html",
           "published": "2026-12-25T13:50:00+00:00",
           "summary": "Tausende BMW-Kunden sollen ihre Autos nur im Freien und nicht in der Nähe von Gebäuden abstellen. Denn: Sie könnten brennen. Schuld ist offenbar ein Bauteil des Zulieferers Valeo."
-        },
-        {
-          "title": "Adler Group: Die Adler-Ruinen verschandeln Deutschlands Metropolen",
-          "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-diese-adler-ruinen-verschandeln-deutschlands-metropolen/100278347.html",
-          "published": "2026-12-25T13:49:00+00:00",
-          "summary": "Vom einstigen Milliardenportfolio der Adler-Immobiliengruppe bleiben unfertige Projekte in wohl jeder deutschen Metropole. Adler will einige loswerden."
-        },
-        {
-          "title": "Wirtschaft von oben: 38-Millionen-Palast oder Texas-Hütte – so wohnen die KI-Milliardäre",
-          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/so-wohnen-sam-altman-elon-musk-co.-die-haeuser-der-ki-milliardaere-von-oben/100279031.html",
-          "published": "2026-12-25T13:46:00+00:00",
-          "summary": "Tech-Bros wie Jensen Huang, Sam Altman, Dario Amodei und Elon Musk sind die Könige des KI-Booms. Satellitenbilder zeigen, ob sie auch wie Monarchen wohnen. Wirtschaft von oben ist eine Kooperation …"
         }
       ],
       "error": null
