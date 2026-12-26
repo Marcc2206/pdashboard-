@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:24:32+00:00",
+  "generatedAt": "2026-12-26T18:37:32+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-          "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-          "published": "2026-12-26T12:10:16+00:00",
-          "summary": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es …"
+          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+          "published": "2026-12-26T18:15:46+00:00",
+          "summary": "Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken."
         },
         {
-          "title": "Finnland meldet Luftraumverletzung durch Russland",
-          "link": "https://www.tagesschau.de/video/video-1706962.html",
-          "published": "2026-12-26T11:39:32+00:00",
+          "title": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82784.html",
+          "published": "2026-12-26T18:08:48+00:00",
           "summary": ""
         },
         {
-          "title": "Zahl der Toten nach Überschwemmungen in Ecuador steigt auf 17",
-          "link": "https://www.tagesschau.de/video/video-1706966.html",
-          "published": "2026-12-26T11:37:46+00:00",
+          "title": "Mehr als 7.000 Ebola-Tote in der DR Kongo",
+          "link": "https://www.tagesschau.de/video/video-1707068.html",
+          "published": "2026-12-26T18:08:28+00:00",
           "summary": ""
         },
         {
-          "title": "Starke Schneefälle und Lawinengefahr in Österreich",
-          "link": "https://www.tagesschau.de/video/video-1706968.html",
-          "published": "2026-12-26T11:36:20+00:00",
+          "title": "Syrerin mit Kind nach längerem Transit in München zurückgeführt",
+          "link": "https://www.tagesschau.de/video/video-1707066.html",
+          "published": "2026-12-26T18:04:43+00:00",
           "summary": ""
         },
         {
-          "title": "Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000",
-          "link": "https://www.tagesschau.de/video/video-1706964.html",
-          "published": "2026-12-26T11:33:51+00:00",
+          "title": "Wetterbilanz: Hitzesommer 2026 und die Folgen",
+          "link": "https://www.tagesschau.de/video/video-1707060.html",
+          "published": "2026-12-26T17:03:04+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Exportoffensive: „Strukturelle Bedrohung“ – so greift Chinas Autoindustrie 2027 die europäischen Hersteller an",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html",
-          "published": "2026-12-26T12:08:12+00:00",
-          "summary": "Neuen EU-Handelsbarrieren zum Trotz: Die Herausforderer aus Fernost exportieren immer mehr Plug-in-Hybride und Elektroautos. Eine Studie erwartet im kommenden Jahr 30 Prozent mehr Verkäufe."
+          "title": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
+          "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+          "published": "2026-12-26T18:10:00+00:00",
+          "summary": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall über dem Baltikum."
         },
         {
-          "title": "Interview mit Heiner Matthias Honold: „Für uns ist die Bundeswehr auch ein Thema der Verantwortung und der Ehre“",
-          "link": "https://www.handelsblatt.com/unternehmen/start-ups/interview-fuer-uns-ist-die-bundeswehr-auch-ein-thema-der-verantwortung/100277889.html",
-          "published": "2026-12-26T11:41:46+00:00",
-          "summary": "Honold Logistik profitiert vom Rüstungsboom. Der Chef des Familienunternehmens erklärt, wie er das Wachstum stemmen will – und was er für seine 25 Standorte unbedingt braucht."
+          "title": "Gastkommentar: KI-Erträge dürfen nicht nur den Unternehmen zugutekommen",
+          "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-ki-ertraege-duerfen-nicht-nur-den-unternehmen-zugutekommen/100278033.html",
+          "published": "2026-12-26T17:09:40+00:00",
+          "summary": "Wenn Maschinen Arbeit ersetzen, dürfen Menschen nicht weniger wert werden. Sie müssen einen fairen Anteil am technischen Fortschritt erhalten, meint Familienunternehmer Florian Schörghuber."
         },
         {
-          "title": "Ukraine-Krieg: Nach Weihnachtspause schießt Russland wieder mit Raketen",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nach-weihnachtspause-schiesst-russland-wieder-mit-raketen/100280260.html",
-          "published": "2026-12-26T11:36:37+00:00",
-          "summary": "Die 48-stündige Feuerpause ließ viele Ukrainer Weihnachten ohne Angst feiern. Doch gleich darauf schlugen Raketen in Kiew ein, Wasser und Strom fielen aus – wie lange dauern die Reparaturen?"
+          "title": "Insight Innovation: Die Jensen-Huang-Affäre zeigt: Gründern in den USA wird zu viel zugetraut – jenen in Deutschland zu wenig",
+          "link": "https://www.handelsblatt.com/technik/ki/ki-gruendern-in-den-usa-wird-zu-viel-zugetraut/100277778.html",
+          "published": "2026-12-26T16:20:16+00:00",
+          "summary": "In den USA glaubt man unbeirrt an die „Great Man Theory“, laut der einzelne Helden die Welt bewegen. In Deutschland widerlegt man sie zu häufig. Ein Essay über zwei Irrwege."
         },
         {
-          "title": "Kuba: US-Kriegsschiff vor Kuba – US-Militär hält sich bedeckt",
-          "link": "https://www.handelsblatt.com/politik/international/kuba-us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt/100280318.html",
-          "published": "2026-12-26T11:21:06+00:00",
-          "summary": "An Heiligabend beobachten Kreuzfahrt-Touristen ein Schiff der US-Marine vor Kuba – inmitten der Spannungen zwischen beiden Ländern weckt dies neue Spekulationen um Washingtons Pläne."
+          "title": "Cyberangriff: Hackerangriff auf Chaos Computer Club – Tausende falsche Warnmails verschickt",
+          "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+          "published": "2026-12-26T16:06:03+00:00",
+          "summary": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten den Versand von Zehntausenden Nachrichten verhindern."
         },
         {
-          "title": "Flughafen München: Mutter und Tochter haben vermutlich Deutschland verlassen",
-          "link": "https://www.handelsblatt.com/politik/deutschland/flughafen-muenchen-mutter-und-tochter-haben-vermutlich-deutschland-verlassen/100280307.html",
-          "published": "2026-12-26T11:14:00+00:00",
-          "summary": "Eine Mutter aus Syrien und ihre Tochter mussten wochenlang am Airport ausharren, weil sie nicht einreisen durften. Nach eineinhalb Monaten sind sie wohl wieder auf dem Weg nach Syrien."
+          "title": "Flughafen-Transit in München: Mutter und Tochter nach Wochen am Flughafen zurück in Syrien",
+          "link": "https://www.handelsblatt.com/politik/deutschland/flughafen-transit-in-muenchen-mutter-und-tochter-nach-wochen-am-flughafen-zurueck-in-syrien/100280307.html",
+          "published": "2026-12-26T16:04:23+00:00",
+          "summary": "Sechs Wochen lebten eine Mutter und ihre kleine Tochter im Münchner Airport-Transitbereich und durften nicht nach Deutschland einreisen. Selbst ein UN-Ausschuss schaltete sich ein – ohne Erfolg."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Lebensmittel und Energiepreise: Verbraucherzentralen rechnen mit teurem Jahr 2027",
+          "link": "https://www.n-tv.de/wirtschaft/Verbraucherzentralen-rechnen-mit-teurem-Jahr-2027-id31680361.html",
+          "published": "2026-12-26T18:09:14+00:00",
+          "summary": "Hoffnung auf Preissenkungen für das kommende Jahr macht Ramona Pop nicht. Die Vorsitzende des Bundesverbands der Verbraucherzentralen fordert deshalb unter anderem, die Stromsteuern längerfristig zu …"
+        },
+        {
+          "title": "Zinsen könnten wieder fallen: Warum 2027 erst ab April gut wird",
+          "link": "https://www.n-tv.de/wirtschaft/Warum-2027-erst-ab-April-gut-wird-id31675981.html",
+          "published": "2026-12-26T14:30:00+00:00",
+          "summary": "Geopolitische Krisen, steigende Inflation, Zinspolitik, Sorgen um KI und heftige Einbrüche am Kryptomarkt sind einige Gründe, warum 2026 ein turbulentes Börsenjahr war. Wie geht es 2027 weiter? …"
+        },
+        {
+          "title": "Spürbar teurer als Verbrenner: E-Auto-Nachfrage lässt Preise deutlich steigen",
+          "link": "https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html",
+          "published": "2026-12-26T12:28:11+00:00",
+          "summary": "Elektroautos sind im Schnitt teurer als Verbrenner. Doch die Preisschere hat sich in den vergangenen Jahren langsam geschlossen. 2026 bildet allerdings eine Ausnahme: Im Dezember sind E-Autos …"
+        },
+        {
+          "title": "Aufholjagd ohne eigene Chips: Wo Europa im KI-Rennen wirklich noch eine Chance hat",
+          "link": "https://www.n-tv.de/wirtschaft/Wo-Europa-im-KI-Rennen-wirklich-noch-eine-Chance-hat-id31637053.html",
+          "published": "2026-12-26T12:20:37+00:00",
+          "summary": "Im globalen KI-Rennen droht Europa zwischen den USA und China zerrieben zu werden. Eine neue Industrie-Allianz soll das ändern. Doch wie viel Unabhängigkeit ist ohne eigene Hochleistungs-Chips …"
+        },
+        {
           "title": "Kalte Progression ein Problem: SPD-Ministerpräsident Lies gibt Söder bei Steuerentlastung recht",
           "link": "https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html",
           "published": "2026-12-26T07:56:26+00:00",
           "summary": "Die Bundesregierung ist angetreten, um die Bürger zu entlasten. Beim Ausgleich der Kalten Progression, den unter anderem Ministerpräsident Söder fordert, mauert sie jedoch. Niedersachsens Landeschef …"
-        },
-        {
-          "title": "\"Hilft nicht gegen Wohnungsnot\": DIHK hält nichts von Vergesellschaftungen",
-          "link": "https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html",
-          "published": "2026-12-26T00:23:55+00:00",
-          "summary": "Ein Bundesgesetz soll die Hürden für Vergesellschaftungen von Wohnungen erhöhen. Die DIHK fordert schnelles Handeln, weil die Berliner Pläne Investoren verschrecken und Immobilienkredite verteuern …"
-        },
-        {
-          "title": "\"Arbeitsmarkt verändert sich\": Wildberger rät wegen KI zu Handwerksberufen",
-          "link": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
-          "published": "2026-12-26T00:04:19+00:00",
-          "summary": "Dass die Künstliche Intelligenz die Berufsaussichten auf den Kopf stellt, treibt Digitalminister Wildberger um. Jungen Leuten rät er, sich aufs Handwerk, die Pflege oder kreative Berufe zu verlegen. …"
-        },
-        {
-          "title": "Wochenvorschau: Termine bis 3. Januar 2027",
-          "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-3-Januar-2027-id31661263.html",
-          "published": "2026-12-25T23:01:00+00:00",
-          "summary": "Die wichtigsten Ereignisse der Wirtschaft, Börse und Konjunktur."
-        },
-        {
-          "title": "\"Fußnote in der Geschichte\": Der Apple-Gründer, der für 2300 Dollar ging",
-          "link": "https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html",
-          "published": "2026-12-25T17:53:15+00:00",
-          "summary": "Ron Wayne ist neben Steve Jobs und Steve Wozniak der dritte Gründer von Apple. Nach wenigen Tagen stieg er wieder aus – eine Entscheidung, die ihn für den Rest seines Lebens begleitet. Doch Wayne …"
         }
       ],
       "error": null
@@ -172,6 +172,24 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Arbeitsmarkt: Diese Grafiken zeigen, ob sich der Arbeitsmarkt 2027 erholt",
+          "link": "https://www.wiwo.de/politik/deutschland/arbeitsmarkt-prognose-kommt-2027-der-aufschwung-auf-dem-jobmarkt/100277590.html",
+          "published": "2026-12-26T15:12:56+00:00",
+          "summary": "Die deutsche Wirtschaft berappelte sich zuletzt leicht, doch die Arbeitslosigkeit bleibt bislang hoch. Und im neuen Jahr? Eine Analyse."
+        },
+        {
+          "title": "Indexfonds: Das sind fünf große Irrtümer über ETFs",
+          "link": "https://www.wiwo.de/finanzen/geldanlage/indexfonds-das-sind-fuenf-grosse-irrtuemer-ueber-etfs/100271581.html",
+          "published": "2026-12-26T13:42:49+00:00",
+          "summary": "Börsengehandelte Indexfonds gelten als beliebtes Anlageinstrument. Doch vieles von dem, was über ETFs kursiert, stimmt bei genauem Hinsehen nicht."
+        },
+        {
+          "title": "Geld, Überstunden, Druck: So hart ist der Einstieg ins Investmentbanking",
+          "link": "https://www.wiwo.de/finanzen/boerse/karriere-im-investmentbanking-so-hart-ist-der-einstieg-wirklich/100271578.html",
+          "published": "2026-12-26T12:44:28+00:00",
+          "summary": "Investmentbanking gilt als Königsdisziplin der Finanzbranche. Wie schwer ist der Einstieg wirklich und wie hart der Wettkampf? Zwei Insider berichten."
+        },
+        {
           "title": "Rückruf wegen Brandgefahr: Warum manchen BMW-Fahrern im Januar die Stilllegung ihres Wagens droht",
           "link": "https://www.wiwo.de/unternehmen/auto/bmw-rueckruf-wegen-brandgefahr-stilllegung-droht-teile-fehlen/100272436.html",
           "published": "2026-12-26T10:25:00+00:00",
@@ -182,24 +200,6 @@
           "link": "https://www.wiwo.de/finanzen/steuern-recht/kinder-ins-grundbuch-eintragen-das-sind-die-steuervorteile-und-risiken/100216735.html",
           "published": "2026-12-26T10:25:00+00:00",
           "summary": "Unser Leser erwägt bei einem Hauskauf, seine Kleinkinder ins Grundbuch eintragen zu lassen, um Steuervorteile zu nutzen. Ist das sinnvoll?"
-        },
-        {
-          "title": "Künstliche Intelligenz: Digitalminister sieht Jobs im Handwerk als zukunftssicher",
-          "link": "https://www.wiwo.de/politik/deutschland/kuenstliche-intelligenz-digitalminister-sieht-jobs-im-handwerk-als-zukunftssicher/100280310.html",
-          "published": "2026-12-26T10:07:06+00:00",
-          "summary": "Auch Berufe in der Pflege und im Kreativsektor seien recht sicher. Gleichzeitig fordert Minister Karsten Wildberger mehr Mut beim Umgang mit KI."
-        },
-        {
-          "title": "Freie Tage: So gelingt Erholung zwischen den Jahren",
-          "link": "https://www.wiwo.de/erfolg/management/erholung-zwischen-den-jahren-so-schalten-sie-wirklich-ab/100278406.html",
-          "published": "2026-12-26T08:58:05+00:00",
-          "summary": "Freie Tage ohne Leistungsdruck: Wie Sie zwischen den Jahren den Kopf freibekommen, die Produktivitätsfalle vermeiden und Gelassenheit in den Alltag retten."
-        },
-        {
-          "title": "UhrenWoche: Der Besuch im besten Uhrenmuseum der Welt lohnt sich 2027 ganz besonders",
-          "link": "https://www.wiwo.de/leben/patek-philippe-museum-in-genf-warum-sich-der-besuch-2027-besonders-lohnt/100274463.html",
-          "published": "2026-12-26T07:50:00+00:00",
-          "summary": "Seit 25 Jahren zeigt Patek Philippe in Genf eine der bedeutendsten Uhrensammlungen. Zum Jubiläum präsentiert Firmenchef Thierry Stern eine sehenswerte Sonderschau."
         }
       ],
       "error": null
