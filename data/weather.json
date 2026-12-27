@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:22:40+00:00",
+  "generatedAt": "2026-12-27T04:15:00+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,26 +7,26 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-27T00:15",
-    "temperatur": 8.3,
-    "gefuehlt": 2.6,
+    "zeit": "2026-12-27T05:15",
+    "temperatur": 5.9,
+    "gefuehlt": 1.1,
     "luftfeuchte": 77,
     "niederschlag": 0.0,
-    "wind": 29.8,
+    "wind": 21.1,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 61,
-      "text": "Leichter Regen",
-      "icon": "🌦️"
+      "code": 2,
+      "text": "Teils bewölkt",
+      "icon": "⛅"
     }
   },
   "tage": [
     {
       "datum": "2026-12-27",
-      "max": 8.3,
+      "max": 8.5,
       "min": 4.9,
-      "regenwahrscheinlichkeit": 98,
+      "regenwahrscheinlichkeit": 80,
       "sonnenaufgang": "2026-12-27T08:34",
       "sonnenuntergang": "2026-12-27T16:19",
       "wetter": {
@@ -37,9 +37,9 @@
     },
     {
       "datum": "2026-12-28",
-      "max": 9.2,
-      "min": 5.5,
-      "regenwahrscheinlichkeit": 98,
+      "max": 9.0,
+      "min": 5.9,
+      "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2026-12-28T08:34",
       "sonnenuntergang": "2026-12-28T16:20",
       "wetter": {
@@ -52,7 +52,7 @@
       "datum": "2026-12-29",
       "max": 7.2,
       "min": 5.5,
-      "regenwahrscheinlichkeit": 17,
+      "regenwahrscheinlichkeit": 16,
       "sonnenaufgang": "2026-12-29T08:34",
       "sonnenuntergang": "2026-12-29T16:20",
       "wetter": {
@@ -65,7 +65,7 @@
       "datum": "2026-12-30",
       "max": 8.6,
       "min": 6.2,
-      "regenwahrscheinlichkeit": 90,
+      "regenwahrscheinlichkeit": 94,
       "sonnenaufgang": "2026-12-30T08:34",
       "sonnenuntergang": "2026-12-30T16:21",
       "wetter": {
