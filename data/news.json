@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:42:14+00:00",
+  "generatedAt": "2026-12-27T23:28:27+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
-          "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
-          "published": "2026-12-27T18:14:03+00:00",
-          "summary": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf …"
-        },
-        {
-          "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
-          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
-          "published": "2026-12-27T18:13:00+00:00",
-          "summary": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. …"
-        },
-        {
-          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-          "published": "2026-12-27T17:39:26+00:00",
-          "summary": "Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken."
-        },
-        {
-          "title": "Serbien wählt neuen Präsidenten",
-          "link": "https://www.tagesschau.de/video/video-1707304.html",
-          "published": "2026-12-27T16:53:37+00:00",
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13068.html",
+          "published": "2026-12-27T22:59:30+00:00",
           "summary": ""
         },
         {
-          "title": "Wachsende Sorgen vor US-Angriff in Kuba",
-          "link": "https://www.tagesschau.de/video/video-1707300.html",
-          "published": "2026-12-27T16:52:05+00:00",
+          "title": "Der Winter nach der Flutkatastrophe in Nepal",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1707430.html",
+          "published": "2026-12-27T22:36:30+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1707428.html",
+          "published": "2026-12-27T22:33:59+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1707426.html",
+          "published": "2026-12-27T22:29:46+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1707424.html",
+          "published": "2026-12-27T22:21:27+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
+          "title": "Branchenausblick: Unternehmen gehen optimistischer in das neue Jahr",
+          "link": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html",
+          "published": "2026-12-27T23:05:39+00:00",
+          "summary": "Eine breite Umfrage des IW zeigt, dass sich die Stimmung in der Wirtschaft bessert. Unternehmen aus immer mehr Branchen rechnen mit einer höheren Produktion. Ihnen hilft ein Megatrend."
+        },
+        {
+          "title": "Präsidentenwahl: Wahlerfolg von Saicic festigt Machtwechsel in Serbien",
+          "link": "https://www.handelsblatt.com/politik/international/praesidentenwahl-wahlerfolg-von-saicic-festigt-machtwechsel-in-serbien/100280472.html",
+          "published": "2026-12-27T21:48:21+00:00",
+          "summary": "Die Prognose der Wahlforscher ist klar: Chemieprofessor und Kandidat der Studentenbewegung, Radomir Saicic, gewinnt die Präsidentenwahl. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen."
+        },
+        {
+          "title": "Migration: Drei Migranten sterben bei Bootsunglück südlich von Kreta",
+          "link": "https://www.handelsblatt.com/politik/international/migration-drei-migranten-sterben-bei-bootsunglueck-suedlich-von-kreta/100280469.html",
+          "published": "2026-12-27T20:29:47+00:00",
+          "summary": "45 Menschen überleben ein Bootsunglück südlich von Kreta, drei werden tot geborgen. Der Seeweg aus Libyen gilt als besonders gefährlich."
+        },
+        {
           "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
           "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-          "published": "2026-12-27T17:54:59+00:00",
-          "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation."
+          "published": "2026-12-27T20:28:23+00:00",
+          "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. US-Demokraten und einzelne Republikaner warnen Präsident Trump vor einer Eskalation."
         },
         {
-          "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
-          "published": "2026-12-27T17:13:10+00:00",
-          "summary": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&P 500 Ende 2027 sehen."
-        },
-        {
-          "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
-          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
-          "published": "2026-12-27T16:50:29+00:00",
-          "summary": "Der Telekommunikation-Anbieter ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen. Der Konzern informierte betroffene Kunden."
-        },
-        {
-          "title": "Geschäftskunden: Qonto, Kontist, Revolut – Fintechs drängen ins Business Banking",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html",
-          "published": "2026-12-27T16:17:40+00:00",
-          "summary": "Im Kreditgeschäft mit dem Mittelstand konnten sich Fintechs bislang kaum etablieren. Nun setzen sie auf Kontoführung und Zahlungsverkehr für Klein- und Gewerbekunden. Haben sie dort bessere Chancen?"
-        },
-        {
-          "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
-          "published": "2026-12-27T15:43:27+00:00",
-          "summary": "Nach dem Rekordjahr 2025 verzeichnet der spanische Aktienmarkt auch in diesem Jahr eine solide Wertentwicklung. Jetzt steht im Land ein Regierungswechsel an. Worauf es ankommt."
+          "title": "PDF: Handelsblatt vom 28. Dezember 2026",
+          "link": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-28.-dezember-2026/100280465.html",
+          "published": "2026-12-27T19:50:47+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "\"Es wird teurer werden\": Netzagentur-Chef erwartet kräftige Gaspreis-Aufschläge",
+          "link": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-erwartet-kraeftige-Gaspreis-Aufschlaege-id31681761.html",
+          "published": "2026-12-27T23:02:58+00:00",
+          "summary": "Trotz niedriger Speicherstände hält der Chef der Bundesnetzagentur-Chef die Gasversorgung für gesichert. Allerdings rechnet Müller mit steigenden Preisen. Sorgen wegen der Abhängigkeit von Flüssiggas …"
+        },
+        {
+          "title": "Deal mit Shein als Sargnagel?: Pariser Konsum-Tempel BHV schließt nach 170 Jahren seine Pforten",
+          "link": "https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html",
+          "published": "2026-12-27T21:28:02+00:00",
+          "summary": "Seit Mitte des 19. Jahrhunderts ist das Bazar de l'Hôtel de Ville gegenüber dem Pariser Rathaus die Einkaufsinstitution schlechthin. Doch in den letzten Jahren gerät das Kaufhaus in Schwierigkeiten. …"
+        },
+        {
+          "title": "Düsterer Ausblick der Verbände: Der Industrie droht 2027 der nächste Stellenschwund",
+          "link": "https://www.n-tv.de/wirtschaft/Der-Industrie-droht-2027-der-naechste-Stellenschwund-id31681740.html",
+          "published": "2026-12-27T20:13:20+00:00",
+          "summary": "Hohe Energiepreise, Bürokratie und ausbleibende Reformen: Wirtschaftsvertreter sehen für 2027 wenig Grund zur Zuversicht. Mehr als jedes vierte Industrieunternehmen will laut DIHK Personal streichen. …"
+        },
+        {
+          "title": "Amerikas große Energiereform: Die USA entfesseln die Erneuerbaren, die Ölkonzerne jubeln",
+          "link": "https://www.n-tv.de/wirtschaft/BAAJA-Oelkonzerne-und-Klimaschuetzer-feiern-Amerikas-grosse-Energiereform-id31671134.html",
+          "published": "2026-12-27T19:29:06+00:00",
+          "summary": "BAAJA ist Amerikas große Energiereform. Und ein Versprechen an die US-Bevölkerung: mehr Energie, niedrigere Strompreise. Das Gesetz unterstützen jedoch nicht nur Demokraten und Republikaner, sondern …"
+        },
+        {
           "title": "Teure Fehlgriffe des Carl Icahn: Legendärer Investor verzockt 85 Prozent seines Vermögens",
           "link": "https://www.n-tv.de/wirtschaft/Legendaerer-Investor-verzockt-85-Prozent-seines-Vermoegens-id31681100.html",
           "published": "2026-12-27T11:07:49+00:00",
           "summary": "Auf dem Höhepunkt sind Carl Icahn und seine nach ihm benannte Beteiligungsgesellschaft mehr als 13 Milliarden Dollar wert. Einige Fehlgriffe später ist das Vermögen des 90-Jährigen auf einen …"
-        },
-        {
-          "title": "Blinder Fleck in Reformdebatte: Im Rentenstreit wird das gewichtigste Detail bislang ignoriert",
-          "link": "https://www.n-tv.de/wirtschaft/Im-Rentenstreit-wird-das-gewichtigste-Detail-bislang-ignoriert-id31672528.html",
-          "published": "2026-12-27T09:35:39+00:00",
-          "summary": "Der Streit um die \"Rente mit 63\" hat die Rentenreform der schwarz-roten Koalition ins kommende Jahr verschoben. Neue Modellrechnungen zeigen, dass andere Vorschläge weit schwerer wiegen. Besonders …"
-        },
-        {
-          "title": "Subventionen greifen um sich: Deutsche Schiffbauer beklagen globale Wettbewerbsverzerrung",
-          "link": "https://www.n-tv.de/wirtschaft/Deutsche-Schiffbauer-beklagen-globale-Wettbewerbsverzerrung-id31680953.html",
-          "published": "2026-12-27T08:33:46+00:00",
-          "summary": "China dominiert den Schiffbau - mithilfe von Subventionen. Mehrere Staaten reagieren auf die chinesische Dominanz ihrerseits mit Industrieprogrammen. Die deutschen Schiffsbauer gucken in die Röhre."
-        },
-        {
-          "title": "Giftige Schwermetalle in Fluss: Chile legt Skandal-Mine still und verhängt Umweltnotstand",
-          "link": "https://www.n-tv.de/wirtschaft/Chile-legt-Skandal-Mine-still-und-verhaengt-Umweltnotstand-id31680814.html",
-          "published": "2026-12-27T08:19:20+00:00",
-          "summary": "Der chilenische Präsident Kast ruft einen Umweltnotstand in der Hauptstadt Santiago aus. Grund ist kontaminiertes Flusswasser durch Schwermetalle aus einer Kupfermine. Das verantwortliche Unternehmen …"
-        },
-        {
-          "title": "Ruinöser Exportboom: Gewinne chinesischer Autobauer brechen um 30 Prozent ein",
-          "link": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
-          "published": "2026-12-27T06:15:32+00:00",
-          "summary": "China exportiert so viele Autos wie nie zuvor. In den Büchern der Autobauer spiegelt sich der Boom jedoch nicht wider. Auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Eine …"
         }
       ],
       "error": null
@@ -211,6 +211,24 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
+          "title": "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
+          "link": "https://www.ingenieur.de/big-boy-4014-so-funktioniert-die-groesste-aktive-dampflok-der-welz-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+          "published": "2026-12-27T20:19:59+00:00",
+          "summary": "Rund 540 t schwer und 2026 quer durch die USA: Wie die Big Boy 4014 funktioniert, warum sie 16 Treibräder hat und welche moderne Technik in ihr steckt."
+        },
+        {
+          "title": "Hier landeten einst Jumbojets, jetzt entsteht eine Milliardenstadt am Mittelmeer",
+          "link": "https://www.ingenieur.de/hier-landeten-einst-jumbojets-jetzt-entsteht-eine-milliardenstadt-am-mittelmeer-8060e626-2177-4538-b563-7cdab8661f34/",
+          "published": "2026-12-27T19:23:00+00:00",
+          "summary": "Auf dem Gelände des ehemaligen Athener Flughafens und an der angrenzenden Küste wächst Ellinikon. Griechenlands höchstes Gebäude hat seine endgültige Höhe erreicht, 2027 sollen die ersten …"
+        },
+        {
+          "title": "Ägypten pumpt einen neuen Nil durch die Wüste, doch das Wasser wird zum Problem",
+          "link": "https://www.ingenieur.de/aegypten-pumpt-einen-neuen-nil-durch-die-wueste-doch-ein-kanal-stoesst-an-seine-grenzen-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
+          "published": "2026-12-27T18:26:00+00:00",
+          "summary": "Ägyptens New-Delta-Projekt soll 924.000 Hektar Wüste bewässern. Doch Kanäle, Pumpstationen und Wasserknappheit setzen dem Vorhaben Grenzen."
+        },
+        {
           "title": "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
           "link": "https://www.ingenieur.de/fp-7-was-ueber-die-neue-ballistische-raketer-der-ukraine-bekannt-ist-361bd6a5-7cd9-494d-a068-9b357970e7ba/",
           "published": "2026-12-27T17:12:04+00:00",
@@ -221,24 +239,6 @@
           "link": "https://www.ingenieur.de/50-m-hoch-36-m-breit-norwegens-gigantischer-schiffstunnel-steht-vor-dem-baustart-c00cf04c-ceb5-4596-87a2-1170a9d07656/",
           "published": "2026-12-27T15:27:23+00:00",
           "summary": "Norwegen will eine 1,7 km lange Wasserstraße durch einen Berg sprengen. Der Stad-Schiffstunnel soll Anfang 2027 in die Hauptbauphase gehen – obwohl das Milliardenprojekt beinahe gestoppt worden wäre."
-        },
-        {
-          "title": "Heizung richtig einstellen: Diese Fehler treiben Ihre Heizkosten hoch",
-          "link": "https://www.ingenieur.de/heizung-richtig-einstellen-so-sparen-sie-energie-ohne-zu-frieren-2f5d5bd3-0793-4864-80a6-50df92d90dbe/",
-          "published": "2026-12-27T10:00:00+00:00",
-          "summary": "Der Heizkörper ist heiß, doch das Wohnzimmer wird nicht richtig warm? Oder die Heizung läuft selbst bei mildem Wetter mit hohen Temperaturen? Mit der passenden Einstellung von Thermostaten und …"
-        },
-        {
-          "title": "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
-          "link": "https://www.ingenieur.de/2000-c-in-05-sekunden-forscher-jagen-strom-durch-windrad-schrott-und-gewinnen-rohstoffe-098bbae2-fe3f-45c9-8da4-0689dacd9def/",
-          "published": "2026-12-26T10:00:00+00:00",
-          "summary": "In Deutschland fallen jährlich Tausende Tonnen alter Rotorblätter an, recyceln lässt sich der Hightech-Schrott kaum. Forscher aus Peking wollen ihn per Stromstoß in Werkstoffe für neue Blätter …"
-        },
-        {
-          "title": "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
-          "link": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
-          "published": "2026-12-25T10:00:00+00:00",
-          "summary": "Rund 540 t schwer und 2026 quer durch die USA: Wie die Big Boy 4014 funktioniert, warum sie 16 Treibräder hat und welche moderne Technik in ihr steckt."
         }
       ],
       "error": null
