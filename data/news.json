@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:38:59+00:00",
+  "generatedAt": "2026-12-27T18:42:14+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82846.html",
-          "published": "2026-12-27T12:07:35+00:00",
+          "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+          "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+          "published": "2026-12-27T18:14:03+00:00",
+          "summary": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf …"
+        },
+        {
+          "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
+          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+          "published": "2026-12-27T18:13:00+00:00",
+          "summary": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. …"
+        },
+        {
+          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+          "published": "2026-12-27T17:39:26+00:00",
+          "summary": "Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken."
+        },
+        {
+          "title": "Serbien wählt neuen Präsidenten",
+          "link": "https://www.tagesschau.de/video/video-1707304.html",
+          "published": "2026-12-27T16:53:37+00:00",
           "summary": ""
         },
         {
-          "title": "Spekulationen über einen möglichen Militäreinsatz der USA in Kuba",
-          "link": "https://www.tagesschau.de/video/video-1707246.html",
-          "published": "2026-12-27T12:00:07+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Andreas Herz, ARD Wien, zzt. Belgrad, zur Präsidentschaftswahl in Serbien",
-          "link": "https://www.tagesschau.de/video/video-1707244.html",
-          "published": "2026-12-27T12:00:03+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Anhänger von Israels Ex-Premier Netanjahu protestieren gegen neue Regierung",
-          "link": "https://www.tagesschau.de/video/video-1707240.html",
-          "published": "2026-12-27T11:57:39+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
-          "link": "https://www.tagesschau.de/video/video-1707250.html",
-          "published": "2026-12-27T11:57:29+00:00",
+          "title": "Wachsende Sorgen vor US-Angriff in Kuba",
+          "link": "https://www.tagesschau.de/video/video-1707300.html",
+          "published": "2026-12-27T16:52:05+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Handelskonflikt: China hält Ergebnisse zu US-Handelshemmnissen vorerst zurück",
-          "link": "https://www.handelsblatt.com/politik/deutschland/handelskonflikt-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck/100280434.html",
-          "published": "2026-12-27T12:16:37+00:00",
-          "summary": "Im Streit um KI-Chips tickt die Uhr. Trump dürfte schon in wenigen Tagen schärfere Exportkontrollen besiegeln. Peking droht mit Gegenmaßnahmen, lässt sich aber nicht in die Karten schauen."
-        },
-        {
-          "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
-          "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
-          "published": "2026-12-27T12:07:26+00:00",
-          "summary": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?"
-        },
-        {
-          "title": "Gesundheit: Kassen kritisieren Arzt-Termin-Garantie als zu pauschal",
-          "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-kassen-kritisieren-arzt-termin-garantie-als-zu-pauschal/100280427.html",
-          "published": "2026-12-27T11:37:47+00:00",
-          "summary": "Gesetzlich Versicherte sollen in dringenden Fällen künftig maximal sieben Tage auf einen Facharzttermin warten müssen. Ein Schritt in die richtige Richtung, aber zu pauschal, sagen die Krankenkassen."
-        },
-        {
           "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
           "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-          "published": "2026-12-27T11:29:33+00:00",
+          "published": "2026-12-27T17:54:59+00:00",
           "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation."
         },
         {
-          "title": "+++ Ukraine-Krieg +++: Ukraine – Tote und Verletzte nach russischen Angriffen",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-tote-und-verletzte-nach-russischen-angriffen/27982126.html",
-          "published": "2026-12-27T11:28:00+00:00",
-          "summary": "Russischer Angriff sorgt für Stromausfall in Dnipro +++ Polnisches Militär: Russische Drohne verletzt Luftraum +++ Polen: Russisches Militärflugzeug über dem Baltikum abgefangen +++ Der Newsblog."
+          "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
+          "published": "2026-12-27T17:13:10+00:00",
+          "summary": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&P 500 Ende 2027 sehen."
+        },
+        {
+          "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
+          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
+          "published": "2026-12-27T16:50:29+00:00",
+          "summary": "Der Telekommunikation-Anbieter ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen. Der Konzern informierte betroffene Kunden."
+        },
+        {
+          "title": "Geschäftskunden: Qonto, Kontist, Revolut – Fintechs drängen ins Business Banking",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html",
+          "published": "2026-12-27T16:17:40+00:00",
+          "summary": "Im Kreditgeschäft mit dem Mittelstand konnten sich Fintechs bislang kaum etablieren. Nun setzen sie auf Kontoführung und Zahlungsverkehr für Klein- und Gewerbekunden. Haben sie dort bessere Chancen?"
+        },
+        {
+          "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
+          "published": "2026-12-27T15:43:27+00:00",
+          "summary": "Nach dem Rekordjahr 2025 verzeichnet der spanische Aktienmarkt auch in diesem Jahr eine solide Wertentwicklung. Jetzt steht im Land ein Regierungswechsel an. Worauf es ankommt."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Deutsch-indische Beziehungen: Warum Indien ein so komplizierter Partner ist",
-          "link": "https://www.wiwo.de/politik/deutschland/deutsch-indische-beziehungen-warum-berlin-chancen-liegen-laesst/100272361.html",
-          "published": "2026-12-27T12:24:00+00:00",
-          "summary": "Eigentlich hatte sich die Bundesregierung vorgenommen, das Verhältnis zu Neu-Delhi zu stärken. Doch die erste Reihe der deutschen Politik machte sich zuletzt rar."
+          "title": "Sinn im Job: „Wir müssen alle unbequemer werden“",
+          "link": "https://www.wiwo.de/erfolg/beruf/job-crafting-wie-sie-ihren-beruf-veraendern-statt-zu-kuendigen/100275544.html",
+          "published": "2026-12-27T15:17:17+00:00",
+          "summary": "Genervt vom Job? Dann verändern Sie ihn doch einfach! So sehen das Befürworter von Job Crafting. Aber ist das angesichts der Arbeitsmarktlage wirklich so leicht?"
         },
         {
-          "title": "Spannungen USA-Kuba: Kuba schließt Kapitulation vor den USA aus",
-          "link": "https://www.wiwo.de/politik/ausland/spannungen-usa-kuba-kuba-schliesst-kapitulation-vor-den-usa-aus/100280407.html",
-          "published": "2026-12-27T10:49:00+00:00",
-          "summary": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben in den vergangenen Tagen die Spekulationen geschürt."
+          "title": "Vergesellschaftung: Vonovia-Chef will wohl nicht mehr mit Linke sprechen",
+          "link": "https://www.wiwo.de/politik/deutschland/vergesellschaftung-bericht-vonovia-chef-will-nicht-mehr-mit-linke-sprechen/100280440.html",
+          "published": "2026-12-27T14:15:00+00:00",
+          "summary": "Ein geplantes Gespräch über Berlins Wohnungspolitik platzte im Oktober kurzfristig. Nun lehnt Vonovia-Chef Luka Mucic weitere Gespräche mit der Linken vorerst ab."
         },
         {
-          "title": "Steuererklärung: So bringt Ihnen ein Kind über 60.000 Euro Ersparnis",
-          "link": "https://www.wiwo.de/finanzen/steuern-recht/steuererklaerung-so-bringt-ihnen-ein-kind-ueber-60-000-euro-ersparnis-/25585106.html",
-          "published": "2026-12-27T10:36:00+00:00",
-          "summary": "Kinder bringen steuerlich kaum einen Vorteil? Unsinn! Mit der richtigen Strategie können Eltern und Kinder die Steuer kräftig senken. Das müssen Sie wissen."
+          "title": "Jens Ehrhardt: „Die Börse sucht jetzt einen Grund, um nach unten zu gehen“",
+          "link": "https://www.wiwo.de/finanzen/boerse/fondsmanager-jens-ehrhardt-warum-die-boerse-vor-einem-rueckschlag-steht/100272016.html",
+          "published": "2026-12-27T13:19:00+00:00",
+          "summary": "Jens Ehrhardt, Gründer von DJE Kapital, hat 60 Jahre Börsenerfahrung. Im Interview sagt er, was ihn besorgt und in welcher Branche er Chancen sieht."
         },
         {
-          "title": "Rendite in den Emiraten: Ein bisschen Glitzer – Dubai lockt Immobilienkäufer",
-          "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-in-dubai-kaufen-wo-jetzt-noch-hohe-renditen-locken/100272311.html",
-          "published": "2026-12-27T10:35:00+00:00",
-          "summary": "Nach dem Ausbruch des Iran-Kriegs sind die Immobilienpreise in der Wüstenmetropole eingebrochen. Das birgt Chancen für Immobilienanleger."
+          "title": "Brandgefahr: Warum manchen BMW-Fahrern im Januar die Stilllegung ihres Wagens droht",
+          "link": "https://www.wiwo.de/unternehmen/auto/brandgefahr-warum-manchen-bmw-fahrern-die-stilllegung-ihres-wagens-droht/100272436.html",
+          "published": "2026-12-27T13:16:00+00:00",
+          "summary": "Tausende BMW-Kunden sollen ihre Autos nur im Freien und nicht in der Nähe von Gebäuden abstellen. Denn: Sie könnten brennen. Schuld ist offenbar ein Bauteil des Zulieferers Valeo."
         },
         {
-          "title": "Christoph Werner: KI ist bloß ein Scheinriese",
-          "link": "https://www.wiwo.de/erfolg/management/dm-chef-christoph-werner-wie-ki-ihren-schrecken-verliert/100279974.html",
-          "published": "2026-12-27T10:25:00+00:00",
-          "summary": "Warum Künstliche Intelligenz ihren Schrecken verliert, wenn wir wissen, was wir wollen. Eine Kolumne."
+          "title": "Wohnungen mit Fahrstuhl: An welchem Tag Sie Ihren Aufzug besser nicht benutzen sollten",
+          "link": "https://www.wiwo.de/finanzen/immobilien/aufzug-wartung-warum-sie-so-teuer-ist-und-wie-wegs-sparen/100272310.html",
+          "published": "2026-12-27T13:03:51+00:00",
+          "summary": "Immobilien mit Fahrstuhl sind zwar komfortabel, sie haben aber oft hohe Nebenkosten. Wie es günstiger wird und was beim nachträglichen Einbau eines Aufzugs zu beachten ist."
         }
       ],
       "error": null
@@ -210,6 +210,18 @@
       "site": "https://www.ingenieur.de",
       "url": "https://www.ingenieur.de/feed/",
       "items": [
+        {
+          "title": "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
+          "link": "https://www.ingenieur.de/fp-7-was-ueber-die-neue-ballistische-raketer-der-ukraine-bekannt-ist-361bd6a5-7cd9-494d-a068-9b357970e7ba/",
+          "published": "2026-12-27T17:12:04+00:00",
+          "summary": "Die Ukraine meldet einen weiteren Einsatz ihrer ballistischen Rakete FP-7. Entwickelt haben soll sie ein Unternehmen, das erst nach dem russischen Großangriff 2022 entstand. Doch wie weit ist die …"
+        },
+        {
+          "title": "50 m hoch, 36 m breit: Norwegens gigantischer Schiffstunnel steht vor dem Baustart",
+          "link": "https://www.ingenieur.de/50-m-hoch-36-m-breit-norwegens-gigantischer-schiffstunnel-steht-vor-dem-baustart-c00cf04c-ceb5-4596-87a2-1170a9d07656/",
+          "published": "2026-12-27T15:27:23+00:00",
+          "summary": "Norwegen will eine 1,7 km lange Wasserstraße durch einen Berg sprengen. Der Stad-Schiffstunnel soll Anfang 2027 in die Hauptbauphase gehen – obwohl das Milliardenprojekt beinahe gestoppt worden wäre."
+        },
         {
           "title": "Heizung richtig einstellen: Diese Fehler treiben Ihre Heizkosten hoch",
           "link": "https://www.ingenieur.de/heizung-richtig-einstellen-so-sparen-sie-energie-ohne-zu-frieren-2f5d5bd3-0793-4864-80a6-50df92d90dbe/",
@@ -227,18 +239,6 @@
           "link": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
           "published": "2026-12-25T10:00:00+00:00",
           "summary": "Rund 540 t schwer und 2026 quer durch die USA: Wie die Big Boy 4014 funktioniert, warum sie 16 Treibräder hat und welche moderne Technik in ihr steckt."
-        },
-        {
-          "title": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
-          "link": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
-          "published": "2026-12-24T20:48:49+00:00",
-          "summary": "Auf dem Gelände des ehemaligen Athener Flughafens und an der angrenzenden Küste wächst Ellinikon. Griechenlands höchstes Gebäude hat seine endgültige Höhe erreicht, 2027 sollen die ersten …"
-        },
-        {
-          "title": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
-          "link": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
-          "published": "2026-12-24T10:00:00+00:00",
-          "summary": "Ägypten will 9240 km² Wüste bewässern. So funktioniert New Delta und deshalb stoßen Kanäle und Pumpstationen an technische Grenzen."
         }
       ],
       "error": null
