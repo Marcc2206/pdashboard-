@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:32:35+00:00",
+  "generatedAt": "2026-12-29T00:25:41+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,39 +7,26 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-28T16:30",
-    "temperatur": 8.1,
-    "gefuehlt": 3.8,
-    "luftfeuchte": 80,
+    "zeit": "2026-12-29T01:15",
+    "temperatur": 6.4,
+    "gefuehlt": 2.0,
+    "luftfeuchte": 87,
     "niederschlag": 0.0,
-    "wind": 20.5,
+    "wind": 21.5,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 3,
-      "text": "Bedeckt",
-      "icon": "☁️"
+      "code": 2,
+      "text": "Teils bewölkt",
+      "icon": "⛅"
     }
   },
   "tage": [
     {
-      "datum": "2026-12-28",
-      "max": 9.3,
-      "min": 6.1,
-      "regenwahrscheinlichkeit": 100,
-      "sonnenaufgang": "2026-12-28T08:34",
-      "sonnenuntergang": "2026-12-28T16:20",
-      "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
-        "icon": "🌦️"
-      }
-    },
-    {
       "datum": "2026-12-29",
-      "max": 6.9,
-      "min": 5.6,
-      "regenwahrscheinlichkeit": 23,
+      "max": 7.7,
+      "min": 5.5,
+      "regenwahrscheinlichkeit": 25,
       "sonnenaufgang": "2026-12-29T08:34",
       "sonnenuntergang": "2026-12-29T16:20",
       "wetter": {
@@ -50,11 +37,24 @@
     },
     {
       "datum": "2026-12-30",
-      "max": 9.0,
-      "min": 6.9,
-      "regenwahrscheinlichkeit": 99,
+      "max": 9.1,
+      "min": 6.2,
+      "regenwahrscheinlichkeit": 88,
       "sonnenaufgang": "2026-12-30T08:34",
       "sonnenuntergang": "2026-12-30T16:21",
+      "wetter": {
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
+      }
+    },
+    {
+      "datum": "2026-12-31",
+      "max": 6.8,
+      "min": 3.5,
+      "regenwahrscheinlichkeit": 76,
+      "sonnenaufgang": "2026-12-31T08:34",
+      "sonnenuntergang": "2026-12-31T16:22",
       "wetter": {
         "code": 80,
         "text": "Leichte Schauer",
@@ -62,16 +62,16 @@
       }
     },
     {
-      "datum": "2026-12-31",
-      "max": 7.4,
-      "min": 3.9,
-      "regenwahrscheinlichkeit": 82,
-      "sonnenaufgang": "2026-12-31T08:34",
-      "sonnenuntergang": "2026-12-31T16:22",
+      "datum": "2027-01-01",
+      "max": 4.5,
+      "min": 0.6,
+      "regenwahrscheinlichkeit": 84,
+      "sonnenaufgang": "2027-01-01T08:34",
+      "sonnenuntergang": "2027-01-01T16:23",
       "wetter": {
-        "code": 80,
-        "text": "Leichte Schauer",
-        "icon": "🌦️"
+        "code": 73,
+        "text": "Schneefall",
+        "icon": "🌨️"
       }
     }
   ]

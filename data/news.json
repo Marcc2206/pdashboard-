@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:32:31+00:00",
+  "generatedAt": "2026-12-29T00:25:37+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Liveblog zum US-Angriff: ++ Trump spricht von \"direkter Bedrohung\" für USA ++",
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13070.html",
+          "published": "2026-12-28T23:58:54+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Reaktionen in den USA nach Angriff auf Kuba",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1708000.html",
+          "published": "2026-12-28T23:56:15+00:00",
+          "summary": ""
+        },
+        {
+          "title": "US-Angriff auf Kuba: Zerstörung von kubanischen Drohnen als Ziel",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1707976.html",
+          "published": "2026-12-28T23:06:01+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
           "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-          "published": "2026-12-28T15:26:06+00:00",
-          "summary": "In seiner ersten Stellungnahme nach dem Militäreinsatz hat US-Präsident Trump von einem vollen Erfolg gesprochen. Kubas Außenminister verkündete den Abbruch der diplomatischen Beziehungen zu den USA."
+          "published": "2026-12-28T22:12:21+00:00",
+          "summary": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung …"
         },
         {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-83122.html",
-          "published": "2026-12-28T15:10:51+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
+          "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
           "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "published": "2026-12-28T15:04:00+00:00",
-          "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Alle Infos im Liveblog,"
-        },
-        {
-          "title": "Gescheiterte Invasion der kubanischen Schweinebucht vor mehr als 65 Jahren",
-          "link": "https://www.tagesschau.de/video/video-1707738.html",
-          "published": "2026-12-28T14:35:59+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Einsturz eines vierstöckigen Mehrfamilienhauses in Leverkusen",
-          "link": "https://www.tagesschau.de/video/video-1707744.html",
-          "published": "2026-12-28T14:35:57+00:00",
-          "summary": ""
+          "published": "2026-12-28T21:50:00+00:00",
+          "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
-          "published": "2026-12-28T15:21:22+00:00",
-          "summary": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank."
+          "title": "Raumfahrt: Raketensystem für „Artemis“-Mission zum Startplatz gerollt",
+          "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-raketensystem-fuer-artemis-mission-zum-startplatz-gerollt/100280714.html",
+          "published": "2026-12-28T23:30:04+00:00",
+          "summary": "Nach der erfolgreichen „Artemis 2“-Mission sollen im kommenden Jahr vier Astronauten mit der „Artemis 3“-Mission zu Tests in eine Erdumlaufbahn starten. Jetzt beginnt eine wichtige Vorbereitungsphase."
         },
         {
-          "title": "Raketen auf Havanna: US-Präsident erklärt alle Ziele in Kuba für erreicht – aber warnt vor Gegenschlägen",
-          "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-          "published": "2026-12-28T15:19:10+00:00",
-          "summary": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff."
+          "title": "Bundestag: SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html",
+          "published": "2026-12-28T23:01:05+00:00",
+          "summary": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen."
         },
         {
-          "title": "Militärschlag: Trump befiehlt Eskalation: US-Angriff auf Kuba",
-          "link": "https://www.handelsblatt.com/politik/international/militaerschlag-trump-befiehlt-eskalation-us-angriff-auf-kuba/100280556.html",
-          "published": "2026-12-28T15:07:23+00:00",
-          "summary": "US-Kampfjets haben kubanische Militäreinrichtungen angegriffen. Havanna spricht von einem Völkerrechtsverstoß. US-Präsident Donald Trump warnt den Inselstaat vor einem Gegenschlag."
+          "title": "Kuba-Krise: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+          "link": "https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html",
+          "published": "2026-12-28T21:25:18+00:00",
+          "summary": "Nach dem US-Militärschlag gegen Kuba beantragen China und Russland eine Sondersitzung des UN-Sicherheitsrates. Die ist nun auch terminiert."
         },
         {
-          "title": "Hilfen für Arme: Sozialverbände kritisieren Nullrunden bei der Grundsicherung",
-          "link": "https://www.handelsblatt.com/politik/deutschland/hilfen-fuer-arme-sozialverbaende-kritisieren-nullrunden-bei-der-grundsicherung/100280645.html",
-          "published": "2026-12-28T15:05:09+00:00",
-          "summary": "Kurz vor Weihnachten beschloss das Bundeskabinett ein Gesetz, mit dem die Regelsätze bis Mitte 2028 eingefroren werden. Der Paritätische Gesamtverband erhebt Vorwürfe."
+          "title": "Ukraine-Krieg: Putin entschuldigt sich für russische Rakete über Finnland",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html",
+          "published": "2026-12-28T19:18:33+00:00",
+          "summary": "Russlands Präsident hat seinem finnischen Amtskollegen versichert, bei der Luftraumverletzung habe es sich um ein Versehen gehandelt. Putin sei sich der Schwere des Vorfalls bewusst."
         },
         {
-          "title": "Krise zwischen USA und Kuba: Kubas Außenminister: Kuba ist Freund des US-Volks",
-          "link": "https://www.handelsblatt.com/politik/international/krise-zwischen-usa-und-kuba-kubas-aussenminister-kuba-ist-freund-des-us-volks/100280528.html",
-          "published": "2026-12-28T15:02:48+00:00",
-          "summary": "US-Präsident Trump warnt vor dem Raketen- und Drohnenarsenal Kubas. Der Außenminister des Inselstaats bestreitet die Vorwürfe - und weist auf fatale Folgen im Falle eines US-Angriffs hin."
+          "title": "Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni",
+          "link": "https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html",
+          "published": "2026-12-28T18:27:38+00:00",
+          "summary": "Fresenius wirft dem früheren Vorstand Stephan Sturm Pflichtverletzungen vor und behält Prämien ein. Nun gewinnt Sturm mit dem ersten Urteil. Das Unternehmen geht in Berufung."
         }
       ],
       "error": null
@@ -86,6 +86,24 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
+          "link": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
+          "published": "2026-12-28T22:48:10+00:00",
+          "summary": "Der US-Militärschlag gegen Kuba löst an der Wall Street keine Erschütterung aus, Begeisterung allerdings auch nicht. Dass vor allem Tech-Werte schwächeln, hat einen anderen Grund."
+        },
+        {
+          "title": "Kurzfristig viel Geld gesetzt: Dutzende machen mit Polymarket nach Kuba-Angriff Reibach",
+          "link": "https://www.n-tv.de/wirtschaft/Dutzende-machen-mit-Polymarket-nach-Kuba-Angriff-Reibach-id31684688.html",
+          "published": "2026-12-28T18:34:21+00:00",
+          "summary": "Bei Polymarket können Nutzer auf alles mögliche wetten, unter anderem auf Angriffe der USA auf andere Länder. In der vergangenen Nacht nutzen einige neue User die Chance und gewinnen Zehntausende …"
+        },
+        {
+          "title": "Höhere Preise ab 2027 möglich: Verband erwartet Ansturm an Tankstellen",
+          "link": "https://www.n-tv.de/wirtschaft/Verband-erwartet-Ansturm-an-Tankstellen-id31684295.html",
+          "published": "2026-12-28T16:41:56+00:00",
+          "summary": "Zum Jahresende läuft die 12-Uhr-Regel an Tankstellen aus, zudem steigen Energiesteuer und weitere Abgaben. Der Freie-Tankstellen-Verband rechnet deshalb in den letzten Tagen dieses Jahres mit langen …"
+        },
+        {
           "title": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
           "link": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
           "published": "2026-12-28T15:27:40+00:00",
@@ -96,24 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Forscher-sagen-nur-moderates-Plus-bei-Mieten-und-Kaufpreisen-voraus-id31670967.html",
           "published": "2026-12-28T13:35:43+00:00",
           "summary": "Besonders in Städten haben die Mieten in den vergangenen Jahren deutlich angezogen, die Kaufpreise für Immobilien liegen auf hohem Niveau. Doch Ökonomen sehen Entspannung für die kommenden Jahre."
-        },
-        {
-          "title": "Umfassende Sanierungen: Deutsche Bahn stimmt Kunden auf zwei Jahre Geduldsprobe ein",
-          "link": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-stimmt-Kunden-auf-zwei-Jahre-Geduldsprobe-ein-id31682257.html",
-          "published": "2026-12-28T06:28:09+00:00",
-          "summary": "Bereits jetzt ist der Fernverkehr der Deutschen Bahn so unpünktlich wie nie. Dennoch schwört Bahn-Manager Philipp Nagl die Fahrgäste auf weitere zwei Jahre \"harte Zeiten\" ein. Grund sind demnach die …"
-        },
-        {
-          "title": "Viel weniger Ausbildungsplätze: Die Aussichten für den deutschen Arbeitsmarkt bleiben schlecht",
-          "link": "https://www.n-tv.de/wirtschaft/Die-Aussichten-fuer-den-deutschen-Arbeitsmarkt-bleiben-schlecht-id31682086.html",
-          "published": "2026-12-28T03:38:31+00:00",
-          "summary": "Mit dem Stellenabbau in der Industrie und so wenigen jungen Menschen in Ausbildung wie schon lange nicht mehr hat der Arbeitsmarkt hierzulande zwei große Sorgenkinder. Zeitnah wird keine Besserung …"
-        },
-        {
-          "title": "Maßnahme ohne Wirkung?: BFT rechnet trotz Spritpreisdeckel mit deutlich höheren Preisen",
-          "link": "https://www.n-tv.de/wirtschaft/Tanken-Spritpreisdeckel-ohne-Effekt-fuer-Autofahrer-id31682023.html",
-          "published": "2026-12-28T03:09:13+00:00",
-          "summary": "In wenigen Tagen läuft der Tankrabatt aus. Kurz darauf tritt der Spritpreisdeckel in Kraft. Im Gegensatz zu Ersterem wird dieser Autofahrer aber wohl nicht entlasten."
         }
       ],
       "error": null
@@ -133,10 +133,10 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
-          "published": "2026-12-28T12:23:34+00:00",
-          "summary": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle …"
+          "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+          "published": "2026-12-28T17:15:45+00:00",
+          "summary": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November."
         },
         {
           "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Erdgas: Der Erfolg von Leag verändert die Ausschreibung von Kraftwerken",
+          "link": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html",
+          "published": "2026-12-28T20:13:00+00:00",
+          "summary": "Kurz vor Silvester endet die zweite Auktion für zusätzliche Gaskraftwerke. Können kühne Bieter wieder mit alten Anlagen triumphieren?"
+        },
+        {
+          "title": "Geheimdienste: Wie russische Gruppen mit Lügen die Landtagswahlen beeinflussen wollten",
+          "link": "https://www.wiwo.de/politik/deutschland/wie-russlands-spione-versuchten-afd-und-bsw-bei-landtagswahlen-zu-staerken/100279841.html",
+          "published": "2026-12-28T20:12:00+00:00",
+          "summary": "Eine Abteilung des russischen Geheimdienstes wollte die Landtagswahlen in Ostdeutschland beeinflussen. Doch deutsche Dienste waren bereit zu kontern."
+        },
+        {
+          "title": "Havanna: USA haben Kuba angegriffen – Trump kündigt Gespräche an",
+          "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-donald-trump-kuendigt-gespraeche-mit-havanna-an/100280552.html",
+          "published": "2026-12-28T19:26:00+00:00",
+          "summary": "Die USA haben Ziele in Havanna angegriffen. Laut US-Präsident Trump galt der Schlag Kubas Drohnenprogramm. Kubas Staatschef Díaz-Canel weist die Vorwürfe zurück."
+        },
+        {
           "title": "Rentenpunkte: Pflege im Ruhestand – diese Rentenpunkte fallen 2027 weg",
           "link": "https://www.wiwo.de/finanzen/steuern-recht/aenderung-zum-1-januar-keine-zusatz-rentenpunkte-mehr-durch-pflege-in-teilrente/100280663.html",
-          "published": "2026-12-28T15:22:00+00:00",
+          "published": "2026-12-28T19:05:00+00:00",
           "summary": "Wer neben der Rente Angehörige pflegt, muss sich auf Änderungen einstellen. Was ab Januar 2027 gilt und worauf Betroffene achten sollten."
         },
         {
-          "title": "Angriff auf Kuba: Was darf Donald Trump – und wo liegen die Grenzen?",
-          "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-was-darf-donald-trump-und-wo-liegen-seine-grenzen/100280669.html",
-          "published": "2026-12-28T15:09:00+00:00",
-          "summary": "Kritiker sehen im US-Angriff auf Kuba einen Bruch des Völkerrechts. Auch innerhalb der USA ist umstritten, welche militärischen Befugnisse der US-Präsident hat."
-        },
-        {
-          "title": "Tankrabatt entfällt: Spritpreisdeckel greift erst ab 6. Januar – so sparen Sie beim Tanken",
-          "link": "https://www.wiwo.de/unternehmen/auto/tipps-fuer-sparfuechse-tankrabatt-und-12-uhr-regel-enden-so-sparen-sie-beim-tanken/100279650.html",
-          "published": "2026-12-28T15:06:00+00:00",
-          "summary": "Ende Dezember entfällt der Tankrabatt. Und ab 2027 dürfen Tankstellen ihre Preise wieder den ganzen Tag erhöhen. Welche Strategien helfen, zu sparen?"
-        },
-        {
-          "title": "Lufthansa: Kabinenpersonal lässt Tarifpaket scheitern",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/lufthansa-kabinenpersonal-laesst-tarifkompromiss-scheitern/100280637.html",
-          "published": "2026-12-28T15:01:00+00:00",
-          "summary": "Nur ein Drittel stimmte für die Vereinbarung, die für etwa 20.000 Beschäftigte gegolten hätte. Das Paket hätte betriebsbedingte Kündigungen bis Ende 2029 ausgeschlossen."
-        },
-        {
-          "title": "Persönliches Coaching: „Diese Coaches bauen subtilen Druck auf“",
-          "link": "https://www.wiwo.de/erfolg/beruf/coaching-schattenseiten-viele-kunden-braeuchten-therapie-kein-coaching/100154294.html",
-          "published": "2026-12-28T15:00:00+00:00",
-          "summary": "Der Coaching-Markt wächst – genau wie die Risiken. Welche Nebenwirkungen unprofessionelle Angebote haben können und wie Sie diese erkennen."
+          "title": "Hackerangriff: Hackerangriff auf Coinbase – Kryptowerte stehen unter Druck",
+          "link": "https://www.wiwo.de/finanzen/boerse/hackerangriff-auf-coinbase-kryptowerte-stehen-unter-druck-aktie-faellt/100280654.html",
+          "published": "2026-12-28T18:58:00+00:00",
+          "summary": "Ein Fehler bei der Einzahlungsabwicklung ermöglichte den Diebstahl von Unternehmensgeldern und verunsichert Anleger. Die Coinbase-Aktie gibt nach."
         }
       ],
       "error": null
@@ -210,6 +210,18 @@
       "site": "https://www.ingenieur.de",
       "url": "https://www.ingenieur.de/feed/",
       "items": [
+        {
+          "title": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+          "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
+          "published": "2026-12-28T20:53:42+00:00",
+          "summary": "Nach einer Explosion ist ein Mehrfamilienhaus in Leverkusen-Alkenrath eingestürzt. Zwei Menschen kamen ums Leben, vermutlich zehn werden noch vermisst. Die Suche geht nachts weiter. Laut WDR prüfen …"
+        },
+        {
+          "title": "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
+          "link": "https://www.ingenieur.de/strassen-aus-dem-werk-diese-bauweise-koennte-uns-lange-baustellen-ersparen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
+          "published": "2026-12-28T16:56:12+00:00",
+          "summary": "Straßen nachts sanieren und morgens wieder für den Verkehr freigeben: Vorgefertigte Betonplatten machen das möglich. Bis zu 43 t wiegen die einzelnen Elemente. Auch in Deutschland kommt die Bauweise …"
+        },
         {
           "title": "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
           "link": "https://www.ingenieur.de/50-jahre-hoai-organisiert-deutschland-seine-bauprojekte-falsch-ab388d7e-b84e-45c7-8d99-f9cae80052d2/",
@@ -223,22 +235,10 @@
           "summary": "Mehr als 150 Mio. € Schaden haben die Betroffenen des Sparkassen-Einbruchs in Gelsenkirchen-Buer geltend gemacht. Ein knappes Jahr nach der Tat beschreibt ein bislang unveröffentlichtes Gutachten …"
         },
         {
-          "title": "Wohnhaus in Leverkusen eingestürzt: Wie kann ein Tragwerk versagen?",
-          "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
-          "published": "2026-12-28T14:09:58+00:00",
-          "summary": "Ein Mehrfamilienhaus in Leverkusen-Alkenrath ist nach einer Explosion eingestürzt. Medien berichten inzwischen von zwei geborgenen Todesopfern. Das Haus wurde bis 2024 modernisiert und hatte keinen …"
-        },
-        {
           "title": "Altermagnetismus: Die ungewöhnliche Kraft hinter den Speicherchips von morgen",
           "link": "https://www.ingenieur.de/verdrehte-kristalle-erzeugen-ungewoehnlichen-magnetismus-was-altermagnetismus-besonders-macht-1cfaea47-48e9-4ddb-bc47-a79eb84f4ae6/",
           "published": "2026-12-28T14:00:00+00:00",
           "summary": "Um 90 Grad verdrehte Kristallschichten können Altermagnetismus erzeugen. Das könnte spintronische Speicherchips schneller und störungsärmer machen."
-        },
-        {
-          "title": "Heizung richtig einstellen: Diese Fehler treiben Ihre Heizkosten hoch",
-          "link": "https://www.ingenieur.de/heizung-richtig-einstellen-diese-fehler-treiben-die-heizkosten-hoch-2f5d5bd3-0793-4864-80a6-50df92d90dbe/",
-          "published": "2026-12-28T13:21:00+00:00",
-          "summary": "Der Heizkörper ist heiß, doch das Wohnzimmer wird nicht richtig warm? Oder die Heizung läuft selbst bei mildem Wetter mit hohen Temperaturen? Mit der passenden Einstellung von Thermostaten und …"
         }
       ],
       "error": null
