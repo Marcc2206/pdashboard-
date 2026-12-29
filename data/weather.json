@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:42:01+00:00",
+  "generatedAt": "2026-12-29T23:03:34+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,28 +7,28 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-29T18:30",
-    "temperatur": 6.7,
-    "gefuehlt": 2.2,
-    "luftfeuchte": 84,
-    "niederschlag": 0.0,
-    "wind": 21.1,
+    "zeit": "2026-12-30T00:00",
+    "temperatur": 7.0,
+    "gefuehlt": 3.0,
+    "luftfeuchte": 88,
+    "niederschlag": 0.1,
+    "wind": 19.2,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 3,
-      "text": "Bedeckt",
-      "icon": "☁️"
+      "code": 61,
+      "text": "Leichter Regen",
+      "icon": "🌦️"
     }
   },
   "tage": [
     {
-      "datum": "2026-12-29",
-      "max": 7.1,
-      "min": 6.0,
-      "regenwahrscheinlichkeit": 15,
-      "sonnenaufgang": "2026-12-29T08:34",
-      "sonnenuntergang": "2026-12-29T16:20",
+      "datum": "2026-12-30",
+      "max": 9.3,
+      "min": 6.4,
+      "regenwahrscheinlichkeit": 100,
+      "sonnenaufgang": "2026-12-30T08:34",
+      "sonnenuntergang": "2026-12-30T16:21",
       "wetter": {
         "code": 61,
         "text": "Leichter Regen",
@@ -36,23 +36,10 @@
       }
     },
     {
-      "datum": "2026-12-30",
-      "max": 9.2,
-      "min": 6.7,
-      "regenwahrscheinlichkeit": 98,
-      "sonnenaufgang": "2026-12-30T08:34",
-      "sonnenuntergang": "2026-12-30T16:21",
-      "wetter": {
-        "code": 80,
-        "text": "Leichte Schauer",
-        "icon": "🌦️"
-      }
-    },
-    {
       "datum": "2026-12-31",
-      "max": 7.2,
+      "max": 6.8,
       "min": 3.6,
-      "regenwahrscheinlichkeit": 90,
+      "regenwahrscheinlichkeit": 98,
       "sonnenaufgang": "2026-12-31T08:34",
       "sonnenuntergang": "2026-12-31T16:22",
       "wetter": {
@@ -63,15 +50,28 @@
     },
     {
       "datum": "2027-01-01",
-      "max": 5.2,
-      "min": 0.9,
-      "regenwahrscheinlichkeit": 80,
+      "max": 5.1,
+      "min": 1.4,
+      "regenwahrscheinlichkeit": 88,
       "sonnenaufgang": "2027-01-01T08:34",
       "sonnenuntergang": "2027-01-01T16:23",
       "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
+        "code": 80,
+        "text": "Leichte Schauer",
         "icon": "🌦️"
+      }
+    },
+    {
+      "datum": "2027-01-02",
+      "max": 3.3,
+      "min": 0.8,
+      "regenwahrscheinlichkeit": 89,
+      "sonnenaufgang": "2027-01-02T08:34",
+      "sonnenuntergang": "2027-01-02T16:25",
+      "wetter": {
+        "code": 85,
+        "text": "Schneeschauer",
+        "icon": "🌨️"
       }
     }
   ]

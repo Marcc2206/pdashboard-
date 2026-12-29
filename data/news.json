@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:41:57+00:00",
+  "generatedAt": "2026-12-29T23:03:30+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "published": "2026-12-29T17:34:18+00:00",
-          "summary": "Auf der Sondersitzung des Sicherheitsrats der Vereinten Nationen haben die USA ihren Militäreinsatz gegen Kuba verteidigt. Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident …"
+          "title": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13076.html",
+          "published": "2026-12-29T22:28:44+00:00",
+          "summary": ""
         },
         {
           "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
           "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "published": "2026-12-29T17:31:00+00:00",
-          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Rettungskräfte haben ein drittes und viertes Todesopfer geborgen."
+          "published": "2026-12-29T22:05:00+00:00",
+          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Vier Tote wurden …"
         },
         {
-          "title": "Jetzt live - Entscheidung beim Eröffnungsspringen in Oberstdorf",
-          "link": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co841/vierschanzentournee/ma12106975/liveticker-list",
-          "published": "2026-12-29T16:56:50+00:00",
-          "summary": "In Oberstdorf läuft der zweite Durchgang beim Springen der Vierschanzentournee. Es führt Marius Lindvik vor Domen Prevc. Können die Deutschen etwas aufholen?"
+          "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "published": "2026-12-29T21:59:03+00:00",
+          "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land."
+        },
+        {
+          "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+          "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+          "published": "2026-12-29T20:35:10+00:00",
+          "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der …"
         },
         {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708310.html",
-          "published": "2026-12-29T16:41:27+00:00",
-          "summary": ""
-        },
-        {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82916.html",
-          "published": "2026-12-29T16:17:33+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708460.html",
+          "published": "2026-12-29T20:32:50+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Nach US-Angriff: Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
-          "link": "https://www.handelsblatt.com/politik/international/nach-us-angriff-kuba-internationaler-rueckhalt-und-zweifel-an-us-begruendung/100280756.html",
-          "published": "2026-12-29T17:23:12+00:00",
-          "summary": "Nach dem US-Angriff teilt Kubas Regierung Solidaritätsbekundungen aus mehreren Ländern. Der UN-Sicherheitsrat berät. Derweil werden Zweifel an der Begründung für den Angriff lauter."
+          "title": "Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+          "link": "https://www.handelsblatt.com/technik/it-internet/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond/100280938.html",
+          "published": "2026-12-29T21:15:55+00:00",
+          "summary": "Mit Starlink baute SpaceX ein weltumspannendes Netz zur Internet-Versorgung aus dem All auf. Jetzt will die Firma von Tech-Milliardär Elon Musk auch den Mond vernetzen."
         },
         {
-          "title": "Märkte Insight: Trotz höherer Bewertung schlagen Versicherer-Aktien den Markt",
-          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-trotz-hoeherer-bewertung-schlagen-versicherer-aktien-den-markt/100277132.html",
-          "published": "2026-12-29T17:11:26+00:00",
-          "summary": "Nach starken Kurszuwächsen ist die Branche nicht mehr günstig bewertet. Doch ein starkes Argument spricht für die Titel, analysiert Ulf Sommer."
+          "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-erneut-mit-verlusten-ki-und-chip-sorgen/100280881.html",
+          "published": "2026-12-29T21:12:17+00:00",
+          "summary": "Der Angriff der USA auf Kuba drückt auf die Stimmung. Auch Inflationssorgen kommen zurück. Schafft die Wall Street vor Jahresende wieder die Wende ins Plus?"
         },
         {
-          "title": "Doppel-Interview: „Der Spritpreisdeckel wird höhere Preise nicht ausgleichen“",
-          "link": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
-          "published": "2026-12-29T17:04:00+00:00",
-          "summary": "Die Fraktionsvizes Armand Zorn und Sepp Müller bilden eine der letzten Achsen der Koalition. Sie verraten, was sie vom neuen Spritpreisdeckel erwarten und was andere von ihnen lernen können."
+          "title": "Neues Projekt: Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+          "link": "https://www.handelsblatt.com/technik/it-internet/neues-projekt-lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond/100280936.html",
+          "published": "2026-12-29T21:00:40+00:00",
+          "summary": "Mit Starlink baute SpaceX ein weltumspannendes Netz zur Internet-Versorgung aus dem All auf. Jetzt will die Firma von Tech-Milliardär Elon Musk auch den Mond vernetzen."
         },
         {
-          "title": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
-          "published": "2026-12-29T17:02:03+00:00",
-          "summary": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure bescheren dem Dax eine siebentägige Gewinnserie."
+          "title": "Derivate: Dämpfer für Coinbase & Co: US-Gericht blockiert Produkte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
+          "published": "2026-12-29T20:51:23+00:00",
+          "summary": "Die Aufsicht CFTC hatte im November noch Perpetuals erlaubt – also Aktien-Derivate ohne festes Laufzeitende. Dagegen klagten klassische Börsen. Nun hat eine Richterin die Genehmigung gekippt."
         },
         {
-          "title": "Deep Read: Der Mann, der die AfD groß gemacht hat",
-          "link": "https://www.handelsblatt.com/politik/deutschland/afd-der-mann-der-die-partei-gross-gemacht-hat/100275315.html",
-          "published": "2026-12-29T17:02:01+00:00",
-          "summary": "Ausgerechnet jetzt zieht sich das AfD-Mitgründer Alexander Gauland zurück. Die einen sehen in ihm den Architekten des Aufstiegs, andere den Mann, der Radikale gewähren ließ."
+          "title": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
+          "link": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
+          "published": "2026-12-29T18:50:12+00:00",
+          "summary": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, KI-Technologie zu stehlen."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren",
+          "link": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-auf-dem-Mond-installieren-id31687875.html",
+          "published": "2026-12-29T20:29:36+00:00",
+          "summary": "Die USA und China arbeiten daran, wieder Menschen auf den Mond zu bringen. Damit das erschwinglicher wird, arbeitet SpaceX an einem Satellitennetzwerk auf dem Erdtrabanten. Jetzt wird ein erster …"
+        },
         {
           "title": "Doppelmoral zum Jahreswechsel: Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
           "link": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Commerzbank-Aufsichtsrat-geht-auf-Konfrontationskurs-mit-Unicredit-id31686322.html",
           "published": "2026-12-29T11:42:50+00:00",
           "summary": "Die Unicredit hat de facto inzwischen die Kontrollmehrheit bei der Commerzbank. Den Aufsichtsrat des Geldinstituts wollen die Italiener zeitig kräftig verändern. Das sorgt für lautstarke Proteste."
-        },
-        {
-          "title": "\"Importflut aus Volksrepublik\": Deutschland hat \"gewaltiges\" Handelsdefizit mit China",
-          "link": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
-          "published": "2026-12-29T11:42:45+00:00",
-          "summary": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro. Ursächlich dafür sind die Importflut aus dem Reich der Mitte und die …"
         }
       ],
       "error": null
@@ -133,16 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
+          "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+          "published": "2026-12-29T17:43:26+00:00",
+          "summary": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der …"
+        },
+        {
           "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
           "published": "2026-12-29T12:22:59+00:00",
           "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück."
-        },
-        {
-          "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-          "published": "2026-12-29T09:16:03+00:00",
-          "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort."
         },
         {
           "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
@@ -172,6 +172,18 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Bosch, Siemens, BASF: Was ist aus den Patentstars unter den deutschen Konzernen nur geworden?",
+          "link": "https://www.wiwo.de/unternehmen/industrie/patente-wie-deutsche-konzerne-gegen-china-verlieren/100278885.html",
+          "published": "2026-12-29T19:03:52+00:00",
+          "summary": "China meldet immer mehr Patente an, deutsche Unternehmen immer weniger. Eine exklusive Auswertung zeigt, in welchen Branchen der Rückstand bereits besonders groß ist"
+        },
+        {
+          "title": "US-Angriff auf Kuba: USA verteidigen sich vor UN‑Sicherheitrat – Guterres ruft zur Zurückhaltung auf",
+          "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-un-sicherheitsrat-tagt-nach-militaerschlag/100280552.html",
+          "published": "2026-12-29T18:52:00+00:00",
+          "summary": "Der UN-Sicherheitsrat beschäftigt sich mit dem US-Angriff auf Kuba. Von vielen Seiten kommen erneut Verurteilungen – aber die USA verteidigen sich."
+        },
+        {
           "title": "RTL‑Plus-Kosten 2027: So teuer ist ein Basic- und Premium-Abo bei RTL+",
           "link": "https://www.wiwo.de/unternehmen/dienstleister/rtl-plus-kosten-2027-preise-der-basic-premium-und-premium-werbefrei-abos/30063560.html",
           "published": "2026-12-29T17:12:00+00:00",
@@ -188,18 +200,6 @@
           "link": "https://www.wiwo.de/politik/deutschland/mindestlohn-2027-entwicklung-hoehe-branchenmindestloehne-im-ueberblick/28399530.html",
           "published": "2026-12-29T17:07:00+00:00",
           "summary": "In Deutschland gilt ein gesetzlicher Mindestlohn, dessen Höhe regelmäßig diskutiert wird. Zuletzt hat das Bundeskabinett eine deutliche Anhebung für 2027 beschlossen."
-        },
-        {
-          "title": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
-          "link": "https://www.wiwo.de/technologie/digitale-welt/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280921.html",
-          "published": "2026-12-29T17:03:00+00:00",
-          "summary": "Im US-Kongress steht im Februar eine Anhörung mit KI-Bossen an. Die Demokraten, die von Trumps Republikanern die Mehrheit übernehmen, wollen über Regeln für Künstliche Intelligenz reden."
-        },
-        {
-          "title": "Altersvorsorge: Diese vier Fälle zeigen, wer vom Altersvorsorgedepot wirklich profitiert",
-          "link": "https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-2027-fuer-wen-sich-das-neue-vorsorgedepot-wirklich-lohnt/100267511.html",
-          "published": "2026-12-29T16:52:00+00:00",
-          "summary": "Das Altersvorsorgedepot läutet eine neue Ära der geförderten Vorsorge ein. Deutschland verabschiedet sich von Garantien und setzt auf Aktien. Das müssen Sie beachten."
         }
       ],
       "error": null
@@ -211,16 +211,16 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
+          "title": "Hauseinsturz in Leverkusen: Vier Tote – die Suche geht weiter",
+          "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
+          "published": "2026-12-29T18:05:36+00:00",
+          "summary": "Vier Menschen sind nach dem Hauseinsturz in Leverkusen-Alkenrath tot geborgen worden. Vier weitere werden vermisst. Die Polizei ermittelt gegen einen 56-jährigen Bewohner. Was zur Ursache bekannt ist …"
+        },
+        {
           "title": "Nur 8 cm breit: Was den Axialflussmotor von Mercedes so besonders macht",
           "link": "https://www.ingenieur.de/nur-8-cm-breit-was-den-axialflussmotor-von-mercedes-so-besonders-macht-86197f19-1400-476f-ae8a-e534e9e7ce78/",
           "published": "2026-12-29T17:13:41+00:00",
           "summary": "Mercedes baut in Berlin Axialflussmotoren in Serie. Drei der kompakten Motoren treiben die stärkeren Varianten des elektrischen AMG GT an. Doch weshalb sind sie so leistungsfähig – und warum …"
-        },
-        {
-          "title": "Hauseinsturz in Leverkusen: Polizei ermittelt wegen Sprengstoffexplosion",
-          "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
-          "published": "2026-12-29T15:48:23+00:00",
-          "summary": "Nach dem Hauseinsturz in Leverkusen-Alkenrath ermitteln Polizei und Staatsanwaltschaft gegen einen 56-jährigen Bewohner. Zwei Menschen kamen ums Leben, sechs werden nach dem zuletzt bekannten Stand …"
         },
         {
           "title": "Wie hoch fliegen Flugzeuge und warum nicht höher?",
