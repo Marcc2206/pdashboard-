@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:04:24+00:00",
+  "generatedAt": "2026-12-29T17:41:57+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "published": "2026-12-29T17:34:18+00:00",
+          "summary": "Auf der Sondersitzung des Sicherheitsrats der Vereinten Nationen haben die USA ihren Militäreinsatz gegen Kuba verteidigt. Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident …"
+        },
+        {
+          "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
+          "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+          "published": "2026-12-29T17:31:00+00:00",
+          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Rettungskräfte haben ein drittes und viertes Todesopfer geborgen."
+        },
+        {
+          "title": "Jetzt live - Entscheidung beim Eröffnungsspringen in Oberstdorf",
+          "link": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co841/vierschanzentournee/ma12106975/liveticker-list",
+          "published": "2026-12-29T16:56:50+00:00",
+          "summary": "In Oberstdorf läuft der zweite Durchgang beim Springen der Vierschanzentournee. Es führt Marius Lindvik vor Domen Prevc. Können die Deutschen etwas aufholen?"
+        },
+        {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708156.html",
-          "published": "2026-12-29T08:57:14+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708310.html",
+          "published": "2026-12-29T16:41:27+00:00",
           "summary": ""
         },
         {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82866.html",
-          "published": "2026-12-29T08:53:21+00:00",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82916.html",
+          "published": "2026-12-29T16:17:33+00:00",
           "summary": ""
-        },
-        {
-          "title": "Antje Erhard, HR, zu den wirtschaftlichen Folgen nach US-Angriff auf Kuba",
-          "link": "https://www.tagesschau.de/video/video-1708110.html",
-          "published": "2026-12-29T08:47:58+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "published": "2026-12-29T08:33:44+00:00",
-          "summary": "Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\". US-Außenminister Rubio soll vor dem Kongress zu den US-Angriffen aussagen. Der UN-Sicherheitsrat …"
-        },
-        {
-          "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-          "published": "2026-12-29T08:29:34+00:00",
-          "summary": "Am Dienstag gibt es meist viele Wolken und gebietsweise fällt etwas Regen, in den Hochlagen ein paar Flocken. Im Norden und Nordosten fällt häufiger Regen und es ist windig. In Alpennähe ist es …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Autobauer: Michael Leiters steht bei Porsche vor dem härtesten Jahr seiner Sanierung",
-          "link": "https://www.handelsblatt.com/unternehmen/industrie/porsche-warum-2027-fuer-michael-leiters-zum-entscheidenden-jahr-wird/100272969.html",
-          "published": "2026-12-29T08:55:00+00:00",
-          "summary": "2027 soll der Porsche-Chef so viel einsparen wie in keinem anderen Jahr des Komplettumbaus. Trotzdem dürfte die Marge des Sportwagenbauers weiter sinken."
+          "title": "Nach US-Angriff: Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
+          "link": "https://www.handelsblatt.com/politik/international/nach-us-angriff-kuba-internationaler-rueckhalt-und-zweifel-an-us-begruendung/100280756.html",
+          "published": "2026-12-29T17:23:12+00:00",
+          "summary": "Nach dem US-Angriff teilt Kubas Regierung Solidaritätsbekundungen aus mehreren Ländern. Der UN-Sicherheitsrat berät. Derweil werden Zweifel an der Begründung für den Angriff lauter."
         },
         {
-          "title": "Grundversorgungstarife: So dürfte sich Energie 2027 entwickeln",
-          "link": "https://www.handelsblatt.com/politik/deutschland/energie-wie-sich-die-strom-und-gaspreise-2027-entwickeln-duerften/100280545.html",
-          "published": "2026-12-29T08:54:00+00:00",
-          "summary": "Zum Jahreswechsel zahlen Haushalte in der Grundversorgung im Schnitt weniger für Strom, aber mehr für Gas. Was hinter der gegensätzlichen Preisentwicklung steckt."
+          "title": "Märkte Insight: Trotz höherer Bewertung schlagen Versicherer-Aktien den Markt",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-trotz-hoeherer-bewertung-schlagen-versicherer-aktien-den-markt/100277132.html",
+          "published": "2026-12-29T17:11:26+00:00",
+          "summary": "Nach starken Kurszuwächsen ist die Branche nicht mehr günstig bewertet. Doch ein starkes Argument spricht für die Titel, analysiert Ulf Sommer."
         },
         {
-          "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html",
-          "published": "2026-12-29T08:42:28+00:00",
-          "summary": "Der Konflikt zwischen Kuba und den USA beschäftigt auch Investoren in Asien. Bei den Einzelwerten gewannen allerdings vor allem Aktien aus dem Bereich Cybersicherheit."
+          "title": "Doppel-Interview: „Der Spritpreisdeckel wird höhere Preise nicht ausgleichen“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
+          "published": "2026-12-29T17:04:00+00:00",
+          "summary": "Die Fraktionsvizes Armand Zorn und Sepp Müller bilden eine der letzten Achsen der Koalition. Sie verraten, was sie vom neuen Spritpreisdeckel erwarten und was andere von ihnen lernen können."
         },
         {
-          "title": "Lohnuntergrenze: Mindestlohn steigt - Minister erwartet Impulse",
-          "link": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse/100280788.html",
-          "published": "2026-12-29T08:31:54+00:00",
-          "summary": "Wer zum Mindestlohn arbeitet, bekommt ab Neujahr 70 Cent mehr pro Stunde. Der Arbeitsminister erwartet Auswirkungen über den Geldbeutel der betroffenen Beschäftigten hinaus."
+          "title": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
+          "published": "2026-12-29T17:02:03+00:00",
+          "summary": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure bescheren dem Dax eine siebentägige Gewinnserie."
         },
         {
-          "title": "Dax aktuell: Dax setzt seine Weihnachtsrally fort – beste Serie seit Juni",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-steigt-weiter-beste-serie-seit-juni/100280791.html",
-          "published": "2026-12-29T08:30:26+00:00",
-          "summary": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure treiben den Dax den siebten Tag in Folge an."
+          "title": "Deep Read: Der Mann, der die AfD groß gemacht hat",
+          "link": "https://www.handelsblatt.com/politik/deutschland/afd-der-mann-der-die-partei-gross-gemacht-hat/100275315.html",
+          "published": "2026-12-29T17:02:01+00:00",
+          "summary": "Ausgerechnet jetzt zieht sich das AfD-Mitgründer Alexander Gauland zurück. Die einen sehen in ihm den Architekten des Aufstiegs, andere den Mann, der Radikale gewähren ließ."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
-          "link": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
-          "published": "2026-12-28T22:48:10+00:00",
-          "summary": "Der US-Militärschlag gegen Kuba löst an der Wall Street keine Erschütterung aus, Begeisterung allerdings auch nicht. Dass vor allem Tech-Werte schwächeln, hat einen anderen Grund."
+          "title": "Doppelmoral zum Jahreswechsel: Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
+          "link": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
+          "published": "2026-12-29T16:26:56+00:00",
+          "summary": "Mit Ende dieses Jahres macht Europa Schluss mit dem LNG-Import aus Russland. In den Wochen davor proben EU-Länder allerdings nicht den Verzicht, sondern nutzen die letzte Chance."
         },
         {
-          "title": "Kurzfristig viel Geld gesetzt: Dutzende machen mit Polymarket nach Kuba-Angriff Reibach",
-          "link": "https://www.n-tv.de/wirtschaft/Dutzende-machen-mit-Polymarket-nach-Kuba-Angriff-Reibach-id31684688.html",
-          "published": "2026-12-28T18:34:21+00:00",
-          "summary": "Bei Polymarket können Nutzer auf alles Mögliche wetten, unter anderem auf Angriffe der USA auf andere Länder. In der vergangenen Nacht nutzen einige neue User die Chance und gewinnen Zehntausende …"
+          "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen",
+          "link": "https://www.n-tv.de/wirtschaft/Hacker-stiehlt-Code-von-zwei-Google-KI-Modellen-id31687340.html",
+          "published": "2026-12-29T15:48:07+00:00",
+          "summary": "Die Weihnachtsfeiertage nutzt ein Hacker, um sich illegal Zutritt in den Code von Google Gemini zu verschaffen. Nutzerdaten erlangt er nicht. Mit leeren Händen rückt er dennoch nicht ab."
         },
         {
-          "title": "Höhere Preise ab 2027 möglich: Verband erwartet Ansturm an Tankstellen",
-          "link": "https://www.n-tv.de/wirtschaft/Verband-erwartet-Ansturm-an-Tankstellen-id31684295.html",
-          "published": "2026-12-28T16:41:56+00:00",
-          "summary": "Zum Jahresende läuft die 12-Uhr-Regel an Tankstellen aus, zudem steigen Energiesteuer und weitere Abgaben. Der Freie-Tankstellen-Verband rechnet deshalb in den letzten Tagen dieses Jahres mit langen …"
+          "title": "Rabattaktion läuft aus: Mineralölwirtschaft rechnet mit Preishammer beim Tanken",
+          "link": "https://www.n-tv.de/wirtschaft/Mineraloelwirtschaft-rechnet-mit-Preishammer-beim-Tanken-id31687051.html",
+          "published": "2026-12-29T14:13:51+00:00",
+          "summary": "Zum Jahresende läuft der Tankrabatt in Deutschland aus. Anschließend werden die Preise für Sprit und Benzin kräftig steigen. Für den drohenden Preissprung gibt es aber gleich mehrere Gründe."
         },
         {
-          "title": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
-          "link": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
-          "published": "2026-12-28T15:27:40+00:00",
-          "summary": "20.000 Angestellte der größten deutschen Fluggesellschaft sollen mehr Geld bekommen und entlastet werden. Das empfindet zwei Drittel von ihnen als zu wenig. Sie lehnen die Einigung ab. Jetzt geht der …"
+          "title": "Drohende Übermacht: Commerzbank-Aufsichtsrat geht auf Konfrontationskurs mit Unicredit",
+          "link": "https://www.n-tv.de/wirtschaft/Commerzbank-Aufsichtsrat-geht-auf-Konfrontationskurs-mit-Unicredit-id31686322.html",
+          "published": "2026-12-29T11:42:50+00:00",
+          "summary": "Die Unicredit hat de facto inzwischen die Kontrollmehrheit bei der Commerzbank. Den Aufsichtsrat des Geldinstituts wollen die Italiener zeitig kräftig verändern. Das sorgt für lautstarke Proteste."
         },
         {
-          "title": "Atempause am Immobilienmarkt: Forscher sagen nur moderates Plus bei Mieten und Kaufpreisen voraus",
-          "link": "https://www.n-tv.de/wirtschaft/Forscher-sagen-nur-moderates-Plus-bei-Mieten-und-Kaufpreisen-voraus-id31670967.html",
-          "published": "2026-12-28T13:35:43+00:00",
-          "summary": "Besonders in Städten haben die Mieten in den vergangenen Jahren deutlich angezogen, die Kaufpreise für Immobilien liegen auf hohem Niveau. Doch Ökonomen sehen Entspannung für die kommenden Jahre."
+          "title": "\"Importflut aus Volksrepublik\": Deutschland hat \"gewaltiges\" Handelsdefizit mit China",
+          "link": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
+          "published": "2026-12-29T11:42:45+00:00",
+          "summary": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro. Ursächlich dafür sind die Importflut aus dem Reich der Mitte und die …"
         }
       ],
       "error": null
@@ -133,10 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: Deutsche Aktien weiter gefragt",
+          "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
+          "published": "2026-12-29T12:22:59+00:00",
+          "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück."
+        },
+        {
+          "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-          "published": "2026-12-29T06:35:07+00:00",
-          "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Dabei zeigt sich ein gemischtes Bild an den Finanzmärkten. Für den DAX könnte es weiter aufwärts gehen."
+          "published": "2026-12-29T09:16:03+00:00",
+          "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort."
         },
         {
           "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
@@ -155,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
           "published": "2026-12-21T14:53:47+00:00",
           "summary": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank."
-        },
-        {
-          "title": "Telekom plant riesiges KI-Rechenzentrum",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
-          "published": "2026-12-21T13:45:06+00:00",
-          "summary": "Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Fitness: Rücken stärken, Schmerzen vermeiden – drei Übungen fürs Homeoffice",
-          "link": "https://www.wiwo.de/technologie/forschung/stabiler-und-mobiler-ruecken-staerken-schmerzen-vermeiden-3-uebungen-fuer-zu-hause/100280611.html",
-          "published": "2026-12-29T08:55:00+00:00",
-          "summary": "Rückenschmerzen können den Alltag stark einschränken. Ein Orthopäde erklärt, welche einfachen Bewegungen Schmerzen lindern und Rückenproblemen vorbeugen können."
+          "title": "RTL‑Plus-Kosten 2027: So teuer ist ein Basic- und Premium-Abo bei RTL+",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/rtl-plus-kosten-2027-preise-der-basic-premium-und-premium-werbefrei-abos/30063560.html",
+          "published": "2026-12-29T17:12:00+00:00",
+          "summary": "Am 14. Februar 2027 findet der Super Bowl in Kalifornien statt. Das Sportereignis ist auch auf der Entertainmentplattform RTL+ zu sehen. Was bieten die RTL‑Plus-Abos und wie viel kosten sie?"
         },
         {
-          "title": "Rentenpunkte: Pflege im Ruhestand – diese Rentenpunkte fallen 2027 weg",
-          "link": "https://www.wiwo.de/finanzen/steuern-recht/aenderung-zum-1-januar-keine-zusatz-rentenpunkte-mehr-durch-pflege-in-teilrente/100280663.html",
-          "published": "2026-12-29T08:54:00+00:00",
-          "summary": "Wer neben der Rente Angehörige pflegt, muss sich auf Änderungen einstellen. Was ab Januar 2027 gilt und worauf Betroffene achten sollten."
+          "title": "Paramount+ Kosten 2027: Basis, Standard oder Premium: Die Paramount+-Abos im Überblick",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/paramount-kosten-2027-preise-der-basis-standard-und-premium-abos/30123790.html",
+          "published": "2026-12-29T17:10:00+00:00",
+          "summary": "Paramount ist mit seinem eigenen Streamingdienst seit 2022 in Deutschland aktiv. Die Paramount+-Abos in der Übersicht."
         },
         {
-          "title": "Jobsuche: Angst um ihren Job? So wird die Lage am Arbeitsmarkt 2027",
-          "link": "https://www.wiwo.de/politik/deutschland/arbeitsmarkt-2027-kommt-im-neuen-jahr-der-aufschwung-am-jobmarkt/100277590.html",
-          "published": "2026-12-29T08:53:00+00:00",
-          "summary": "Die deutsche Wirtschaft berappelte sich zuletzt leicht, doch die Arbeitslosigkeit bleibt bislang hoch. Und im neuen Jahr? Eine Analyse."
+          "title": "Mindestlohn 2027: Der aktuelle Mindestlohn und seine Entwicklung im Überblick",
+          "link": "https://www.wiwo.de/politik/deutschland/mindestlohn-2027-entwicklung-hoehe-branchenmindestloehne-im-ueberblick/28399530.html",
+          "published": "2026-12-29T17:07:00+00:00",
+          "summary": "In Deutschland gilt ein gesetzlicher Mindestlohn, dessen Höhe regelmäßig diskutiert wird. Zuletzt hat das Bundeskabinett eine deutliche Anhebung für 2027 beschlossen."
         },
         {
-          "title": "Lohnuntergrenze: Arbeitsminister Schweitzer erwartet Impulse von steigendem Mindestlohn",
-          "link": "https://www.wiwo.de/politik/deutschland/lohnuntergrenze-arbeitsminister-schweitzer-erwartet-impulse-von-steigendem-mindestlohn/100280781.html",
-          "published": "2026-12-29T08:52:38+00:00",
-          "summary": "Wer zum Mindestlohn arbeitet, bekommt ab Neujahr 70 Cent mehr pro Stunde. Der Arbeitsminister erwartet Auswirkungen über den Geldbeutel der betroffenen Beschäftigten hinaus."
+          "title": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
+          "link": "https://www.wiwo.de/technologie/digitale-welt/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280921.html",
+          "published": "2026-12-29T17:03:00+00:00",
+          "summary": "Im US-Kongress steht im Februar eine Anhörung mit KI-Bossen an. Die Demokraten, die von Trumps Republikanern die Mehrheit übernehmen, wollen über Regeln für Künstliche Intelligenz reden."
         },
         {
-          "title": "Neobanken: Wieso machen Onlinebanken plötzlich Konten dicht?",
-          "link": "https://www.wiwo.de/unternehmen/banken/konto-gesperrt-warum-onlinebanken-wie-vivid-ploetzlich-kunden-blockieren/100272410.html",
-          "published": "2026-12-29T08:51:00+00:00",
-          "summary": "Früher N26 und die Comdirect, jetzt Vivid: Immer wieder klagen Kunden über Digitalbanken, die ihre Konten plötzlich sperren. Dahinter verbirgt sich auch ein Bürokratie-Problem."
+          "title": "Altersvorsorge: Diese vier Fälle zeigen, wer vom Altersvorsorgedepot wirklich profitiert",
+          "link": "https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-2027-fuer-wen-sich-das-neue-vorsorgedepot-wirklich-lohnt/100267511.html",
+          "published": "2026-12-29T16:52:00+00:00",
+          "summary": "Das Altersvorsorgedepot läutet eine neue Ära der geförderten Vorsorge ein. Deutschland verabschiedet sich von Garantien und setzt auf Aktien. Das müssen Sie beachten."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Trotz Zwei-Faktor-Anmeldung: Wie Hacker mit Push-Nachrichten Konten übernehmen",
-          "link": "https://www.ingenieur.de/trotz-zwei-faktor-anmeldung-wie-hacker-mit-push-nachrichten-konten-uebernehmen-24cfbf7e-9dc9-475b-b34d-8cbdbd7f390e/",
-          "published": "2026-12-29T07:00:00+00:00",
-          "summary": "Eine Anmeldeanfrage auf dem Smartphone kann von einem echten Sicherheitsdienst stammen und trotzdem Teil eines Hackerangriffs sein. Bei der sogenannten MFA-Fatigue genügt unter bestimmten …"
+          "title": "Nur 8 cm breit: Was den Axialflussmotor von Mercedes so besonders macht",
+          "link": "https://www.ingenieur.de/nur-8-cm-breit-was-den-axialflussmotor-von-mercedes-so-besonders-macht-86197f19-1400-476f-ae8a-e534e9e7ce78/",
+          "published": "2026-12-29T17:13:41+00:00",
+          "summary": "Mercedes baut in Berlin Axialflussmotoren in Serie. Drei der kompakten Motoren treiben die stärkeren Varianten des elektrischen AMG GT an. Doch weshalb sind sie so leistungsfähig – und warum …"
         },
         {
-          "title": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+          "title": "Hauseinsturz in Leverkusen: Polizei ermittelt wegen Sprengstoffexplosion",
           "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
-          "published": "2026-12-29T06:55:00+00:00",
-          "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen-Alkenrath werden noch sechs Menschen vermisst. Zwei Menschen kamen ums Leben. Die Rettungsarbeiten dauern an. Polizei und Staatsanwaltschaft …"
+          "published": "2026-12-29T15:48:23+00:00",
+          "summary": "Nach dem Hauseinsturz in Leverkusen-Alkenrath ermitteln Polizei und Staatsanwaltschaft gegen einen 56-jährigen Bewohner. Zwei Menschen kamen ums Leben, sechs werden nach dem zuletzt bekannten Stand …"
         },
         {
-          "title": "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
-          "link": "https://www.ingenieur.de/strassen-aus-dem-werk-diese-bauweise-koennte-uns-lange-baustellen-ersparen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
-          "published": "2026-12-28T16:56:12+00:00",
-          "summary": "Straßen nachts sanieren und morgens wieder für den Verkehr freigeben: Vorgefertigte Betonplatten machen das möglich. Bis zu 43 t wiegen die einzelnen Elemente. Auch in Deutschland kommt die Bauweise …"
+          "title": "Wie hoch fliegen Flugzeuge und warum nicht höher?",
+          "link": "https://www.ingenieur.de/wie-hoch-fliegen-flugzeuge-und-warum-nicht-hoeher-9c86f2f7-f6a8-4fc6-93d7-21b105057296/",
+          "published": "2026-12-29T13:35:55+00:00",
+          "summary": "Passagierflugzeuge reisen meist in 9 bis 12 km Höhe. Einige Geschäftsreiseflugzeuge schaffen mehr als 15 km, Spezialflugzeuge sogar über 20 km. Warum steigen Airbus und Boeing nicht einfach höher? …"
         },
         {
-          "title": "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
-          "link": "https://www.ingenieur.de/50-jahre-hoai-organisiert-deutschland-seine-bauprojekte-falsch-ab388d7e-b84e-45c7-8d99-f9cae80052d2/",
-          "published": "2026-12-28T14:23:17+00:00",
-          "summary": "Am 1. Januar 2027 wird die Honorarordnung für Architekten und Ingenieure 50 Jahre alt. Ihre Leistungsphasen prägen den deutschen Baualltag. Doch eine Honorarordnung ist kein Projektfahrplan. Ein …"
+          "title": "Bis zu 3800 m tief: Wien bohrt nach Wärme für 70.000 Haushalte",
+          "link": "https://www.ingenieur.de/sechs-bohrungen-fuer-oesterreichs-groesste-tiefengeothermieanlage-4b6943b7-b0b6-46eb-ae04-ff22997743d0/",
+          "published": "2026-12-29T12:00:00+00:00",
+          "summary": "OMV und Wien Energie investieren rund 190 Mio. € in eine Tiefengeothermieanlage mit bis zu 70 MW thermischer Leistung für das Wiener Fernwärmenetz."
         },
         {
-          "title": "Sparkassen-Einbruch in Gelsenkirchen: Warum massive Tresorwände allein nicht genügen",
-          "link": "https://www.ingenieur.de/sparkassen-einbruch-in-gelsenkirchen-warum-massive-tresorwaende-allein-nicht-genuegen-ac4f11c7-10dc-4587-8e16-efa1f767ec6b/",
-          "published": "2026-12-28T14:19:43+00:00",
-          "summary": "Mehr als 150 Mio. € Schaden haben die Betroffenen des Sparkassen-Einbruchs in Gelsenkirchen-Buer geltend gemacht. Ein knappes Jahr nach der Tat beschreibt ein bislang unveröffentlichtes Gutachten …"
+          "title": "Physiker erzeugen Magnetismus mit Licht: Was das für Computer bedeutet",
+          "link": "https://www.ingenieur.de/physiker-erzeugen-magnetismus-mit-licht-was-das-fuer-computer-bedeutet-57108694-e7b3-4b24-aba9-62886e41ea11/",
+          "published": "2026-12-29T11:30:00+00:00",
+          "summary": "Mit Licht machen Regensburger Physikerinnen und Physiker die Oberfläche eines nichtmagnetischen Materials vorübergehend magnetisch. Das gelingt innerhalb von Bruchteilen einer billionstel Sekunde."
         }
       ],
       "error": null
