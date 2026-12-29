@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:25:41+00:00",
+  "generatedAt": "2026-12-29T09:04:26+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,26 +7,26 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-29T01:15",
-    "temperatur": 6.4,
-    "gefuehlt": 2.0,
-    "luftfeuchte": 87,
+    "zeit": "2026-12-29T10:00",
+    "temperatur": 6.6,
+    "gefuehlt": 1.8,
+    "luftfeuchte": 85,
     "niederschlag": 0.0,
-    "wind": 21.5,
+    "wind": 23.4,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 2,
-      "text": "Teils bewölkt",
-      "icon": "⛅"
+      "code": 3,
+      "text": "Bedeckt",
+      "icon": "☁️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-29",
-      "max": 7.7,
-      "min": 5.5,
-      "regenwahrscheinlichkeit": 25,
+      "max": 7.2,
+      "min": 6.0,
+      "regenwahrscheinlichkeit": 38,
       "sonnenaufgang": "2026-12-29T08:34",
       "sonnenuntergang": "2026-12-29T16:20",
       "wetter": {
@@ -37,9 +37,9 @@
     },
     {
       "datum": "2026-12-30",
-      "max": 9.1,
-      "min": 6.2,
-      "regenwahrscheinlichkeit": 88,
+      "max": 9.6,
+      "min": 6.3,
+      "regenwahrscheinlichkeit": 90,
       "sonnenaufgang": "2026-12-30T08:34",
       "sonnenuntergang": "2026-12-30T16:21",
       "wetter": {
@@ -50,9 +50,9 @@
     },
     {
       "datum": "2026-12-31",
-      "max": 6.8,
-      "min": 3.5,
-      "regenwahrscheinlichkeit": 76,
+      "max": 6.3,
+      "min": 3.7,
+      "regenwahrscheinlichkeit": 55,
       "sonnenaufgang": "2026-12-31T08:34",
       "sonnenuntergang": "2026-12-31T16:22",
       "wetter": {
@@ -63,15 +63,15 @@
     },
     {
       "datum": "2027-01-01",
-      "max": 4.5,
-      "min": 0.6,
-      "regenwahrscheinlichkeit": 84,
+      "max": 4.4,
+      "min": 1.6,
+      "regenwahrscheinlichkeit": 69,
       "sonnenaufgang": "2027-01-01T08:34",
       "sonnenuntergang": "2027-01-01T16:23",
       "wetter": {
-        "code": 73,
-        "text": "Schneefall",
-        "icon": "🌨️"
+        "code": 80,
+        "text": "Leichte Schauer",
+        "icon": "🌦️"
       }
     }
   ]
