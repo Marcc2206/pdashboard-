@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:53:16+00:00",
+  "generatedAt": "2026-12-30T13:38:48+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "Liveblog: ++ Sechstes Todesopfer geborgen ++",
+          "title": "Liveblog zu Leverkusen: ++ Feuerwehr beendet Bergungseinsatz ++",
           "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "published": "2026-12-30T04:29:00+00:00",
-          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Sechs Tote wurden …"
+          "published": "2026-12-30T13:31:00+00:00",
+          "summary": "Nach dem Hauseinsturz in Leverkusen hat die Feuerwehr den Bergungseinsatz nun beendet. Am Morgen hat sie einen letzten Toten geborgen - nun sind es acht. Gegen einen Hausbewohner wird ermittelt. Alle …"
         },
         {
-          "title": "Tankstellen rechnen mit Preissprung nach Silvester",
-          "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
-          "published": "2026-12-30T04:10:26+00:00",
-          "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband."
-        },
-        {
-          "title": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-          "published": "2026-12-30T04:02:24+00:00",
-          "summary": "Nach den Angriffen auf Kuba bestätigt US-Präsident Trump Gespräche von Außenminister Rubio mit der Regierung in Havanna. Rubio betonte, die USA wollten Kuba nicht übernehmen. Die Entwicklungen im …"
-        },
-        {
-          "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-          "published": "2026-12-30T03:59:08+00:00",
-          "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen …"
-        },
-        {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708504.html",
-          "published": "2026-12-30T03:44:59+00:00",
+          "title": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82986.html",
+          "published": "2026-12-30T13:08:20+00:00",
           "summary": ""
+        },
+        {
+          "title": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+          "published": "2026-12-30T12:32:30+00:00",
+          "summary": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern …"
+        },
+        {
+          "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+          "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+          "published": "2026-12-30T12:19:28+00:00",
+          "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der …"
+        },
+        {
+          "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+          "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+          "published": "2026-12-30T12:14:26+00:00",
+          "summary": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Zeitmanagement: So meistern deutsche CEOs ihre vollen Terminkalender",
-          "link": "https://www.handelsblatt.com/karriere/zeitmanagement-so-meistern-deutsche-ceos-ihre-vollen-terminkalender/100273786.html",
-          "published": "2027-01-01T19:30:00+00:00",
-          "summary": "Je größer die Herausforderungen, desto voller die Terminkalender. Wie organisieren sich Unternehmenschefs in einer unplanbaren Welt? Das Handelsblatt hat fünf von ihnen in den Kalender geschaut."
+          "title": "Dax aktuell: Dax vor achtem Gewinntag in Folge – Euro fällt auf tiefsten Stand seit Mai 2025",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-beendet-boersenjahr-2026-im-plus-achter-gewinntag-in-fogle/100281042.html",
+          "published": "2026-12-30T13:16:00+00:00",
+          "summary": "Hierzulande wurde am Mittwoch nur verkürzt gehandelt. Ohnehin waren zuletzt nur noch wenige Investoren aktiv. In dieser kleinen Gruppe haben aber klar die Optimisten dominiert."
         },
         {
-          "title": "Bundesverfassungsgericht: Asylverfahren am Flughafen - Worüber Karlsruhe entscheidet",
-          "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-am-flughafen-worueber-karlsruhe-entscheidet/100281003.html",
-          "published": "2026-12-30T04:30:06+00:00",
-          "summary": "Zwei asylsuchende Frauen aus Somalia werden am Frankfurter Flughafen im Rahmen beschleunigter EU-Grenzverfahren abgelehnt - und klagen bis vor das Bundesverfassungsgericht. Worum geht es?"
+          "title": "Bundesverfassungsgericht: Was Karlsruhe zum Rechtsschutz in Asylverfahren sagt",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt/100281003.html",
+          "published": "2026-12-30T13:07:34+00:00",
+          "summary": "Zwei asylsuchende Frauen werden am Frankfurter Flughafen bei beschleunigten EU-Grenzverfahren abgelehnt. Jetzt hat das Bundesverfassungsgericht sich damit befasst. Worum geht es?"
         },
         {
-          "title": "Reiseplanung: Experte: Sommerurlaub lieber früh buchen",
-          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/reiseplanung-experte-sommerurlaub-lieber-frueh-buchen/100281002.html",
-          "published": "2026-12-30T04:27:04+00:00",
-          "summary": "Sommerurlaub, Wunschhotel und passende Flüge: Wer früh plant, hat oft mehr Auswahl - und das ist nicht alles: Ein Tourismusforscher erklärt, warum der Zeitpunkt oft auch preiskritisch ist."
+          "title": "+++ Ukraine-Krieg +++: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all/27982126.html",
+          "published": "2026-12-30T13:02:00+00:00",
+          "summary": "Alle 223 Bergleute in Krywyj Rih in Sicherheit +++ Tote nach ukrainischen Angriffen in weiteren Regionen+++ Russische Angriffe legen Strom und Wasser in Teilen der Ukraine lahm +++ Der Newsblog."
         },
         {
-          "title": "7 Thesen zum Reisen: So wird 2027 unser Urlaub",
-          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/7-thesen-zum-reisen-so-wird-2027-unser-urlaub/100280998.html",
-          "published": "2026-12-30T04:23:06+00:00",
-          "summary": "Mittelmeer oder Mittelschweden, Flug oder Zug, pauschal oder individuell? Was Tourismusexperten für das kommende Reisejahr erwarten."
+          "title": "Gucci: „Verrückte, die 100.000 Euro ausgeben können“ – Kering-Aktie fällt nach abfälligen Worten des Chefs",
+          "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html",
+          "published": "2026-12-30T13:00:38+00:00",
+          "summary": "Ein Video einer internen Mitarbeiterversammlung setzt Kering-Chef Luca de Meo unter Druck. Der Eklat erschwert die Trendwende bei der kriselnden Kernmarke."
         },
         {
-          "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
-          "published": "2026-12-30T04:22:23+00:00",
-          "summary": "Unbekannte Hacker haben Softwarecode von KI-Modellen von Google erbeutet. Es ist nicht der erste Versuch, KI-Technologie zu stehlen, und beunruhigt die Anleger."
+          "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-belgische-und-niederlaendische-institute-sperren-dienste-weiter/100281100.html",
+          "published": "2026-12-30T12:57:42+00:00",
+          "summary": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Anleihenenditen legen zu: Alphabet zieht US-Börsen runter",
+          "title": "Werke dicht, Gewinne schmal: So schlimm war 2026 für die deutsche Autoindustrie",
+          "link": "https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
+          "published": "2026-12-30T11:49:02+00:00",
+          "summary": "Deutsche Autobauer melden 2026 teils historische Gewinneinbrüche, drohen ihren Beschäftigten mit Stellenabbau und Werksschließungen. Bei Mercedes fällt die 35-Stunden-Woche, bei VW blickt die IG …"
+        },
+        {
+          "title": "Sprit wird deutlich teurer: Tankstellenverband erwartet drastischen Preissprung für Autofahrer",
+          "link": "https://www.n-tv.de/wirtschaft/Tankstellenverband-erwartet-drastischen-Preissprung-fuer-Autofahrer-id31689456.html",
+          "published": "2026-12-30T11:40:13+00:00",
+          "summary": "Zum Ende des Jahres läuft der Tankrabatt aus. Danach dürften die Preise für den Sprit an der Zapfsäule deutlich nach oben springen. Der Chef des Tankstellen-Interessenverbands hat einen Tipp für …"
+        },
+        {
+          "title": "Bei privater Veranstaltung: Bericht: Metas KI-Chef nennt Menschen \"Idioten\", die KI ersetzen wird",
+          "link": "https://www.n-tv.de/wirtschaft/Bericht-Metas-KI-Chef-nennt-Menschen-Idioten-die-KI-ersetzen-wird-id31687958.html",
+          "published": "2026-12-30T04:57:05+00:00",
+          "summary": "In den USA wächst der Widerstand gegen die Künstliche Intelligenz. Ein wichtiger Grund sind die riesigen KI-Rechenzentren, aber auch Entwicklungen auf dem Arbeitsmarkt spielen eine Rolle. Aussagen …"
+        },
+        {
+          "title": "Anleiherenditen legen zu: Alphabet zieht US-Börsen runter",
           "link": "https://www.n-tv.de/wirtschaft/Alphabet-zieht-US-Boersen-runter-id31687970.html",
           "published": "2026-12-29T22:30:00+00:00",
           "summary": "An der Wall Street geht es an den letzten Handelstagen des Jahres ruhiger zu als sonst. Impulse setzt unter anderem Alphabet. Die Google-Mutter ist Opfer eines Hacker-Angriffs geworden. Künftige …"
         },
         {
-          "title": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren",
-          "link": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-auf-dem-Mond-installieren-id31687875.html",
+          "title": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz um den Mond installieren",
+          "link": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-um-den-Mond-installieren-id31687875.html",
           "published": "2026-12-29T20:29:36+00:00",
-          "summary": "Die USA und China arbeiten daran, wieder Menschen auf den Mond zu bringen. Damit das erschwinglicher wird, arbeitet SpaceX an einem Satellitennetzwerk auf dem Erdtrabanten. Jetzt wird ein erster …"
-        },
-        {
-          "title": "Doppelmoral zum Jahreswechsel: Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
-          "link": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
-          "published": "2026-12-29T16:26:56+00:00",
-          "summary": "Mit Ende dieses Jahres macht Europa Schluss mit dem LNG-Import aus Russland. In den Wochen davor proben EU-Länder allerdings nicht den Verzicht, sondern nutzen die letzte Chance."
-        },
-        {
-          "title": "Gemini 4 betroffen: Hacker stiehlt Code von zwei Google-KI-Modellen",
-          "link": "https://www.n-tv.de/wirtschaft/Hacker-stiehlt-Code-von-zwei-Google-KI-Modellen-id31687340.html",
-          "published": "2026-12-29T15:48:07+00:00",
-          "summary": "Die Weihnachtsfeiertage nutzt ein Hacker, um sich illegal Zutritt in den Code von Google Gemini zu verschaffen. Nutzerdaten erlangt er nicht. Mit leeren Händen rückt er dennoch nicht ab."
-        },
-        {
-          "title": "Rabattaktion läuft aus: Mineralölwirtschaft rechnet mit Preishammer beim Tanken",
-          "link": "https://www.n-tv.de/wirtschaft/Mineraloelwirtschaft-rechnet-mit-Preishammer-beim-Tanken-id31687051.html",
-          "published": "2026-12-29T14:13:51+00:00",
-          "summary": "Zum Jahresende läuft der Tankrabatt in Deutschland aus. Anschließend werden die Preise für Sprit und Benzin kräftig steigen. Für den drohenden Preissprung gibt es aber gleich mehrere Gründe."
+          "summary": "Die USA und China arbeiten daran, wieder Menschen auf den Mond zu bringen. Damit das erschwinglicher wird, arbeitet SpaceX an einem Satellitennetzwerk auf dem Erdtrabanten. Jetzt erfolgt ein erster …"
         }
       ],
       "error": null
@@ -133,10 +133,16 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/index~rss2.xml",
       "items": [
         {
-          "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-          "published": "2026-12-29T17:43:26+00:00",
-          "summary": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der …"
+          "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+          "published": "2026-12-30T11:18:37+00:00",
+          "summary": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von …"
+        },
+        {
+          "title": "Marktbericht: DAX startet kleinen Endspurt",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+          "published": "2026-12-30T08:58:05+00:00",
+          "summary": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen."
         },
         {
           "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
@@ -155,12 +161,6 @@
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
           "published": "2026-12-22T13:19:58+00:00",
           "summary": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen …"
-        },
-        {
-          "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-          "published": "2026-12-21T14:53:47+00:00",
-          "summary": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Konjunktur: 2027 entscheidet, ob der Aufschwung mehr als ein Strohfeuer ist",
-          "link": "https://www.wiwo.de/politik/konjunktur/ausblick-auf-2027-wie-robust-waechst-die-deutsche-wirtschaft/100279566.html",
-          "published": "2026-12-30T04:00:00+00:00",
-          "summary": "Reformstau, hohe Preise, geringe Exporte und ein angespannter Arbeitsmarkt belasten die Wirtschaft. Doch es gibt Grund zur Zuversicht. Ein Ausblick auf das neue Jahr."
+          "title": "Solarbranche: Noch keine EU-Genehmigung für Förderung neuer Solaranlagen",
+          "link": "https://www.wiwo.de/politik/europa/solaranlagen-foerderluecke-droht-wegen-fehlender-eu-genehmigung/100281125.html",
+          "published": "2026-12-30T13:20:30+00:00",
+          "summary": "Wer ab Januar eine neue Solaranlage in Betrieb nimmt, könnte ohne Förderung dastehen: Die EU-Genehmigung für das neue EEG fehlt noch."
         },
         {
-          "title": "Galeria, Varta & Co: Das waren die größten Insolvenzfälle 2026",
-          "link": "https://www.wiwo.de/unternehmen/insolvenzen-2026-in-deutschland-das-waren-die-groessten-pleiten/100272507.html",
-          "published": "2026-12-30T03:00:00+00:00",
-          "summary": "Baumärkte unter dem Hammer, Solar im Schatten, Leerlauf in der Logistik und das nächste Warenhausdrama: Diese Insolvenzen hielten Deutschland in Atem."
+          "title": "Selbstwirksamkeit im Job: „Unternehmen brauchen dringend Leute, die nerven!“",
+          "link": "https://www.wiwo.de/erfolg/beruf/job-crafting-warum-sie-im-job-dringend-unbequemer-werden-muessen/100275544.html",
+          "published": "2026-12-30T12:41:00+00:00",
+          "summary": "Genervt vom Job? Dann verändern Sie ihn doch einfach! So sehen das Befürworter von Job-Crafting. Aber ist das angesichts der Arbeitsmarktlage wirklich so leicht?"
         },
         {
-          "title": "Bosch, Siemens, BASF: Was ist aus den Patentstars unter den deutschen Konzernen nur geworden?",
-          "link": "https://www.wiwo.de/unternehmen/industrie/patente-wie-deutsche-konzerne-gegen-china-verlieren/100278885.html",
-          "published": "2026-12-29T19:03:52+00:00",
-          "summary": "China meldet immer mehr Patente an, deutsche Unternehmen immer weniger. Eine exklusive Auswertung zeigt, in welchen Branchen der Rückstand bereits besonders groß ist"
+          "title": "Anlasser mit Brandgefahr: Warum manchen BMW-Fahrern bald die Stilllegung ihres Wagens droht",
+          "link": "https://www.wiwo.de/unternehmen/auto/bmw-anlasser-mit-brandgefahr-wann-haltern-eine-stilllegung-droht/100272436.html",
+          "published": "2026-12-30T12:40:00+00:00",
+          "summary": "Tausende BMW-Kunden sollen ihre Autos nur im Freien und nicht in der Nähe von Gebäuden abstellen. Denn: Sie könnten brennen. Schuld ist offenbar ein Bauteil des Zulieferers Valeo."
         },
         {
-          "title": "US-Angriff auf Kuba: USA verteidigen sich vor UN‑Sicherheitrat – Guterres ruft zur Zurückhaltung auf",
-          "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-un-sicherheitsrat-tagt-nach-militaerschlag/100280552.html",
-          "published": "2026-12-29T18:52:00+00:00",
-          "summary": "Der UN-Sicherheitsrat beschäftigt sich mit dem US-Angriff auf Kuba. Von vielen Seiten kommen erneut Verurteilungen – aber die USA verteidigen sich."
+          "title": "Gehaltsreport 2026: Bis zu 159.349 Euro – in diesen Branchen verdienen Controller besonders gut",
+          "link": "https://www.wiwo.de/erfolg/management/gehaltsreport-2026-in-welchen-branchen-controller-am-meisten-verdienen/100270541.html",
+          "published": "2026-12-30T12:39:00+00:00",
+          "summary": "Die KI kann vieles in der Buchhaltung übernehmen. Und doch bleibt der Mensch dort wichtig. So positionieren Sie sich klug, damit sich das auszahlt."
         },
         {
-          "title": "RTL‑Plus-Kosten 2027: So teuer ist ein Basic- und Premium-Abo bei RTL+",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/rtl-plus-kosten-2027-preise-der-basic-premium-und-premium-werbefrei-abos/30063560.html",
-          "published": "2026-12-29T17:12:00+00:00",
-          "summary": "Am 14. Februar 2027 findet der Super Bowl in Kalifornien statt. Das Sportereignis ist auch auf der Entertainmentplattform RTL+ zu sehen. Was bieten die RTL‑Plus-Abos und wie viel kosten sie?"
+          "title": "Stillen: „Beschäftigungsverbote für stillende Mütter haben keine Höchstgrenze“",
+          "link": "https://www.wiwo.de/erfolg/beruf/beschaeftigungsverbot-beim-stillen-elterngeld-ist-in-diesen-berufen-viel-weniger-attraktiv/100278064.html",
+          "published": "2026-12-30T12:38:00+00:00",
+          "summary": "Manche Angestellte können sich fürs Stillen ihrer Kinder unbegrenzt freistellen lassen. Das sorgt immer öfter für Streit. Eine Gesetzesänderung soll ihn entschärfen."
         }
       ],
       "error": null
@@ -211,34 +211,34 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
-          "title": "Hauseinsturz in Leverkusen: Vier Tote – die Suche geht weiter",
+          "title": "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
+          "link": "https://www.ingenieur.de/elektrische-impulse-steigern-wasserstoffaufnahme-um-faktor-67-6f5ae684-444d-443f-b353-7a8f2226f4cc/",
+          "published": "2026-12-30T13:23:15+00:00",
+          "summary": "Mit elektrischen Impulsen von 20 kHz haben Forschende die Wasserstoffaufnahme eines porösen Materials fast versiebenfacht. Seine chemische Zusammensetzung bleibt dabei unverändert."
+        },
+        {
+          "title": "Ein Jahr nach Crans-Montana: Die Physik hinter der Brandkatastrophe",
+          "link": "https://www.ingenieur.de/ein-jahr-nach-crans-montana-die-physik-hinter-der-brandkatastrophe-4d21bc1c-fdb6-49ea-91d1-be5f4e351cc3/",
+          "published": "2026-12-30T10:30:00+00:00",
+          "summary": "Ein Jahr nach dem Brand in einer Schweizer Bar sind wichtige Fragen noch offen. Wie entsteht ein Flashover? Welche Rolle spielen Baustoffe und was hat sich beim Brandschutz im Kanton Wallis verändert?"
+        },
+        {
+          "title": "Europa könnte fossilen Sprit komplett ersetzen. Doch es gibt drei Haken.",
+          "link": "https://www.ingenieur.de/europa-konnte-fossilen-sprit-komplett-ersetzen-doch-es-gibt-drei-haken-a6fec100-5b51-4002-8c5f-67213917c0b1/",
+          "published": "2026-12-30T10:00:00+00:00",
+          "summary": "Europa könnte seinen gesamten Kraftstoffbedarf im Straßenverkehr bis 2040 ohne Erdöl decken, unter anderem mit Stroh, Holzresten und Bioabfällen. Das sagt eine Studie des KIT. Drei Haken standen dem …"
+        },
+        {
+          "title": "Hauseinsturz in Leverkusen: Acht Tote, Ursache weiter unklar",
           "link": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
-          "published": "2026-12-29T18:05:36+00:00",
-          "summary": "Vier Menschen sind nach dem Hauseinsturz in Leverkusen-Alkenrath tot geborgen worden. Vier weitere werden vermisst. Die Polizei ermittelt gegen einen 56-jährigen Bewohner. Was zur Ursache bekannt ist …"
+          "published": "2026-12-30T09:41:00+00:00",
+          "summary": "Alle bekannten Vermissten sind nach dem Hauseinsturz in Leverkusen geborgen. Acht Menschen kamen ums Leben. Noch immer arbeiten rund 180 Einsatzkräfte vor Ort. Was den Einsatz so schwierig macht und …"
         },
         {
-          "title": "Nur 8 cm breit: Was den Axialflussmotor von Mercedes so besonders macht",
-          "link": "https://www.ingenieur.de/nur-8-cm-breit-was-den-axialflussmotor-von-mercedes-so-besonders-macht-86197f19-1400-476f-ae8a-e534e9e7ce78/",
-          "published": "2026-12-29T17:13:41+00:00",
-          "summary": "Mercedes baut in Berlin Axialflussmotoren in Serie. Drei der kompakten Motoren treiben die stärkeren Varianten des elektrischen AMG GT an. Doch weshalb sind sie so leistungsfähig – und warum …"
-        },
-        {
-          "title": "Wie hoch fliegen Flugzeuge und warum nicht höher?",
-          "link": "https://www.ingenieur.de/wie-hoch-fliegen-flugzeuge-und-warum-nicht-hoeher-9c86f2f7-f6a8-4fc6-93d7-21b105057296/",
-          "published": "2026-12-29T13:35:55+00:00",
-          "summary": "Passagierflugzeuge reisen meist in 9 bis 12 km Höhe. Einige Geschäftsreiseflugzeuge schaffen mehr als 15 km, Spezialflugzeuge sogar über 20 km. Warum steigen Airbus und Boeing nicht einfach höher? …"
-        },
-        {
-          "title": "Bis zu 3800 m tief: Wien bohrt nach Wärme für 70.000 Haushalte",
-          "link": "https://www.ingenieur.de/sechs-bohrungen-fuer-oesterreichs-groesste-tiefengeothermieanlage-4b6943b7-b0b6-46eb-ae04-ff22997743d0/",
-          "published": "2026-12-29T12:00:00+00:00",
-          "summary": "OMV und Wien Energie investieren rund 190 Mio. € in eine Tiefengeothermieanlage mit bis zu 70 MW thermischer Leistung für das Wiener Fernwärmenetz."
-        },
-        {
-          "title": "Physiker erzeugen Magnetismus mit Licht: Was das für Computer bedeutet",
-          "link": "https://www.ingenieur.de/physiker-erzeugen-magnetismus-mit-licht-was-das-fuer-computer-bedeutet-57108694-e7b3-4b24-aba9-62886e41ea11/",
-          "published": "2026-12-29T11:30:00+00:00",
-          "summary": "Mit Licht machen Regensburger Physikerinnen und Physiker die Oberfläche eines nichtmagnetischen Materials vorübergehend magnetisch. Das gelingt innerhalb von Bruchteilen einer billionstel Sekunde."
+          "title": "200 Jahre alter Bergbaustollen soll bald Wohnungen heizen",
+          "link": "https://www.ingenieur.de/200-jahre-alter-bergbaustollen-soll-bald-wohnungen-heizen-6f3b004f-df63-466b-8eff-6ca0ea73c0a5/",
+          "published": "2026-12-30T07:11:27+00:00",
+          "summary": "In Dresden soll eine Großwärmepumpe Wasser aus früheren Kohle- und Uranbergwerken nutzen. Geplant ist Fernwärme mit bis zu 92 °C."
         }
       ],
       "error": null
