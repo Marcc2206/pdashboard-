@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:03:30+00:00",
+  "generatedAt": "2026-12-30T04:53:16+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,33 +8,33 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesthemen",
-          "link": "https://www.tagesschau.de/tagesthemen/tt-13076.html",
-          "published": "2026-12-29T22:28:44+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
+          "title": "Liveblog: ++ Sechstes Todesopfer geborgen ++",
           "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "published": "2026-12-29T22:05:00+00:00",
-          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Vier Tote wurden …"
+          "published": "2026-12-30T04:29:00+00:00",
+          "summary": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Sechs Tote wurden …"
         },
         {
-          "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-          "published": "2026-12-29T21:59:03+00:00",
-          "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land."
+          "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+          "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+          "published": "2026-12-30T04:10:26+00:00",
+          "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband."
         },
         {
-          "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-          "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-          "published": "2026-12-29T20:35:10+00:00",
-          "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der …"
+          "title": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+          "published": "2026-12-30T04:02:24+00:00",
+          "summary": "Nach den Angriffen auf Kuba bestätigt US-Präsident Trump Gespräche von Außenminister Rubio mit der Regierung in Havanna. Rubio betonte, die USA wollten Kuba nicht übernehmen. Die Entwicklungen im …"
+        },
+        {
+          "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+          "published": "2026-12-30T03:59:08+00:00",
+          "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen …"
         },
         {
           "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708460.html",
-          "published": "2026-12-29T20:32:50+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708504.html",
+          "published": "2026-12-30T03:44:59+00:00",
           "summary": ""
         }
       ],
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
-          "link": "https://www.handelsblatt.com/technik/it-internet/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond/100280938.html",
-          "published": "2026-12-29T21:15:55+00:00",
-          "summary": "Mit Starlink baute SpaceX ein weltumspannendes Netz zur Internet-Versorgung aus dem All auf. Jetzt will die Firma von Tech-Milliardär Elon Musk auch den Mond vernetzen."
+          "title": "Zeitmanagement: So meistern deutsche CEOs ihre vollen Terminkalender",
+          "link": "https://www.handelsblatt.com/karriere/zeitmanagement-so-meistern-deutsche-ceos-ihre-vollen-terminkalender/100273786.html",
+          "published": "2027-01-01T19:30:00+00:00",
+          "summary": "Je größer die Herausforderungen, desto voller die Terminkalender. Wie organisieren sich Unternehmenschefs in einer unplanbaren Welt? Das Handelsblatt hat fünf von ihnen in den Kalender geschaut."
         },
         {
-          "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-erneut-mit-verlusten-ki-und-chip-sorgen/100280881.html",
-          "published": "2026-12-29T21:12:17+00:00",
-          "summary": "Der Angriff der USA auf Kuba drückt auf die Stimmung. Auch Inflationssorgen kommen zurück. Schafft die Wall Street vor Jahresende wieder die Wende ins Plus?"
+          "title": "Bundesverfassungsgericht: Asylverfahren am Flughafen - Worüber Karlsruhe entscheidet",
+          "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-am-flughafen-worueber-karlsruhe-entscheidet/100281003.html",
+          "published": "2026-12-30T04:30:06+00:00",
+          "summary": "Zwei asylsuchende Frauen aus Somalia werden am Frankfurter Flughafen im Rahmen beschleunigter EU-Grenzverfahren abgelehnt - und klagen bis vor das Bundesverfassungsgericht. Worum geht es?"
         },
         {
-          "title": "Neues Projekt: Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
-          "link": "https://www.handelsblatt.com/technik/it-internet/neues-projekt-lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond/100280936.html",
-          "published": "2026-12-29T21:00:40+00:00",
-          "summary": "Mit Starlink baute SpaceX ein weltumspannendes Netz zur Internet-Versorgung aus dem All auf. Jetzt will die Firma von Tech-Milliardär Elon Musk auch den Mond vernetzen."
+          "title": "Reiseplanung: Experte: Sommerurlaub lieber früh buchen",
+          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/reiseplanung-experte-sommerurlaub-lieber-frueh-buchen/100281002.html",
+          "published": "2026-12-30T04:27:04+00:00",
+          "summary": "Sommerurlaub, Wunschhotel und passende Flüge: Wer früh plant, hat oft mehr Auswahl - und das ist nicht alles: Ein Tourismusforscher erklärt, warum der Zeitpunkt oft auch preiskritisch ist."
         },
         {
-          "title": "Derivate: Dämpfer für Coinbase & Co: US-Gericht blockiert Produkte",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
-          "published": "2026-12-29T20:51:23+00:00",
-          "summary": "Die Aufsicht CFTC hatte im November noch Perpetuals erlaubt – also Aktien-Derivate ohne festes Laufzeitende. Dagegen klagten klassische Börsen. Nun hat eine Richterin die Genehmigung gekippt."
+          "title": "7 Thesen zum Reisen: So wird 2027 unser Urlaub",
+          "link": "https://www.handelsblatt.com/unternehmen/dienstleister/7-thesen-zum-reisen-so-wird-2027-unser-urlaub/100280998.html",
+          "published": "2026-12-30T04:23:06+00:00",
+          "summary": "Mittelmeer oder Mittelschweden, Flug oder Zug, pauschal oder individuell? Was Tourismusexperten für das kommende Reisejahr erwarten."
         },
         {
-          "title": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
-          "link": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
-          "published": "2026-12-29T18:50:12+00:00",
-          "summary": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, KI-Technologie zu stehlen."
+          "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
+          "published": "2026-12-30T04:22:23+00:00",
+          "summary": "Unbekannte Hacker haben Softwarecode von KI-Modellen von Google erbeutet. Es ist nicht der erste Versuch, KI-Technologie zu stehlen, und beunruhigt die Anleger."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Anleihenenditen legen zu: Alphabet zieht US-Börsen runter",
+          "link": "https://www.n-tv.de/wirtschaft/Alphabet-zieht-US-Boersen-runter-id31687970.html",
+          "published": "2026-12-29T22:30:00+00:00",
+          "summary": "An der Wall Street geht es an den letzten Handelstagen des Jahres ruhiger zu als sonst. Impulse setzt unter anderem Alphabet. Die Google-Mutter ist Opfer eines Hacker-Angriffs geworden. Künftige …"
+        },
         {
           "title": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren",
           "link": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-auf-dem-Mond-installieren-id31687875.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Mineraloelwirtschaft-rechnet-mit-Preishammer-beim-Tanken-id31687051.html",
           "published": "2026-12-29T14:13:51+00:00",
           "summary": "Zum Jahresende läuft der Tankrabatt in Deutschland aus. Anschließend werden die Preise für Sprit und Benzin kräftig steigen. Für den drohenden Preissprung gibt es aber gleich mehrere Gründe."
-        },
-        {
-          "title": "Drohende Übermacht: Commerzbank-Aufsichtsrat geht auf Konfrontationskurs mit Unicredit",
-          "link": "https://www.n-tv.de/wirtschaft/Commerzbank-Aufsichtsrat-geht-auf-Konfrontationskurs-mit-Unicredit-id31686322.html",
-          "published": "2026-12-29T11:42:50+00:00",
-          "summary": "Die Unicredit hat de facto inzwischen die Kontrollmehrheit bei der Commerzbank. Den Aufsichtsrat des Geldinstituts wollen die Italiener zeitig kräftig verändern. Das sorgt für lautstarke Proteste."
         }
       ],
       "error": null
@@ -172,6 +172,18 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
+          "title": "Konjunktur: 2027 entscheidet, ob der Aufschwung mehr als ein Strohfeuer ist",
+          "link": "https://www.wiwo.de/politik/konjunktur/ausblick-auf-2027-wie-robust-waechst-die-deutsche-wirtschaft/100279566.html",
+          "published": "2026-12-30T04:00:00+00:00",
+          "summary": "Reformstau, hohe Preise, geringe Exporte und ein angespannter Arbeitsmarkt belasten die Wirtschaft. Doch es gibt Grund zur Zuversicht. Ein Ausblick auf das neue Jahr."
+        },
+        {
+          "title": "Galeria, Varta & Co: Das waren die größten Insolvenzfälle 2026",
+          "link": "https://www.wiwo.de/unternehmen/insolvenzen-2026-in-deutschland-das-waren-die-groessten-pleiten/100272507.html",
+          "published": "2026-12-30T03:00:00+00:00",
+          "summary": "Baumärkte unter dem Hammer, Solar im Schatten, Leerlauf in der Logistik und das nächste Warenhausdrama: Diese Insolvenzen hielten Deutschland in Atem."
+        },
+        {
           "title": "Bosch, Siemens, BASF: Was ist aus den Patentstars unter den deutschen Konzernen nur geworden?",
           "link": "https://www.wiwo.de/unternehmen/industrie/patente-wie-deutsche-konzerne-gegen-china-verlieren/100278885.html",
           "published": "2026-12-29T19:03:52+00:00",
@@ -188,18 +200,6 @@
           "link": "https://www.wiwo.de/unternehmen/dienstleister/rtl-plus-kosten-2027-preise-der-basic-premium-und-premium-werbefrei-abos/30063560.html",
           "published": "2026-12-29T17:12:00+00:00",
           "summary": "Am 14. Februar 2027 findet der Super Bowl in Kalifornien statt. Das Sportereignis ist auch auf der Entertainmentplattform RTL+ zu sehen. Was bieten die RTL‑Plus-Abos und wie viel kosten sie?"
-        },
-        {
-          "title": "Paramount+ Kosten 2027: Basis, Standard oder Premium: Die Paramount+-Abos im Überblick",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/paramount-kosten-2027-preise-der-basis-standard-und-premium-abos/30123790.html",
-          "published": "2026-12-29T17:10:00+00:00",
-          "summary": "Paramount ist mit seinem eigenen Streamingdienst seit 2022 in Deutschland aktiv. Die Paramount+-Abos in der Übersicht."
-        },
-        {
-          "title": "Mindestlohn 2027: Der aktuelle Mindestlohn und seine Entwicklung im Überblick",
-          "link": "https://www.wiwo.de/politik/deutschland/mindestlohn-2027-entwicklung-hoehe-branchenmindestloehne-im-ueberblick/28399530.html",
-          "published": "2026-12-29T17:07:00+00:00",
-          "summary": "In Deutschland gilt ein gesetzlicher Mindestlohn, dessen Höhe regelmäßig diskutiert wird. Zuletzt hat das Bundeskabinett eine deutliche Anhebung für 2027 beschlossen."
         }
       ],
       "error": null
