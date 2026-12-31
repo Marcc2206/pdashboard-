@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:07:53+00:00",
+  "generatedAt": "2026-12-31T11:55:04+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,12 +7,12 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-31T03:00",
-    "temperatur": 6.6,
-    "gefuehlt": 3.3,
-    "luftfeuchte": 92,
+    "zeit": "2026-12-31T12:45",
+    "temperatur": 5.2,
+    "gefuehlt": 0.6,
+    "luftfeuchte": 85,
     "niederschlag": 0.0,
-    "wind": 14.4,
+    "wind": 20.5,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
@@ -24,8 +24,8 @@
   "tage": [
     {
       "datum": "2026-12-31",
-      "max": 6.6,
-      "min": 2.4,
+      "max": 6.7,
+      "min": 2.9,
       "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2026-12-31T08:34",
       "sonnenuntergang": "2026-12-31T16:22",
@@ -37,9 +37,9 @@
     },
     {
       "datum": "2027-01-01",
-      "max": 4.9,
-      "min": 0.5,
-      "regenwahrscheinlichkeit": 96,
+      "max": 5.1,
+      "min": 0.4,
+      "regenwahrscheinlichkeit": 98,
       "sonnenaufgang": "2027-01-01T08:34",
       "sonnenuntergang": "2027-01-01T16:23",
       "wetter": {
@@ -50,28 +50,28 @@
     },
     {
       "datum": "2027-01-02",
-      "max": 3.4,
-      "min": 0.6,
-      "regenwahrscheinlichkeit": 97,
+      "max": 4.2,
+      "min": 0.4,
+      "regenwahrscheinlichkeit": 95,
       "sonnenaufgang": "2027-01-02T08:34",
       "sonnenuntergang": "2027-01-02T16:25",
       "wetter": {
-        "code": 71,
-        "text": "Leichter Schneefall",
-        "icon": "🌨️"
+        "code": 80,
+        "text": "Leichte Schauer",
+        "icon": "🌦️"
       }
     },
     {
       "datum": "2027-01-03",
-      "max": 4.1,
-      "min": 2.3,
-      "regenwahrscheinlichkeit": 13,
+      "max": 4.2,
+      "min": 1.0,
+      "regenwahrscheinlichkeit": 10,
       "sonnenaufgang": "2027-01-03T08:34",
       "sonnenuntergang": "2027-01-03T16:26",
       "wetter": {
-        "code": 85,
-        "text": "Schneeschauer",
-        "icon": "🌨️"
+        "code": 3,
+        "text": "Bedeckt",
+        "icon": "☁️"
       }
     }
   ]

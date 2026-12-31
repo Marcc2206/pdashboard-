@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:07:50+00:00",
+  "generatedAt": "2026-12-31T11:55:01+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau in 100 Sekunden",
-          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708962.html",
-          "published": "2026-12-31T01:00:32+00:00",
-          "summary": ""
-        },
-        {
-          "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-          "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-          "published": "2026-12-31T00:03:17+00:00",
-          "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer."
-        },
-        {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82904.html",
-          "published": "2026-12-30T23:20:41+00:00",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82900.html",
+          "published": "2026-12-31T11:46:48+00:00",
           "summary": ""
         },
         {
-          "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-          "published": "2026-12-30T23:00:35+00:00",
-          "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei …"
+          "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+          "published": "2026-12-31T11:11:31+00:00",
+          "summary": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu …"
         },
         {
-          "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-          "published": "2026-12-30T21:38:30+00:00",
-          "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und …"
+          "title": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+          "published": "2026-12-31T10:18:28+00:00",
+          "summary": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber …"
+        },
+        {
+          "title": "Vorgezogene Silvesterfeuer, Salzgewinnung in Bangladesch, Senklöcher am Toten Meer",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10660.html",
+          "published": "2026-12-31T10:09:12+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+          "link": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+          "published": "2026-12-31T09:58:44+00:00",
+          "summary": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
-          "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
-          "published": "2026-12-31T00:14:09+00:00",
-          "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht."
+          "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cybergefahr-banken-sperren-ihre-online-dienste-weiter/100281100.html",
+          "published": "2026-12-31T11:37:15+00:00",
+          "summary": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert."
         },
         {
-          "title": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
-          "link": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-bilger-mehr-als-800000-neue-elektroautos-2026-zugelassen/100281182.html",
-          "published": "2026-12-31T00:01:05+00:00",
-          "summary": "Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord bei neuen Elektroautos. Auch die Ladeinfrastruktur soll weiter wachsen."
+          "title": "Sicherheitskabinett einberufen: Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
+          "link": "https://www.handelsblatt.com/politik/international/sicherheitskabinett-einberufen-medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen/100281256.html",
+          "published": "2026-12-31T11:00:00+00:00",
+          "summary": "Israel hat sein Raketenabwehrsystem Iron Dome mit Blick auf neue Bedrohungen getestet. Zugleich wächst die Sorge vor einer neuen Eskalation mit dem Iran – wie bereitet sich das Land darauf vor?"
         },
         {
-          "title": "Bundesregierung: Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
-          "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition/100281179.html",
-          "published": "2026-12-30T23:01:06+00:00",
-          "summary": "Der Kanzler nutzt seine zweite Neujahrsansprache, um die Bürgerinnen und Bürger in angespannten Zeiten zu ermutigen und Gemeinsamkeiten zu stärken. Gilt das auch gleich mit für die eigene Koalition?"
+          "title": "Jugendschutz: Niederlage für Google und Meta in Kalifornien",
+          "link": "https://www.handelsblatt.com/politik/international/jugendschutz-niederlage-fuer-google-und-meta-in-kalifornien/100281252.html",
+          "published": "2026-12-31T10:46:51+00:00",
+          "summary": "Ein Richter weist Anträge von Google, Meta und TikTok ab. Trotz Einwände gilt das kalifornische Gesetz gegen Social-Media-Sucht bei Minderjährigen ab Freitag. Die Konzerne gehen in Berufung."
         },
         {
-          "title": "Ukraine-Krieg: Zweite von drei Feuerpausen im Ukraine-Krieg läuft",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft/100280974.html",
-          "published": "2026-12-30T22:33:44+00:00",
-          "summary": "Nach schweren Angriffen und einem Gefangenenaustausch sollen die Waffen im Ukraine-Krieg für 48 Stunden schweigen. Wie belastbar ist die zweite von drei vereinbarten Feuerpausen?"
+          "title": "Ukraine-Krieg: Russland und Ukraine tauschen Gefangene aus",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-und-ukraine-tauschen-gefangene-aus/100281194.html",
+          "published": "2026-12-31T10:40:03+00:00",
+          "summary": "Moskau und Kiew haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. Damit sind in diesem Monat 3.404 Menschen in Freiheit gekommen. Gibt es einen Nachschlag?"
         },
         {
-          "title": "Neues EEG gilt ab Januar: EU-Genehmigung für Förderung neuer Solaranlagen fehlt noch",
-          "link": "https://www.handelsblatt.com/politik/deutschland/neues-eeg-gilt-ab-januar-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch/100281120.html",
-          "published": "2026-12-30T21:37:08+00:00",
-          "summary": "Wer ab Januar eine neue Solaranlage in Betrieb nimmt, könnte zunächst ohne Förderung dastehen. Die EU-Genehmigung auf Grundlage des neuen EEG steht noch aus. 2026 war ein Boom-Jahr für die Branche."
+          "title": "+++ Ukraine-Krieg +++: Kreml: US-Vermittler streben neue Ukraine-Gespräche an",
+          "link": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
+          "published": "2026-12-31T10:35:00+00:00",
+          "summary": "Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Trump spricht mit Putin +++ Der Newsblog."
         }
       ],
       "error": null
@@ -86,34 +86,34 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
-          "title": "Keine Hinweise auf Diebstahl: Anthropic vereitelt Angriff auf KI-Systeme",
-          "link": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
-          "published": "2026-12-31T01:21:22+00:00",
-          "summary": "Erst Google, jetzt Anthropic: Der KI-Konzern soll Eindringversuche in seine Systeme entdeckt haben, gerade noch rechtzeitig. Für Sicherheitsexperten ist dies erst der Anfang."
+          "title": "Wichtiges Metall knapp: Weltweite Aufrüstung macht sogar Dartpfeile teurer",
+          "link": "https://www.n-tv.de/wirtschaft/Weltweite-Aufruestung-macht-sogar-Dartpfeile-teurer-id31657319.html",
+          "published": "2026-12-31T11:06:02+00:00",
+          "summary": "Ein unscheinbares Metall verbindet Rüstungsfabriken und den Dartsport. Während im Londoner Alexandra Palace um den WM-Titel gespielt wird, geraten Sporthersteller hinter den Kulissen unter Druck. Die …"
         },
         {
-          "title": "Dow fällt unter 50.000: Düstere Zinsaussichten belasten die Wall Street",
-          "link": "https://www.n-tv.de/wirtschaft/Duestere-Zinsaussichten-belasten-die-Wall-Street-id31691028.html",
-          "published": "2026-12-30T22:49:40+00:00",
-          "summary": "Das jüngste Sitzungsprotokoll der Fed bestätigt, was an der Wall Street schon befürchtet wurde: Auch 2027 werden die Zinsen wohl steigen. Das dürfte den Ausbau der KI-Infrastruktur noch teurer …"
+          "title": "Trump gibt grünes Licht: USA verbieten Import chinesischer Autos",
+          "link": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html",
+          "published": "2026-12-31T10:53:51+00:00",
+          "summary": "Die Einfuhr, Herstellung und der Verkauf von Autos mit China-Bezug sind in den USA nun mindestens 15 Jahre lang verboten. Peking bezeichnet das neue Gesetz als \"Waffe\" und will seine Interessen …"
         },
         {
-          "title": "Riesen-Investition in Grünheide: Tesla beantragt Bau großer neuer Werkshalle für Cybercabs",
-          "link": "https://www.n-tv.de/wirtschaft/Tesla-beantragt-Bau-grosser-neuer-Werkshalle-fuer-Cybercabs-id31690707.html",
-          "published": "2026-12-30T18:57:49+00:00",
-          "summary": "Bei Tesla in Grünheide arbeiten rund 13.000 Menschen. Bald könnten mehrere Tausend weitere hinzukommen: Der Autobauer möchte vor den Toren Berlins zeitnah autonome Zweisitzer bauen. Ein …"
+          "title": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+          "link": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
+          "published": "2026-12-31T10:52:01+00:00",
+          "summary": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen. Für den US-Präsidenten sind die …"
         },
         {
-          "title": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
-          "link": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
-          "published": "2026-12-30T17:53:13+00:00",
-          "summary": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem. Auf der Mitarbeiterversammlung versucht der Konzernboss, die …"
+          "title": "\"Verunreinigte Daten\": Musk kappt offenbar kurzzeitig Zugang zu Anthropic-KI bei SpaceX",
+          "link": "https://www.n-tv.de/wirtschaft/Musk-kappt-offenbar-kurzzeitig-Zugang-zu-Anthropic-KI-bei-SpaceX-id31691535.html",
+          "published": "2026-12-31T09:05:37+00:00",
+          "summary": "SpaceX-Ingenieure sollen Anthropic-Modelle einem Bericht zufolge mehr als ein Jahr lang heimlich zum Training ihres KI-Systems Grok genutzt haben. Elon Musk schreibt von einem Streit, dann lobt er …"
         },
         {
-          "title": "Treffen Sanktionen ins Schwarze?: Russische LNG-Tanker stauen sich vor norwegischer Küste",
-          "link": "https://www.n-tv.de/wirtschaft/Russische-LNG-Tanker-stauen-sich-vor-norwegischer-Kueste-id31690258.html",
-          "published": "2026-12-30T17:47:24+00:00",
-          "summary": "Im neuen Jahr dürfen EU-Staaten kein russisches Flüssigerdgas mehr importieren. Neue Absatzmärkte sind Moskau zufolge bereits gefunden. Eine Umweltorganisation meldet jedoch Probleme beim Beladen und …"
+          "title": "Fragen und Antworten: Noch schnell volltanken - wie teuer wird es ab Neujahr?",
+          "link": "https://www.n-tv.de/wirtschaft/Noch-schnell-volltanken-wie-teuer-wird-es-ab-Neujahr-id31690391.html",
+          "published": "2026-12-31T05:19:21+00:00",
+          "summary": "Zum Jahreswechsel ändert sich an der Zapfsäule gleich einiges. Der Tankrabatt endet, kurz darauf kommt der Preisdeckel. Autofahrer müssen sich auf höhere Kosten einstellen, für 2027 gibt es aber auch …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "„Melken wie Kühe“: Gucci-Chef Luca de Meo beleidigt seine besten Kunden – und verärgert Anleger",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/kering-aktie-unter-druck-eklat-um-gucci-kunden-belastet-kurs/100281159.html",
-          "published": "2026-12-30T19:07:00+00:00",
-          "summary": "Nach abfälligen Äußerungen von Konzernchef Luca de Meo über Gucci-Kunden gerät die Kering-Aktie unter Druck. Jetzt entschuldigt sich de Meo."
+          "title": "Cyberangriff: KI-Firma Anthropic hat Hackerangriff abgewehrt",
+          "link": "https://www.wiwo.de/unternehmen/it/cyberangriff-ki-firma-anthropic-hat-hackerangriff-abgewehrt/100281253.html",
+          "published": "2026-12-31T10:27:49+00:00",
+          "summary": "Nach Google und Mistral gerät nun auch Anthropic ins Visier von Hackern. Konkrete Schäden konnte das KI-Unternehmen bislang nicht feststellen."
         },
         {
-          "title": "Staatliche Förderungen: Drei neue Wege zu mehr Rente, zwei starten schon 2027",
-          "link": "https://www.wiwo.de/politik/deutschland/altersvorsorgedepot-fruehstart-und-kapitalrente-das-erwartet-sie-2027-bei-der-rente/100276693.html",
-          "published": "2026-12-30T18:55:00+00:00",
-          "summary": "Die Rentenreform verzögert sich weiter, doch immerhin bei der privaten Altersvorsorge tut sich schon etwas: eine kleine Gebrauchsanweisung."
+          "title": "Finanzreform: China reguliert Finanzsektor künftig schärfer",
+          "link": "https://www.wiwo.de/politik/ausland/finanzreform-china-reguliert-finanzsektor-kuenftig-schaerfer/100281251.html",
+          "published": "2026-12-31T10:20:34+00:00",
+          "summary": "China verschärft die staatliche Kontrolle über seinen Finanzsektor. Künftig gelten strengere Vorgaben für Finanzdienstleister und grenzüberschreitende Geschäfte."
         },
         {
-          "title": "Russlands Wirtschaft: „Es herrscht keine Angst, sondern Kriegsmüdigkeit“",
-          "link": "https://www.wiwo.de/politik/ausland/russlands-wirtschaft-steuern-inflation-und-schulden-belasten-putin/100275102.html",
-          "published": "2026-12-30T18:49:00+00:00",
-          "summary": "Die russische Wirtschaft verliert an Schwung. Warum ein Kollaps ausbleibt und vor welchen Dilemmata Putin 2027 steht, erklärt Ökonom Vladislav Inozemtsev."
+          "title": "Führerschein-Reform: „Wir machen aus der Führerschein-Theorie ein Netflix-Erlebnis“",
+          "link": "https://www.wiwo.de/unternehmen/dienstleister/fuehrerschein-reform-2027-die-app-safe-soll-die-theorie-billiger-machen/100274237.html",
+          "published": "2026-12-31T09:44:09+00:00",
+          "summary": "Fahrlehrer Robin Dukowski hat zusammen mit Digitalgründer Malte Schütt eine App für die Führerschein-Theorie rausgebracht. Sparpotenzial: angeblich bis zu 1000 Euro."
         },
         {
-          "title": "Wirtschaft von oben: Wichtige Route nach Europa – zwei LNG-Tanker drehen vor Kuba ab",
-          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/us-lng-fuer-europa-bedroht-trumps-kuba-schlag-die-gasroute/100278063.html",
-          "published": "2026-12-30T18:47:00+00:00",
-          "summary": "Europa ist abhängig von einer einzigen LNG-Exportnation: den USA. Doch Trumps Angriff auf Kuba könnte den Verkehr durch die Floridastraße beeinträchtigen."
+          "title": "Performance-Check 2026: Diese Mischfonds haben sich 2026 für Anleger gelohnt",
+          "link": "https://www.wiwo.de/finanzen/geldanlage/beste-mischfonds-2026-gewinner-und-verlierer-im-rendite-check/100272024.html",
+          "published": "2026-12-31T09:43:17+00:00",
+          "summary": "Ölpreisrally, KI-Turbulenzen und steigende Anleiherenditen: 2026 war ein schwieriges Jahr für Mischfonds. Welche Manager glänzten – und welche nicht."
         },
         {
-          "title": "Spritpreise: Tankrabatt endet an Silvester – und jetzt?",
-          "link": "https://www.wiwo.de/politik/deutschland/tankrabatt-endet-an-silvester-wann-autofahrer-tanken-sollten/100281161.html",
-          "published": "2026-12-30T17:41:29+00:00",
-          "summary": "Mit dem Aus des Tankrabatts an Silvester droht ein Preissprung bei Benzin und Diesel um bis zu 30 Cent. Warum Autofahrer vor 12 Uhr tanken sollten."
+          "title": "Gesetzliche Rente: Lohnt sich für Beamte die Erstattung von Rentenbeiträgen?",
+          "link": "https://www.wiwo.de/finanzen/vorsorge/rentenbeitraege-fuer-beamte-erstattung-oder-nachzahlung-was-sich-lohnt/100193544.html",
+          "published": "2026-12-31T09:25:00+00:00",
+          "summary": "Aus dem WiWo-Archiv: Unser Leser ist Beamter in Bayern. Vor Dienstantritt hatte er aber gesetzliche Rentenbeiträge gezahlt. Für einen Rentenanspruch reichen die nicht. Was nun?"
         }
       ],
       "error": null
@@ -211,6 +211,24 @@
       "url": "https://www.ingenieur.de/feed/",
       "items": [
         {
+          "title": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
+          "link": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
+          "published": "2026-12-31T10:00:00+00:00",
+          "summary": "Zwei deutsche Tunnelbohrmaschinen arbeiten sich Richtung Manhattan vor. Zusammen haben sie bereits rund 305 m Tunnel aufgefahren. Warum für die Strecke unter dem Hudson andere Maschinen nötig sind."
+        },
+        {
+          "title": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
+          "link": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
+          "published": "2026-12-31T08:56:50+00:00",
+          "summary": "Der Grand Ring der Expo 2025 in Osaka ist bis auf einen kurzen Abschnitt abgebaut. Aus seinem Holz entstehen Wohnungen und ein 60 m hoher Turm. Sogar E-Gitarren sind vorgesehen. Eine neue Karte …"
+        },
+        {
+          "title": "Lässt sich Lotto austricksen? Was Mathematiker herausgefunden haben",
+          "link": "https://www.ingenieur.de/strategie-oder-zufall-die-mathematik-hinter-den-lottozahlen-a5ce88ef-8ed7-4e88-80ee-105c700312cb/",
+          "published": "2026-12-31T07:00:00+00:00",
+          "summary": "Jede Lottozahl ist gleich wahrscheinlich. Dennoch beschäftigen sich Mathematikerinnen und Mathematiker seit Jahrzehnten mit der Frage, ob sich Lotterien durch geschickte Strategien austricksen …"
+        },
+        {
           "title": "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
           "link": "https://www.ingenieur.de/dieses-chinesische-riesenflugboot-schluckt-600-liter-wasser-pro-sekunde-feb9579e-e838-4562-a2f6-332c872bfaac/",
           "published": "2026-12-30T17:11:53+00:00",
@@ -221,24 +239,6 @@
           "link": "https://www.ingenieur.de/von-der-wallbox-bis-zur-waermepumpe-das-aendert-sich-2027-4a74617e-6209-4492-935a-7c8e78e32bcb/",
           "published": "2026-12-30T14:49:24+00:00",
           "summary": "Neue Vorschriften für Wallboxen, Wärmepumpen und Solarstrom, digitale Auto-Notrufe und mehr Möglichkeiten zur Reparatur: Die wichtigsten technischen Änderungen des Jahres 2027 im Überblick."
-        },
-        {
-          "title": "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
-          "link": "https://www.ingenieur.de/elektrische-impulse-steigern-wasserstoffaufnahme-um-faktor-67-6f5ae684-444d-443f-b353-7a8f2226f4cc/",
-          "published": "2026-12-30T13:23:15+00:00",
-          "summary": "Mit elektrischen Impulsen von 20 kHz haben Forschende die Wasserstoffaufnahme eines porösen Materials fast versiebenfacht. Seine chemische Zusammensetzung bleibt dabei unverändert."
-        },
-        {
-          "title": "200 Jahre alter Bergbaustollen soll zur Wärmequelle für Dresden werden",
-          "link": "https://www.ingenieur.de/200-jahre-alter-bergbaustollen-soll-zur-waermequelle-fuer-dresden-werden-6f3b004f-df63-466b-8eff-6ca0ea73c0a5/",
-          "published": "2026-12-30T12:50:00+00:00",
-          "summary": "In Dresden soll eine Großwärmepumpe Wasser aus früheren Kohle- und Uranbergwerken nutzen. Geplant ist Fernwärme mit bis zu 92 °C."
-        },
-        {
-          "title": "Ein Jahr nach Crans-Montana: Die Physik hinter der Brandkatastrophe",
-          "link": "https://www.ingenieur.de/ein-jahr-nach-crans-montana-die-physik-hinter-der-brandkatastrophe-4d21bc1c-fdb6-49ea-91d1-be5f4e351cc3/",
-          "published": "2026-12-30T10:30:00+00:00",
-          "summary": "Ein Jahr nach dem Brand in einer Schweizer Bar sind wichtige Fragen noch offen. Wie entsteht ein Flashover? Welche Rolle spielen Baustoffe und was hat sich beim Brandschutz im Kanton Wallis verändert?"
         }
       ],
       "error": null
