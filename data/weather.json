@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:31:28+00:00",
+  "generatedAt": "2026-12-31T02:07:53+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,25 +7,25 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2026-12-31T00:30",
+    "zeit": "2026-12-31T03:00",
     "temperatur": 6.6,
-    "gefuehlt": 3.4,
-    "luftfeuchte": 91,
-    "niederschlag": 0.1,
-    "wind": 14.1,
+    "gefuehlt": 3.3,
+    "luftfeuchte": 92,
+    "niederschlag": 0.0,
+    "wind": 14.4,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
-      "code": 61,
-      "text": "Leichter Regen",
-      "icon": "🌦️"
+      "code": 3,
+      "text": "Bedeckt",
+      "icon": "☁️"
     }
   },
   "tage": [
     {
       "datum": "2026-12-31",
-      "max": 6.7,
-      "min": 2.5,
+      "max": 6.6,
+      "min": 2.4,
       "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2026-12-31T08:34",
       "sonnenuntergang": "2026-12-31T16:22",
@@ -51,14 +51,14 @@
     {
       "datum": "2027-01-02",
       "max": 3.4,
-      "min": 0.7,
+      "min": 0.6,
       "regenwahrscheinlichkeit": 97,
       "sonnenaufgang": "2027-01-02T08:34",
       "sonnenuntergang": "2027-01-02T16:25",
       "wetter": {
-        "code": 61,
-        "text": "Leichter Regen",
-        "icon": "🌦️"
+        "code": 71,
+        "text": "Leichter Schneefall",
+        "icon": "🌨️"
       }
     },
     {

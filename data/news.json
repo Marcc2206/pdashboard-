@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:31:24+00:00",
+  "generatedAt": "2026-12-31T02:07:50+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -7,6 +7,18 @@
       "site": "https://www.tagesschau.de",
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
+        {
+          "title": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708962.html",
+          "published": "2026-12-31T01:00:32+00:00",
+          "summary": ""
+        },
+        {
+          "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+          "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+          "published": "2026-12-31T00:03:17+00:00",
+          "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer."
+        },
         {
           "title": "tagesschau",
           "link": "https://www.tagesschau.de/tagesschau/ts-82904.html",
@@ -24,18 +36,6 @@
           "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
           "published": "2026-12-30T21:38:30+00:00",
           "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und …"
-        },
-        {
-          "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-          "published": "2026-12-30T21:17:57+00:00",
-          "summary": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber …"
-        },
-        {
-          "title": "tagesschau 20:00 Uhr",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html",
-          "published": "2026-12-30T19:46:04+00:00",
-          "summary": "Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf …"
         }
       ],
       "error": null
@@ -46,6 +46,18 @@
       "site": "https://www.handelsblatt.com",
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
+        {
+          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+          "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
+          "published": "2026-12-31T00:14:09+00:00",
+          "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht."
+        },
+        {
+          "title": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+          "link": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-bilger-mehr-als-800000-neue-elektroautos-2026-zugelassen/100281182.html",
+          "published": "2026-12-31T00:01:05+00:00",
+          "summary": "Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord bei neuen Elektroautos. Auch die Ladeinfrastruktur soll weiter wachsen."
+        },
         {
           "title": "Bundesregierung: Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
           "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition/100281179.html",
@@ -63,18 +75,6 @@
           "link": "https://www.handelsblatt.com/politik/deutschland/neues-eeg-gilt-ab-januar-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch/100281120.html",
           "published": "2026-12-30T21:37:08+00:00",
           "summary": "Wer ab Januar eine neue Solaranlage in Betrieb nimmt, könnte zunächst ohne Förderung dastehen. Die EU-Genehmigung auf Grundlage des neuen EEG steht noch aus. 2026 war ein Boom-Jahr für die Branche."
-        },
-        {
-          "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html",
-          "published": "2026-12-30T21:10:33+00:00",
-          "summary": "Fed-Protokolle, KI-Regulierung, Kuba – die Börsen rutschen kurz vor Jahresende weiter ins Minus. Der Ausblick für 2027 bleibt damit volatil."
-        },
-        {
-          "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
-          "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
-          "published": "2026-12-30T21:08:14+00:00",
-          "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht."
         }
       ],
       "error": null
@@ -85,6 +85,12 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "Keine Hinweise auf Diebstahl: Anthropic vereitelt Angriff auf KI-Systeme",
+          "link": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
+          "published": "2026-12-31T01:21:22+00:00",
+          "summary": "Erst Google, jetzt Anthropic: Der KI-Konzern soll Eindringversuche in seine Systeme entdeckt haben, gerade noch rechtzeitig. Für Sicherheitsexperten ist dies erst der Anfang."
+        },
         {
           "title": "Dow fällt unter 50.000: Düstere Zinsaussichten belasten die Wall Street",
           "link": "https://www.n-tv.de/wirtschaft/Duestere-Zinsaussichten-belasten-die-Wall-Street-id31691028.html",
@@ -108,12 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Russische-LNG-Tanker-stauen-sich-vor-norwegischer-Kueste-id31690258.html",
           "published": "2026-12-30T17:47:24+00:00",
           "summary": "Im neuen Jahr dürfen EU-Staaten kein russisches Flüssigerdgas mehr importieren. Neue Absatzmärkte sind Moskau zufolge bereits gefunden. Eine Umweltorganisation meldet jedoch Probleme beim Beladen und …"
-        },
-        {
-          "title": "D-Mark vor 25 Jahren abgeschafft: Ökonom Sinn: \"Der Euro war kein Erfolgsmodell\"",
-          "link": "https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
-          "published": "2026-12-30T14:47:27+00:00",
-          "summary": "Als vor 25 Jahren das Euro-Bargeld eingeführt wurde, sah der damalige Ifo-Präsident Hans-Werner Sinn darin einen Schritt zur Einigung Europas. Inzwischen fällt sein Urteil deutlich kritischer aus. …"
         }
       ],
       "error": null
