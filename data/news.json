@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:55:01+00:00",
+  "generatedAt": "2026-12-31T19:29:26+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
+          "title": "tagesschau mit Gebärdensprache",
+          "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
+          "published": "2026-12-31T19:27:39+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+          "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+          "published": "2026-12-31T19:18:26+00:00",
+          "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus …"
+        },
+        {
           "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82900.html",
-          "published": "2026-12-31T11:46:48+00:00",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82888.html",
+          "published": "2026-12-31T19:17:40+00:00",
           "summary": ""
         },
         {
-          "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-          "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-          "published": "2026-12-31T11:11:31+00:00",
-          "summary": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu …"
-        },
-        {
-          "title": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
-          "published": "2026-12-31T10:18:28+00:00",
-          "summary": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber …"
-        },
-        {
-          "title": "Vorgezogene Silvesterfeuer, Salzgewinnung in Bangladesch, Senklöcher am Toten Meer",
-          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10660.html",
-          "published": "2026-12-31T10:09:12+00:00",
+          "title": "Menschen weltweit feiern den Jahreswechseln",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
+          "published": "2026-12-31T19:11:12+00:00",
           "summary": ""
         },
         {
-          "title": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
-          "link": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
-          "published": "2026-12-31T09:58:44+00:00",
-          "summary": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von …"
+          "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+          "published": "2026-12-31T19:09:53+00:00",
+          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cybergefahr-banken-sperren-ihre-online-dienste-weiter/100281100.html",
-          "published": "2026-12-31T11:37:15+00:00",
-          "summary": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert."
+          "title": "IT: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
+          "link": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
+          "published": "2026-12-31T18:11:13+00:00",
+          "summary": "Ein Dienstleister des Parlaments rät allen Kunden dringend, ihre Anwendungen vom Netz zu trennen. Auch das Berliner Abgeordnetenhaus könnte möglicherweise betroffen sein."
         },
         {
-          "title": "Sicherheitskabinett einberufen: Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen",
-          "link": "https://www.handelsblatt.com/politik/international/sicherheitskabinett-einberufen-medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen/100281256.html",
-          "published": "2026-12-31T11:00:00+00:00",
-          "summary": "Israel hat sein Raketenabwehrsystem Iron Dome mit Blick auf neue Bedrohungen getestet. Zugleich wächst die Sorge vor einer neuen Eskalation mit dem Iran – wie bereitet sich das Land darauf vor?"
+          "title": "Parteifinanzen: Großspenden an Parteien gehen stark zurück",
+          "link": "https://www.handelsblatt.com/politik/deutschland/parteifinanzen-grossspenden-an-parteien-gehen-stark-zurueck/100281271.html",
+          "published": "2026-12-31T17:59:47+00:00",
+          "summary": "Spenden sind für Parteien eine wichtige Einnahmequelle. Umso ärgerlicher ist es für die Schatzmeister, wenn die Gönner knauserig werden. 2026 war dies der Fall."
         },
         {
-          "title": "Jugendschutz: Niederlage für Google und Meta in Kalifornien",
-          "link": "https://www.handelsblatt.com/politik/international/jugendschutz-niederlage-fuer-google-und-meta-in-kalifornien/100281252.html",
-          "published": "2026-12-31T10:46:51+00:00",
-          "summary": "Ein Richter weist Anträge von Google, Meta und TikTok ab. Trotz Einwände gilt das kalifornische Gesetz gegen Social-Media-Sucht bei Minderjährigen ab Freitag. Die Konzerne gehen in Berufung."
+          "title": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
+          "link": "https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html",
+          "published": "2026-12-31T16:23:35+00:00",
+          "summary": "Eine desaströse Finanzlage und ein tief gespaltenes Land: Ministerpräsident Siegmund kündigt in seiner ersten Neujahrsansprache einen Kurswechsel für Sachsen-Anhalt an und bittet um eine Chance."
         },
         {
-          "title": "Ukraine-Krieg: Russland und Ukraine tauschen Gefangene aus",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-und-ukraine-tauschen-gefangene-aus/100281194.html",
-          "published": "2026-12-31T10:40:03+00:00",
-          "summary": "Moskau und Kiew haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. Damit sind in diesem Monat 3.404 Menschen in Freiheit gekommen. Gibt es einen Nachschlag?"
+          "title": "Standort: „Deutschland kann Industrie, Innovation und Technologie“: Zwölf Topmanager blicken auf 2026 zurück",
+          "link": "https://www.handelsblatt.com/unternehmen/manager-rueckblick-2026-deutschland-kann-industrie-innovation-und-technologie/100273111.html",
+          "published": "2026-12-31T15:57:58+00:00",
+          "summary": "Sie haben dieses Jahr in Rekordtempo Gebäude errichtet, waren mit dem Kanzler auf Reisen und erklommen verschneite Berggipfel. Ihr Fazit: In Deutschland steckt mehr Kraft, als viele denken."
         },
         {
-          "title": "+++ Ukraine-Krieg +++: Kreml: US-Vermittler streben neue Ukraine-Gespräche an",
-          "link": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
-          "published": "2026-12-31T10:35:00+00:00",
-          "summary": "Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Trump spricht mit Putin +++ Der Newsblog."
+          "title": "Dow, S&P 500, Nasdaq: Wall Street verliert am letzten Handelstag des Jahres deutlich",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-verliert-am-letzten-handelstag-des-jahres-deutlich/100281282.html",
+          "published": "2026-12-31T15:57:23+00:00",
+          "summary": "Während die Ölpreise steigen, schrumpfen die Jahresgewinne der drei großen Indizes zusammen. Investoren verkaufen am letzten Handelstag des Jahres kräftig."
         }
       ],
       "error": null
@@ -86,6 +86,24 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
+          "link": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
+          "published": "2026-12-31T18:13:17+00:00",
+          "summary": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig. Erst nach zwei Monaten räumt das …"
+        },
+        {
+          "title": "Rentenexperte fordert Debatte: \"Dann würde das bewährte System wegen der Kapitalrente geschwächt\"",
+          "link": "https://www.n-tv.de/wirtschaft/Dann-wuerde-das-bewaehrte-System-wegen-der-Kapitalrente-geschwaecht-id31675771.html",
+          "published": "2026-12-31T13:55:44+00:00",
+          "summary": "Bei der Rente wird vor allem heftig über die \"Rente mit 63\" gestritten und diskutiert. Modellrechnungen zufolge haben andere Reformvorschläge allerdings viel größere Auswirkungen. Im Interview mit …"
+        },
+        {
+          "title": "Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel",
+          "link": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+          "published": "2026-12-31T12:41:34+00:00",
+          "summary": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen. Mit dem Jahreswechsel droht ein neuer Preissprung an den …"
+        },
+        {
           "title": "Wichtiges Metall knapp: Weltweite Aufrüstung macht sogar Dartpfeile teurer",
           "link": "https://www.n-tv.de/wirtschaft/Weltweite-Aufruestung-macht-sogar-Dartpfeile-teurer-id31657319.html",
           "published": "2026-12-31T11:06:02+00:00",
@@ -96,24 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html",
           "published": "2026-12-31T10:53:51+00:00",
           "summary": "Die Einfuhr, Herstellung und der Verkauf von Autos mit China-Bezug sind in den USA nun mindestens 15 Jahre lang verboten. Peking bezeichnet das neue Gesetz als \"Waffe\" und will seine Interessen …"
-        },
-        {
-          "title": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-          "link": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-          "published": "2026-12-31T10:52:01+00:00",
-          "summary": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen. Für den US-Präsidenten sind die …"
-        },
-        {
-          "title": "\"Verunreinigte Daten\": Musk kappt offenbar kurzzeitig Zugang zu Anthropic-KI bei SpaceX",
-          "link": "https://www.n-tv.de/wirtschaft/Musk-kappt-offenbar-kurzzeitig-Zugang-zu-Anthropic-KI-bei-SpaceX-id31691535.html",
-          "published": "2026-12-31T09:05:37+00:00",
-          "summary": "SpaceX-Ingenieure sollen Anthropic-Modelle einem Bericht zufolge mehr als ein Jahr lang heimlich zum Training ihres KI-Systems Grok genutzt haben. Elon Musk schreibt von einem Streit, dann lobt er …"
-        },
-        {
-          "title": "Fragen und Antworten: Noch schnell volltanken - wie teuer wird es ab Neujahr?",
-          "link": "https://www.n-tv.de/wirtschaft/Noch-schnell-volltanken-wie-teuer-wird-es-ab-Neujahr-id31690391.html",
-          "published": "2026-12-31T05:19:21+00:00",
-          "summary": "Zum Jahreswechsel ändert sich an der Zapfsäule gleich einiges. Der Tankrabatt endet, kurz darauf kommt der Preisdeckel. Autofahrer müssen sich auf höhere Kosten einstellen, für 2027 gibt es aber auch …"
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Cyberangriff: KI-Firma Anthropic hat Hackerangriff abgewehrt",
-          "link": "https://www.wiwo.de/unternehmen/it/cyberangriff-ki-firma-anthropic-hat-hackerangriff-abgewehrt/100281253.html",
-          "published": "2026-12-31T10:27:49+00:00",
-          "summary": "Nach Google und Mistral gerät nun auch Anthropic ins Visier von Hackern. Konkrete Schäden konnte das KI-Unternehmen bislang nicht feststellen."
+          "title": "Gaskostenrechner 2027: Berechnen Sie Ihre Gaskosten online",
+          "link": "https://www.wiwo.de/unternehmen/energie/gaskostenrechner-2027-berechnen-sie-ihre-gaskosten-online/100139383.html",
+          "published": "2026-12-31T15:34:00+00:00",
+          "summary": "Der Verbrauch von Erdgas wird häufig in Kubikmetern angegeben. Abgerechnet wird aber in Kilowattstunden. Berechnen Sie Ihre Gaskosten mit dem Gaskostenrechner."
         },
         {
-          "title": "Finanzreform: China reguliert Finanzsektor künftig schärfer",
-          "link": "https://www.wiwo.de/politik/ausland/finanzreform-china-reguliert-finanzsektor-kuenftig-schaerfer/100281251.html",
-          "published": "2026-12-31T10:20:34+00:00",
-          "summary": "China verschärft die staatliche Kontrolle über seinen Finanzsektor. Künftig gelten strengere Vorgaben für Finanzdienstleister und grenzüberschreitende Geschäfte."
+          "title": "Motorrad-Kostenrechner 2027: So viel zahlen Biker wirklich pro Jahr",
+          "link": "https://www.wiwo.de/finanzen/steuern-recht/motorrad-kostenrechner-2027-so-viel-zahlen-biker-wirklich-pro-jahr/100238229.html",
+          "published": "2026-12-31T15:30:00+00:00",
+          "summary": "Der Motorrad-Kostenrechner zeigt, mit welchen Kosten Biker jährlich rechnen müssen. Jetzt Ihre Motorrad-Kosten berechnen."
         },
         {
-          "title": "Führerschein-Reform: „Wir machen aus der Führerschein-Theorie ein Netflix-Erlebnis“",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/fuehrerschein-reform-2027-die-app-safe-soll-die-theorie-billiger-machen/100274237.html",
-          "published": "2026-12-31T09:44:09+00:00",
-          "summary": "Fahrlehrer Robin Dukowski hat zusammen mit Digitalgründer Malte Schütt eine App für die Führerschein-Theorie rausgebracht. Sparpotenzial: angeblich bis zu 1000 Euro."
+          "title": "Reisepass beantragen: Kosten, Bearbeitungsdauer und Gültigkeit im Überblick",
+          "link": "https://www.wiwo.de/finanzen/vorsorge/reisepass-beantragen-kosten-bearbeitungsdauer-gueltigkeit-2027/30260534.html",
+          "published": "2026-12-31T15:17:00+00:00",
+          "summary": "Für die Einreise in die meisten Länder außerhalb der EU ist ein Reisepass erforderlich. Wie viel er 2027 kostet und wie lange die Bearbeitung dauert, erfahren Sie in diesem Überblick."
         },
         {
-          "title": "Performance-Check 2026: Diese Mischfonds haben sich 2026 für Anleger gelohnt",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/beste-mischfonds-2026-gewinner-und-verlierer-im-rendite-check/100272024.html",
-          "published": "2026-12-31T09:43:17+00:00",
-          "summary": "Ölpreisrally, KI-Turbulenzen und steigende Anleiherenditen: 2026 war ein schwieriges Jahr für Mischfonds. Welche Manager glänzten – und welche nicht."
+          "title": "Boom im All: So spannend wird das Raumfahrtjahr 2027",
+          "link": "https://www.wiwo.de/technologie/forschung/raumfahrt-2027-mondrennen-ki-im-orbit-und-neue-raketen/100272636.html",
+          "published": "2026-12-31T15:06:34+00:00",
+          "summary": "Neue Raketen, Rechenzentren im All, Flüge zum Mond: 2027 muss die Raumfahrt beweisen, was sie seit Jahren verspricht. Für einige Unternehmen geht es um alles."
         },
         {
-          "title": "Gesetzliche Rente: Lohnt sich für Beamte die Erstattung von Rentenbeiträgen?",
-          "link": "https://www.wiwo.de/finanzen/vorsorge/rentenbeitraege-fuer-beamte-erstattung-oder-nachzahlung-was-sich-lohnt/100193544.html",
-          "published": "2026-12-31T09:25:00+00:00",
-          "summary": "Aus dem WiWo-Archiv: Unser Leser ist Beamter in Bayern. Vor Dienstantritt hatte er aber gesetzliche Rentenbeiträge gezahlt. Für einen Rentenanspruch reichen die nicht. Was nun?"
+          "title": "Personalausweis-Kosten: Antrag, Gebühr und Bußgelder im aktuellen Überblick",
+          "link": "https://www.wiwo.de/finanzen/boerse/personalausweis-kosten-antrag-gebuehr-und-dauer-im-ueberblick-2026-1/25577460.html",
+          "published": "2026-12-31T15:05:00+00:00",
+          "summary": "Ihr Personalausweis ist abgelaufen oder verloren gegangen? Erfahren Sie hier, welche aktuellen Kosten und mögliche Bußgelder Sie bei der Beantragung eines neuen Ausweises erwarten."
         }
       ],
       "error": null
@@ -210,6 +210,18 @@
       "site": "https://www.ingenieur.de",
       "url": "https://www.ingenieur.de/feed/",
       "items": [
+        {
+          "title": "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
+          "link": "https://www.ingenieur.de/silvester-auf-der-iss-16-sonnenaufgaenge-und-kein-sekt-18f5a74b-f793-4f01-99c1-6a5b8bdba0d8/",
+          "published": "2026-12-31T16:12:08+00:00",
+          "summary": "Die Raumstation ISS umrundet die Erde rund 16-mal am Tag. Neujahr beginnt für die Besatzung trotzdem nur einmal – und eine Stunde später als in Deutschland. Sekt gibt es für die Besatzung nicht."
+        },
+        {
+          "title": "Diese 12 Technikpioniere haben wir 2026 verloren",
+          "link": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
+          "published": "2026-12-31T11:47:02+00:00",
+          "summary": "Sie entwickelten die Apollo-Software, GPS-Grundlagen und moderne Flugzeugkonzepte. Zwölf bedeutende Technikpioniere, die 2026 starben."
+        },
         {
           "title": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
           "link": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
@@ -227,18 +239,6 @@
           "link": "https://www.ingenieur.de/strategie-oder-zufall-die-mathematik-hinter-den-lottozahlen-a5ce88ef-8ed7-4e88-80ee-105c700312cb/",
           "published": "2026-12-31T07:00:00+00:00",
           "summary": "Jede Lottozahl ist gleich wahrscheinlich. Dennoch beschäftigen sich Mathematikerinnen und Mathematiker seit Jahrzehnten mit der Frage, ob sich Lotterien durch geschickte Strategien austricksen …"
-        },
-        {
-          "title": "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
-          "link": "https://www.ingenieur.de/dieses-chinesische-riesenflugboot-schluckt-600-liter-wasser-pro-sekunde-feb9579e-e838-4562-a2f6-332c872bfaac/",
-          "published": "2026-12-30T17:11:53+00:00",
-          "summary": "Chinas AG600 ist das größte zivile Amphibienflugzeug der Welt, gemessen am maximalen Startgewicht. Inzwischen ist sie zugelassen, wird in Serie gefertigt und ist für den Waldbrandschutz im Einsatz. …"
-        },
-        {
-          "title": "Von der Wallbox bis zur Wärmepumpe: Das ändert sich 2027",
-          "link": "https://www.ingenieur.de/von-der-wallbox-bis-zur-waermepumpe-das-aendert-sich-2027-4a74617e-6209-4492-935a-7c8e78e32bcb/",
-          "published": "2026-12-30T14:49:24+00:00",
-          "summary": "Neue Vorschriften für Wallboxen, Wärmepumpen und Solarstrom, digitale Auto-Notrufe und mehr Möglichkeiten zur Reparatur: Die wichtigsten technischen Änderungen des Jahres 2027 im Überblick."
         }
       ],
       "error": null
