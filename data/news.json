@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:29:26+00:00",
+  "generatedAt": "2027-01-01T01:10:54+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -7,6 +7,24 @@
       "site": "https://www.tagesschau.de",
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
+        {
+          "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
+          "link": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
+          "published": "2027-01-01T00:55:40+00:00",
+          "summary": "Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport in ungewöhnlicher Montur …"
+        },
+        {
+          "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+          "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+          "published": "2027-01-01T00:45:44+00:00",
+          "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht …"
+        },
+        {
+          "title": "tagesschau 20:00 Uhr",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709154.html",
+          "published": "2026-12-31T19:30:05+00:00",
+          "summary": "Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine …"
+        },
         {
           "title": "tagesschau mit Gebärdensprache",
           "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
@@ -18,24 +36,6 @@
           "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
           "published": "2026-12-31T19:18:26+00:00",
           "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus …"
-        },
-        {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82888.html",
-          "published": "2026-12-31T19:17:40+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Menschen weltweit feiern den Jahreswechseln",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
-          "published": "2026-12-31T19:11:12+00:00",
-          "summary": ""
-        },
-        {
-          "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
-          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
-          "published": "2026-12-31T19:09:53+00:00",
-          "summary": ""
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "IT: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
-          "link": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
-          "published": "2026-12-31T18:11:13+00:00",
-          "summary": "Ein Dienstleister des Parlaments rät allen Kunden dringend, ihre Anwendungen vom Netz zu trennen. Auch das Berliner Abgeordnetenhaus könnte möglicherweise betroffen sein."
+          "title": "Kraftstoffkosten: Spritpreise springen um Mitternacht",
+          "link": "https://www.handelsblatt.com/politik/deutschland/kraftstoffkosten-spritpreise-springen-um-mitternacht/100281300.html",
+          "published": "2027-01-01T00:43:57+00:00",
+          "summary": "Tankrabatt und 12-Uhr-Regel sind mit dem Jahreswechsel Geschichte. Die Reaktion an den Tankstellen folgt prompt."
         },
         {
-          "title": "Parteifinanzen: Großspenden an Parteien gehen stark zurück",
-          "link": "https://www.handelsblatt.com/politik/deutschland/parteifinanzen-grossspenden-an-parteien-gehen-stark-zurueck/100281271.html",
-          "published": "2026-12-31T17:59:47+00:00",
-          "summary": "Spenden sind für Parteien eine wichtige Einnahmequelle. Umso ärgerlicher ist es für die Schatzmeister, wenn die Gönner knauserig werden. 2026 war dies der Fall."
+          "title": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+          "link": "https://www.handelsblatt.com/politik/deutschland/zollstreit-eskaliert-usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an/100281302.html",
+          "published": "2027-01-01T00:29:57+00:00",
+          "summary": "Bereits im Sommer hatte Präsident Trump eine Zollerhöhung für Autos aus Kanada angekündigt. Jetzt macht er ernst."
         },
         {
-          "title": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
-          "link": "https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html",
-          "published": "2026-12-31T16:23:35+00:00",
-          "summary": "Eine desaströse Finanzlage und ein tief gespaltenes Land: Ministerpräsident Siegmund kündigt in seiner ersten Neujahrsansprache einen Kurswechsel für Sachsen-Anhalt an und bittet um eine Chance."
+          "title": "Weißes Haus: Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
+          "link": "https://www.handelsblatt.com/politik/international/weisses-haus-trump-macht-lee-zeldin-zum-amtierenden-un-botschafter/100281309.html",
+          "published": "2026-12-31T23:45:38+00:00",
+          "summary": "Nach dem Abgang von Mike Waltz wäre der Posten bei den Vereinten Nationen vakant gewesen. Jetzt hat Präsident Trump einen Nachfolger."
         },
         {
-          "title": "Standort: „Deutschland kann Industrie, Innovation und Technologie“: Zwölf Topmanager blicken auf 2026 zurück",
-          "link": "https://www.handelsblatt.com/unternehmen/manager-rueckblick-2026-deutschland-kann-industrie-innovation-und-technologie/100273111.html",
-          "published": "2026-12-31T15:57:58+00:00",
-          "summary": "Sie haben dieses Jahr in Rekordtempo Gebäude errichtet, waren mit dem Kanzler auf Reisen und erklommen verschneite Berggipfel. Ihr Fazit: In Deutschland steckt mehr Kraft, als viele denken."
+          "title": "Stabwechsel in Brüssel: Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+          "link": "https://www.handelsblatt.com/politik/international/stabwechsel-in-bruessel-russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen/100281303.html",
+          "published": "2026-12-31T23:02:06+00:00",
+          "summary": "Litauen hat von heute an für sechs Monate eine Führungsrolle in der EU inne. Das Land will die Ostgrenze der Union besser schützen. Von Irland erbt es einen Streit, der vor allem Deutschland umtreibt."
         },
         {
-          "title": "Dow, S&P 500, Nasdaq: Wall Street verliert am letzten Handelstag des Jahres deutlich",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-verliert-am-letzten-handelstag-des-jahres-deutlich/100281282.html",
-          "published": "2026-12-31T15:57:23+00:00",
-          "summary": "Während die Ölpreise steigen, schrumpfen die Jahresgewinne der drei großen Indizes zusammen. Investoren verkaufen am letzten Handelstag des Jahres kräftig."
+          "title": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
+          "link": "https://www.handelsblatt.com/politik/deutschland/winterklausur-in-kloster-seeon-csu-fordert-automatischen-ausgleich-der-kalten-progression/100281301.html",
+          "published": "2026-12-31T23:01:05+00:00",
+          "summary": "Wie jedes Jahr startet die CSU im Bundestag mit einer Reihe von Forderungen in ihre Winterklausur. Zum Jahresauftakt gibt es einen Katalog zu Steuersenkungen, Energie, Verkehr und Handwerk."
         }
       ],
       "error": null
@@ -85,6 +85,18 @@
       "site": "https://www.n-tv.de/wirtschaft/",
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
+        {
+          "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+          "link": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+          "published": "2026-12-31T23:50:51+00:00",
+          "summary": "25 Prozent Zoll gelten auf Autos und Teilen, die aus Kanada in die USA kommen. Trump kündigt an, diesen Satz verdoppeln zu wollen. Jetzt macht er Ernst, aber nicht ganz so wie geplant."
+        },
+        {
+          "title": "Turbulenter Börsenjahrgang 2026: Wall Street verliert zum Jahresende an Schwung",
+          "link": "https://www.n-tv.de/wirtschaft/Wall-Street-verliert-zum-Jahresende-an-Schwung-id31692551.html",
+          "published": "2026-12-31T22:26:58+00:00",
+          "summary": "Zweifel am KI-Boom und steigende Anleiherenditen drücken die US-Börsen zum Jahresende. S&P 500, Nasdaq und Dow Jones verbuchen die schwächsten Zuwächse seit 2022. Besonders ein Tech-Schwergewicht …"
+        },
         {
           "title": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
           "link": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
@@ -102,18 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
           "published": "2026-12-31T12:41:34+00:00",
           "summary": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen. Mit dem Jahreswechsel droht ein neuer Preissprung an den …"
-        },
-        {
-          "title": "Wichtiges Metall knapp: Weltweite Aufrüstung macht sogar Dartpfeile teurer",
-          "link": "https://www.n-tv.de/wirtschaft/Weltweite-Aufruestung-macht-sogar-Dartpfeile-teurer-id31657319.html",
-          "published": "2026-12-31T11:06:02+00:00",
-          "summary": "Ein unscheinbares Metall verbindet Rüstungsfabriken und den Dartsport. Während im Londoner Alexandra Palace um den WM-Titel gespielt wird, geraten Sporthersteller hinter den Kulissen unter Druck. Die …"
-        },
-        {
-          "title": "Trump gibt grünes Licht: USA verbieten Import chinesischer Autos",
-          "link": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html",
-          "published": "2026-12-31T10:53:51+00:00",
-          "summary": "Die Einfuhr, Herstellung und der Verkauf von Autos mit China-Bezug sind in den USA nun mindestens 15 Jahre lang verboten. Peking bezeichnet das neue Gesetz als \"Waffe\" und will seine Interessen …"
         }
       ],
       "error": null
