@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:55:40+00:00",
+  "generatedAt": "2027-01-01T23:15:37+00:00",
   "ort": "Enger",
   "quelle": "Open-Meteo",
   "koordinaten": {
@@ -7,12 +7,12 @@
     "longitude": 8.55772
   },
   "jetzt": {
-    "zeit": "2027-01-01T18:45",
-    "temperatur": 1.1,
-    "gefuehlt": -3.1,
+    "zeit": "2027-01-02T00:15",
+    "temperatur": 0.9,
+    "gefuehlt": -3.6,
     "luftfeuchte": 95,
-    "niederschlag": 0.4,
-    "wind": 15.0,
+    "niederschlag": 0.0,
+    "wind": 16.6,
     "einheit": "°C",
     "windEinheit": "km/h",
     "wetter": {
@@ -23,22 +23,9 @@
   },
   "tage": [
     {
-      "datum": "2027-01-01",
-      "max": 5.2,
-      "min": 0.9,
-      "regenwahrscheinlichkeit": 100,
-      "sonnenaufgang": "2027-01-01T08:34",
-      "sonnenuntergang": "2027-01-01T16:23",
-      "wetter": {
-        "code": 80,
-        "text": "Leichte Schauer",
-        "icon": "🌦️"
-      }
-    },
-    {
       "datum": "2027-01-02",
-      "max": 3.2,
-      "min": 1.0,
+      "max": 3.3,
+      "min": 0.9,
       "regenwahrscheinlichkeit": 100,
       "sonnenaufgang": "2027-01-02T08:34",
       "sonnenuntergang": "2027-01-02T16:25",
@@ -50,9 +37,9 @@
     },
     {
       "datum": "2027-01-03",
-      "max": 4.3,
-      "min": 0.3,
-      "regenwahrscheinlichkeit": 13,
+      "max": 3.9,
+      "min": 0.2,
+      "regenwahrscheinlichkeit": 10,
       "sonnenaufgang": "2027-01-03T08:34",
       "sonnenuntergang": "2027-01-03T16:26",
       "wetter": {
@@ -63,15 +50,28 @@
     },
     {
       "datum": "2027-01-04",
-      "max": 1.7,
-      "min": -0.7,
-      "regenwahrscheinlichkeit": 8,
+      "max": 1.8,
+      "min": -1.5,
+      "regenwahrscheinlichkeit": 13,
       "sonnenaufgang": "2027-01-04T08:33",
       "sonnenuntergang": "2027-01-04T16:27",
       "wetter": {
         "code": 3,
         "text": "Bedeckt",
         "icon": "☁️"
+      }
+    },
+    {
+      "datum": "2027-01-05",
+      "max": 1.7,
+      "min": -0.3,
+      "regenwahrscheinlichkeit": 14,
+      "sonnenaufgang": "2027-01-05T08:33",
+      "sonnenuntergang": "2027-01-05T16:28",
+      "wetter": {
+        "code": 61,
+        "text": "Leichter Regen",
+        "icon": "🌦️"
       }
     }
   ]
