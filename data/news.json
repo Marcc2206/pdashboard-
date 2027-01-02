@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:59:32+00:00",
+  "generatedAt": "2027-01-02T19:12:55+00:00",
   "feeds": [
     {
       "id": "tagesschau",
@@ -8,34 +8,34 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "items": [
         {
-          "title": "tagesschau",
-          "link": "https://www.tagesschau.de/tagesschau/ts-82878.html",
-          "published": "2027-01-02T12:58:35+00:00",
-          "summary": ""
+          "title": "Liveblog zum Iran-Krieg: ++ Israel startet neue Angriffswelle ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+          "published": "2027-01-02T19:08:00+00:00",
+          "summary": "Israel hat eine neue Angriffswelle auf Iran gestartet. Es würden Ziele des Regimes im ganzen Land angegriffen, erklärte die Armee. Die Zahl der Todesopfer in Iran ist offizielle auf mindestens 216 …"
         },
         {
-          "title": "Liveblog: ++ Iran meldet 97 Tote durch Angriffe der Nacht ++",
-          "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-          "published": "2027-01-02T12:49:49+00:00",
-          "summary": "Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels. Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert."
+          "title": "Luftverkehr wegen Nahost-Eskalation stark beeinträchtigt",
+          "link": "https://www.tagesschau.de/ausland/asien/usa-iran-flugverkehr-100.html",
+          "published": "2027-01-02T19:02:20+00:00",
+          "summary": "Die neuerlichen Angriffe der USA und Israels auf Iran beeinträchtigen den Flugverkehr im Nahen Osten. Besonders betroffen ist Israel. Das Auswärtige Amt weitete derweil seine Reisewarnungen für die …"
+        },
+        {
+          "title": "USA und Israel melden Tod von Irans Oberstem Führer Chamenei",
+          "link": "https://www.tagesschau.de/ausland/amerika/trump-meldet-tod-chamenei-100.html",
+          "published": "2027-01-02T18:58:08+00:00",
+          "summary": "Irans Oberster Führer ist offenbar nicht mehr am Leben. Modschtaba Chamenei sei bei Luftangriffen getötet worden, teilten US-Präsident Trump und der israelische Premier Eisenkot mit. Zuvor hatte …"
+        },
+        {
+          "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+          "link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+          "published": "2027-01-02T18:42:17+00:00",
+          "summary": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Der Personalausweis in Form der bekannten …"
         },
         {
           "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
           "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
-          "published": "2027-01-02T12:46:43+00:00",
-          "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. …"
-        },
-        {
-          "title": "\"Es gibt immer wieder Alarm\"",
-          "link": "https://www.tagesschau.de/video/video-1709694.html",
-          "published": "2027-01-02T12:36:33+00:00",
-          "summary": ""
-        },
-        {
-          "title": "\"Die große Frage ist: Wie geht es Chamenei?\"",
-          "link": "https://www.tagesschau.de/video/video-1709692.html",
-          "published": "2027-01-02T12:31:16+00:00",
-          "summary": ""
+          "published": "2027-01-02T18:28:36+00:00",
+          "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es mehr als 200 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. …"
         }
       ],
       "error": null
@@ -47,34 +47,34 @@
       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
       "items": [
         {
-          "title": "+++ Nahost-Konflikt +++: Israel greift unterirdische Atomanlagen in Natanz und Isfahan an",
-          "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-greift-unterirdische-atomanlagen-in-natanz-und-isfahan-an/100136895.html",
-          "published": "2027-01-02T12:36:00+00:00",
-          "summary": "Irak meldet Dutzende Tote und mehr als 150 Verletzte +++ Iran meldet mindestens 97 Tote bei Luftangriffen +++ Sicherheitskabinett verabredet diplomatische Schritte +++ Der Newsblog."
+          "title": "Irankrieg: „Beabsichtigen keine Ausweitung auf mehrere Fronten” - Was Israel gegen Iran erreichen will",
+          "link": "https://www.handelsblatt.com/politik/international/irankrieg-was-israel-mit-den-angriffen-auf-den-iran-erreichen-will/100281496.html",
+          "published": "2027-01-02T19:02:10+00:00",
+          "summary": "Israels neuer Premier Gadi Eisenkot führt den Krieg gegen Iran unter anderen Vorzeichen als sein Vorgänger. Innenpolitisch könnte ihm der Konflikt nutzen."
         },
         {
-          "title": "Die Welt in Bildern: Blickfang",
-          "link": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
-          "published": "2027-01-02T12:35:01+00:00",
-          "summary": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang."
+          "title": "+++ Nahost-Konflikt +++: Trump: Irans Oberster Führer Chamenei ist tot",
+          "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irans-oberster-fuehrer-chamenei-ist-laut-trump-tot/100136895.html",
+          "published": "2027-01-02T18:51:00+00:00",
+          "summary": "Israels Armee will weiter iranische Atomanlagen angreifen +++ Westliche Staaten äußern Sorge über Eskalation +++ Israel will Zivilflüge schrittweise wieder zulassen +++ Italien entsendet Fregatte …"
         },
         {
-          "title": "Iran-Krieg: Die „Mutter aller Bomben“ – Was der Einsatz der GBU-43 bedeutet",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-die-mutter-aller-bomben-was-der-einsatz-der-gbu-43-bedeutet/100281504.html",
-          "published": "2027-01-02T12:28:36+00:00",
-          "summary": "Die rund 9.500 Kilogramm schwere Bombe gilt als stärkste nichtnukleare Waffe der US-Streitkräfte. Fachleute werten den Einsatz als weitere Eskalation und als Warnung an die iranische Marine."
+          "title": "Iran-Krieg: Modschtaba Chamenei: Der unsichtbare oberste Führer des Iran",
+          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-modschtaba-chamenei-der-unsichtbare-oberste-fuehrer-des-iran/100281541.html",
+          "published": "2027-01-02T18:47:15+00:00",
+          "summary": "Ist er tot? Oder war er es schon längst? Um das iranische Staatsoberhaupt ranken sich einige Mythen. Denn seit Kriegsbeginn hat ihn niemand zu Gesicht bekommen."
         },
         {
-          "title": "Iran-Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan/100281499.html",
-          "published": "2027-01-02T12:16:14+00:00",
-          "summary": "Die wichtigsten Anlagen des iranischen Nuklearprogramms werden erneut ins Visier genommen. Etwa in Isfahan, wo beinahe atomwaffentaugliches Material vermutet wird."
+          "title": "Irankrieg: „Es geht darum, Amerika zu beschützen“ – wie Trump versucht, den Angriff auf Iran zu rechtfertigen",
+          "link": "https://www.handelsblatt.com/politik/international/irankrieg-es-geht-darum-amerika-zu-beschuetzen/100281530.html",
+          "published": "2027-01-02T18:35:48+00:00",
+          "summary": "Angebliche Massenvernichtungswaffen, Mordpläne gegen US-Politiker – der US-Präsident zeichnet das Bild einer direkten Gefahr durch Iran. Experten sehen andere Gründe für die Attacke."
         },
         {
-          "title": "Iran-Krieg: Iran meldet fast hundert Tote nach Angriffen",
-          "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-fast-hundert-tote-nach-angriffen/100281425.html",
-          "published": "2027-01-02T12:05:23+00:00",
-          "summary": "Bei den Angriffen der USA und Israels kommen 97 Menschen im Iran ums Leben. Hunderte weitere werden verletzt. Es gibt auch Berichte über tote Kinder."
+          "title": "Spritpreise: Reiche warnt vor Engpässen bei Spritversorgung",
+          "link": "https://www.handelsblatt.com/politik/deutschland/spritpreise-reiche-warnt-vor-engpaessen-bei-spritversorgung/100281536.html",
+          "published": "2027-01-02T17:36:18+00:00",
+          "summary": "Am Mittwoch soll eigentlich zum ersten Mal der Spritpreisdeckel greifen. Für die Ministerin aber steht die Versorgungssicherheit an erster Stelle."
         }
       ],
       "error": null
@@ -86,6 +86,24 @@
       "url": "https://www.n-tv.de/wirtschaft/rss",
       "items": [
         {
+          "title": "Bereits acht Tanker angegriffen: Häfen am Golf schicken Schiffe wegen iranischer Drohungen weg",
+          "link": "https://www.n-tv.de/wirtschaft/Haefen-am-Golf-schicken-Schiffe-wegen-iranischer-Drohungen-weg-id31695591.html",
+          "published": "2027-01-02T15:37:03+00:00",
+          "summary": "Der Schiffsverkehr im Persischen Golf steht nach der Eskalation durch die US-israelischen Angriffe wieder im Fokus. Der Iran droht, Hafenanlagen und Ölterminals der Golfstaaten ins Visier zu nehmen. …"
+        },
+        {
+          "title": "Steigende Gas- und Strompreise?: Ökonomin Schnitzer warnt nach Iran-Angriffen vor \"Energiepreisschock\"",
+          "link": "https://www.n-tv.de/wirtschaft/Oekonomin-Schnitzer-warnt-nach-Iran-Angriffen-vor-Energiepreisschock-id31695453.html",
+          "published": "2027-01-02T14:14:34+00:00",
+          "summary": "Erneute Militärschläge gegen Teheran treiben die Preise für Öl und Gas nach oben. Die Wirtschaftsweise Monika Schnitzer spricht von einer \"schlechten Nachricht zum Jahresbeginn\". Die Ökonomin …"
+        },
+        {
+          "title": "Konsolidierung, kein Aufbruch: Was der Autoindustrie 2027 blüht",
+          "link": "https://www.n-tv.de/wirtschaft/Was-der-Autoindustrie-2027-blueht-id31662088.html",
+          "published": "2027-01-02T13:21:29+00:00",
+          "summary": "Nach dem Horrorjahr 2026 lastet gewaltiger Druck auf der deutschen Autoindustrie. Experten sehen kurzfristig Hoffnung für die Branche, gleichzeitig warnen sie: Das nächste Problem stehe schon vor der …"
+        },
+        {
           "title": "China-Markt bricht ein: BYD schafft nur ein minimales Wachstum",
           "link": "https://www.n-tv.de/wirtschaft/BYD-schafft-nur-ein-minimales-Wachstum-id31695126.html",
           "published": "2027-01-02T11:27:39+00:00",
@@ -96,24 +114,6 @@
           "link": "https://www.n-tv.de/wirtschaft/Tankrabatt-Ende-und-neue-Eskalation-im-Iran-So-reagieren-die-Preise-fuer-Benzin-und-Diesel-id31691918.html",
           "published": "2027-01-02T11:00:00+00:00",
           "summary": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen. Wie erwartet führt der Jahreswechsel deshalb zu einem …"
-        },
-        {
-          "title": "Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe",
-          "link": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html",
-          "published": "2027-01-02T06:08:17+00:00",
-          "summary": "Spekulationen über bevorstehende Angriffe der USA und Israels treiben die Ölpreise in die Höhe. Dann kommt es tatsächlich zu Attacken auf das Land und die Verteuerung nimmt weiter zu. Gegenschläge …"
-        },
-        {
-          "title": "Tankstellen zocken nicht ab?: Schwarz-Rot räumt ein: Spritpreisdeckel wird nichts bringen",
-          "link": "https://www.n-tv.de/wirtschaft/Schwarz-Rot-raeumt-ein-Spritpreisdeckel-wird-nichts-bringen-id31694199.html",
-          "published": "2027-01-02T00:19:53+00:00",
-          "summary": "Der neue Spritpreisdeckel ist noch gar nicht in Kraft, aber schon jetzt ist offenbar klar: Für günstiges Benzin und Diesel wird er nicht sorgen. Das räumen die Fraktionsvize von Union und SPD in …"
-        },
-        {
-          "title": "Wochenvorschau: Termine bis 10. Januar 2027",
-          "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-10-Januar-2027-id31682996.html",
-          "published": "2027-01-01T23:01:00+00:00",
-          "summary": "Die wichtigsten Ereignisse der Wirtschaft, Börse und Konjunktur."
         }
       ],
       "error": null
@@ -172,34 +172,34 @@
       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen",
       "items": [
         {
-          "title": "Digitale Resilienz: Wer in digitale Resilienz investiert, kann nur gewinnen",
-          "link": "https://www.wiwo.de/politik/deutschland/digitale-resilienz-wie-unternehmen-it-abhaengigkeiten-loesen/100280594.html",
-          "published": "2027-01-02T12:32:27+00:00",
-          "summary": "Prominente Beispiele zeigen, wie digital selbstständige Firmen neue Geschäftsfelder aufbauen. Diese vier Fähigkeiten sind dafür Voraussetzung. Ein Gastbeitrag."
+          "title": "Wirtschaft von oben: Iran hatte Atomtunnel in Natanz zuletzt wieder deutlich ausgebaut",
+          "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/satellitenbilder-iran-hatte-atomtunnel-in-natanz-zuletzt-wieder-deutlich-ausgebaut/100281508.html",
+          "published": "2027-01-02T18:29:00+00:00",
+          "summary": "Israel hat auch iranische Atomanlagen bombardiert. Satellitenbilder zeigen, dass das Mullah-Regime an seinem Atomprogramm festgehalten hat."
         },
         {
-          "title": "Arbeitslast: Warum erleichtert uns KI die Arbeit nicht?",
-          "link": "https://www.wiwo.de/erfolg/beruf/mehr-arbeit-durch-ki-warum-tools-den-arbeitsalltag-verdichten/100279667.html",
-          "published": "2027-01-02T12:30:35+00:00",
-          "summary": "Statt dank KI mehr Zeit für Hobbys und Familie zu haben, sind wir gefühlt noch gestresster als vor ChatGPT und Claude. Das hat gleich mehrere Gründe."
+          "title": "Rüstungskonzern: Was bleibt 2027 übrig vom „Rheinmetall-Tempo“?",
+          "link": "https://www.wiwo.de/unternehmen/industrie/ruestungskonzern-was-bleibt-2027-uebrig-vom-rheinmetall-tempo/100272302.html",
+          "published": "2027-01-02T16:03:51+00:00",
+          "summary": "Der Bund hat Armin Papperger im vergangenen Jahr Grenzen aufgezeigt. Jetzt will der Rheinmetall-Chef wieder Herr der Botschaft werden – und schlägt dabei ungewöhnliche Töne an."
         },
         {
-          "title": "Kryptocrash: „Der Bitcoin könnte schon bald unter 30.000 Dollar fallen“",
-          "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-prognose-2027-drohen-30.000-dollar-oder-neue-rekorde/100274528.html",
-          "published": "2027-01-02T12:30:00+00:00",
-          "summary": "Der Bitcoin hat drastisch verloren. Fondsmanager Ha Duong warnt vor einem weiteren Kursfall – und sieht ausgerechnet einen möglichen KI-Crash als Chance."
+          "title": "US-Angriffe auf den Iran: Mit dem Superbomben-Angriff entlarvt Trump seine eigene Strategielosigkeit",
+          "link": "https://www.wiwo.de/politik/ausland/us-angriffe-auf-iran-trumps-bomben-offensive-ohne-strategie/100281519.html",
+          "published": "2027-01-02T16:03:05+00:00",
+          "summary": "Erst Kuba, jetzt Iran. Trump startet das neue Jahr, wie er es beendet hat: mit außenpolitischem Chaos. Daraus müssen Berlin und Brüssel endlich Lehren ziehen. Ein Kommentar."
         },
         {
-          "title": "Iran-Krieg: Angriffe auf den Iran stürzen Neujahrs-Luftverkehr am Golf ins Chaos",
-          "link": "https://www.wiwo.de/unternehmen/dienstleister/iran-krieg-angriffe-auf-den-iran-stuerzen-neujahrs-luftverkehr-am-golf-ins-chaos/100281503.html",
-          "published": "2027-01-02T12:29:55+00:00",
-          "summary": "Geschlossene Flughäfen, gestrichene Verbindungen, gestrandete Passagiere. An einem der wichtigsten Flugwochenenden des Jahres flammt der Iran-Krieg wieder auf."
+          "title": "E-Auto-Geschäft: Starkes Europa-Geschäft beschert Tesla Auslieferungsplus",
+          "link": "https://www.wiwo.de/unternehmen/auto/e-auto-geschaeft-starkes-europa-geschaeft-beschert-tesla-auslieferungsplus/100281523.html",
+          "published": "2027-01-02T15:56:23+00:00",
+          "summary": "Europäischer Markt stärkt Teslas Verkaufszahlen: knapp 71 Prozent Zulassungen mehr im November. Auch in den USA stabilisiert sich der Kurs."
         },
         {
-          "title": "Spritpreise: Neuer Energiepreisschock droht",
-          "link": "https://www.wiwo.de/politik/deutschland/spritpreise-neuer-energiepreisschock-droht/100281501.html",
-          "published": "2027-01-02T11:54:22+00:00",
-          "summary": "Es sollte eigentlich ein Erholungsjahr für die deutsche Wirtschaft sein. Doch die erneute Eskalation im Nahen Osten kann das gefährden – eine Wirtschaftsweise warnt vor steigenden Preisen."
+          "title": "Elternzeit beantragen: Dauer, Antrag, Teilzeit: Das müssen Mütter und Väter wissen",
+          "link": "https://www.wiwo.de/erfolg/beruf/elternzeit-beantragen-das-muessen-muetter-und-vaeter-2027-wissen/29739336.html",
+          "published": "2027-01-02T15:25:00+00:00",
+          "summary": "Eltern können eine Auszeit vom Berufsleben beantragen, wenn sie ihre Kinder selbst betreuen – die sogenannte Elternzeit. Wer hat darauf Anspruch und was müssen Eltern beim Antrag beachten?"
         }
       ],
       "error": null
@@ -210,6 +210,12 @@
       "site": "https://www.ingenieur.de",
       "url": "https://www.ingenieur.de/feed/",
       "items": [
+        {
+          "title": "Zwei Ochsen und vier Millionen Ziegel: So entstand die Kuppel des Florentiner Doms",
+          "link": "https://www.ingenieur.de/4-millionen-ziegel-wie-brunelleschi-eine-55-m-breite-kuppel-ohne-lehrgeruest-baute-0a9f12a0-e227-4d77-8eca-721a769ac9f5/",
+          "published": "2027-01-02T15:09:39+00:00",
+          "summary": "Die Kuppel des Florentiner Doms ist bis heute die größte gemauerte Kuppel der Welt. Filippo Brunelleschi errichtete sie vor rund 600 Jahren ohne durchgehendes Lehrgerüst. Dabei halfen ihm ein …"
+        },
         {
           "title": "Für 110 Mio. Passagiere im Jahr: Äthiopien baut Afrikas größten Flughafen",
           "link": "https://www.ingenieur.de/fuer-110-mio-passagiere-im-jahr-aethiopien-baut-afrikas-groessten-flughafen-fdb8982b-52be-448c-a20f-a683f38504c2/",
@@ -233,12 +239,6 @@
           "link": "https://www.ingenieur.de/die-laengsten-seilbahnen-der-welt-bis-zu-12-5-km-durch-die-luft-66fde64d-3f48-404d-af2f-1d1311577027/",
           "published": "2027-01-01T20:04:48+00:00",
           "summary": "Fast 8 km ohne Umsteigen über das Meer, mehr als 12 km durch die Anden und künftig gut 15 km über Mexiko-Stadt: Wo liegen die längsten Seilbahnen der Welt? Was zeichnet ihre Technik aus?"
-        },
-        {
-          "title": "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
-          "link": "https://www.ingenieur.de/290-menschen-an-bord-ostsee-faehre-berlin-laeuft-auf-grund-c48c35ba-b4a7-4418-9b21-eddd2c1a693d/",
-          "published": "2027-01-01T20:00:00+00:00",
-          "summary": "Die Scandlines-Hybridfähre „Berlin“ ist am Neujahrstag vor der dänischen Küste auf Grund gelaufen. Das Schiff kam nach einem Maschinenausfall aus eigener Kraft wieder frei. Die Ursache des Defekts …"
         }
       ],
       "error": null
